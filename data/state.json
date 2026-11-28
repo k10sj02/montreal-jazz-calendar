@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:23:12.452287-05:00",
+  "updated": "2026-11-28T15:30:51.175952-05:00",
   "events": {
     "b88a11dc23871cd07c210424@montreal-jazz-calendar": {
       "source_id": "event_70902_0",
@@ -207,8 +207,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/jean-pierre-zanella-4tet-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "450bab0cabfa98e161fec4e5@montreal-jazz-calendar": {
       "source_id": "event_71226_0",
@@ -218,8 +218,8 @@
       "venue": "Upstairs Jazz Bar et Grill",
       "address": "1254 Mackay 514-931-6808",
       "url": "https://sortiesjazznights.com/events/maracuja-elie-haroun-john-sadowy-andre-faleiros-sacha-daoud-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "21c5a0525d5b9ab5ff1f673d@montreal-jazz-calendar": {
       "source_id": "event_69241_0",
@@ -229,8 +229,8 @@
       "venue": "Maison Félix-Leclerc",
       "address": "186 Chemin de l'Anse, Vaudreuil-Dorion 450-455-3371",
       "url": "https://sortiesjazznights.com/events/charlotte-desilets-en-duo/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "feb1a73c67cbf73941b5a649@montreal-jazz-calendar": {
       "source_id": "event_70605_0",
@@ -240,8 +240,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/isabelle-hallia-4tet/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "3efcef70ff3503c537a52b23@montreal-jazz-calendar": {
       "source_id": "event_69228_0",
@@ -251,8 +251,8 @@
       "venue": "Brasserie Beaubien",
       "address": "73 Beaubien E 514-495-8141",
       "url": "https://sortiesjazznights.com/events/elizabeth-cormier-hommage-a-dinah-washington/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "1f0bea7c9f6e2800c35faeec@montreal-jazz-calendar": {
       "source_id": "event_71043_0",
@@ -262,8 +262,8 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/raiz-viva-music/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
