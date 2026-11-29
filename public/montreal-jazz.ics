@@ -10,14 +10,14 @@ BEGIN:VEVENT
 SUMMARY:Anne Duchesne Jazz Band
 DTSTART;TZID="UTC-05:00":20261128T180000
 DTEND;TZID="UTC-05:00":20261128T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:b88a11dc23871cd07c210424@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/anne-duchesne-jazz-band-2/
 LOCATION:Café Sage - Les Sessions Sage\, 52 Rue d'Aberdeen\, Saint-Lamber
  t 514-797-7981
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/anne-duchesne-jazz-band-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -25,14 +25,14 @@ SUMMARY:Donny Lives III - Clerel David Vandervort Charles-William Mpondo F
  red Doston Ronny Désinor Hendry Massamba
 DTSTART;TZID="UTC-05:00":20261128T190000
 DTEND;TZID="UTC-05:00":20261128T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:3e69c7148575465f90088cf8@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/donny-lives-iii-clerel-david-vandervort-charles-william-mpondo-fred-dost
  on-ronny-desinor-hendry-massamba/
 LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/donny-lives-iii-clerel-david-vand
  ervort-charles-william-mpondo-fred-doston-ronny-desinor-hendry-massamba/
 END:VEVENT
@@ -41,13 +41,13 @@ SUMMARY:Jean-Nicolas Trottier's Acid Bunny - concert de lancement : « Mir
  age » (2026)
 DTSTART;TZID="UTC-05:00":20261128T200000
 DTEND;TZID="UTC-05:00":20261128T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:36c0ade91308939becdc19ad@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/acid-bunny-concert-de-lancement-mirage-2026/
 LOCATION:O Patro Vys\, 356 Mont-Royal E 514-845-3855
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/acid-bunny-concert-de-lancement-m
  irage-2026/
 END:VEVENT
@@ -55,13 +55,13 @@ BEGIN:VEVENT
 SUMMARY:Rafael Salazar Devon Gillingham Tommy Crane + jam
 DTSTART;TZID="UTC-05:00":20261128T200000
 DTEND;TZID="UTC-05:00":20261128T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:95263b6be8936e010fbe0eb5@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/rafael-salazar-devon-gillingham-tommy-crane-jam/
 LOCATION:Magpie Magique\, 4670 rue Saint-Denis 514-759-6247
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/rafael-salazar-devon-gillingham-t
  ommy-crane-jam/
 END:VEVENT
@@ -69,33 +69,33 @@ BEGIN:VEVENT
 SUMMARY:Rafael Salazar Jam Session
 DTSTART;TZID="UTC-05:00":20261128T200000
 DTEND;TZID="UTC-05:00":20261128T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:a8e1d727fbae6473305306cd@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/rafael-salazar-jam-session/
 LOCATION:Magpie Magique\, 4670 rue Saint-Denis 514-759-6247
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/rafael-salazar-jam-session/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:James Greer Trio
 DTSTART;TZID="UTC-05:00":20261128T203000
 DTEND;TZID="UTC-05:00":20261128T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:ed1ba62e0c1423af7dd15d7a@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/james-greer-trio-2/
 LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/james-greer-trio-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Greg Clayton et Richard Whiteman
 DTSTART;TZID="UTC-05:00":20261129T103000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:1ba843bf731ee6c4b2a72583@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -110,7 +110,7 @@ SUMMARY:Aguila de Luz Trio - Géraldine Eguiluz Patrick Dostie Pierre Cart
  ier
 DTSTART;TZID="UTC-05:00":20261129T170000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:ca1066f1506ae4bfb676383d@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -124,7 +124,7 @@ BEGIN:VEVENT
 SUMMARY:Robert Ménard Lauréat Cormier Yvon Plouffe
 DTSTART;TZID="UTC-05:00":20261129T170000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:7f7af3202c63773450e66f2b@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Félix Stüssi invite Pierre Tanguay
 DTSTART;TZID="UTC-05:00":20261129T183000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:3427a00843bcfa1073493333@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -153,7 +153,7 @@ SUMMARY:Ariane Racicot - danser avec Bach (Festival International Bach Mon
  tréal)
 DTSTART;TZID="UTC-05:00":20261129T190000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:b675d228ed401ca164464ef1@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -165,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:Coral Egan Trio +21h
 DTSTART;TZID="UTC-05:00":20261129T190000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:d796507afcc2d8fad02cc1f8@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -179,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Hommage à Shirley Scott - Hammond Organ Sundays avec Kevin Dean!
 DTSTART;TZID="UTC-05:00":20261129T203000
 DTEND;TZID="UTC-05:00":20261129T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:b04e4dd40428967812868561@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
 DTSTART;TZID="UTC-05:00":20261130T190000
 DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:fdba0e2807629ae605f0035f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -207,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
 DTSTART;TZID="UTC-05:00":20261130T190000
 DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:36c03966ffacf3574f7820f4@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -220,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s
 DTSTART;TZID="UTC-05:00":20261130T190000
 DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:d324089e4b12c6157296b779@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -235,7 +235,7 @@ SUMMARY:Orchestre de jazz de McGill I : Mary Lou Williams et Carla Bley :
  Des voix originales
 DTSTART;TZID="UTC-05:00":20261130T193000
 DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:80c8abba5aae41038e77d790@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -251,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:Stella White Quartet + jam !
 DTSTART;TZID="UTC-05:00":20261130T203000
 DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261129T075516Z
+DTSTAMP:20261129T205133Z
 UID:ed8068028a0a80427129ca3d@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event

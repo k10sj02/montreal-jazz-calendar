@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:55:16.934498-05:00",
+  "updated": "2026-11-29T15:51:33.894959-05:00",
   "events": {
     "1ba843bf731ee6c4b2a72583@montreal-jazz-calendar": {
       "source_id": "event_71211_0",
@@ -141,8 +141,8 @@
       "venue": "Café Sage - Les Sessions Sage",
       "address": "52 Rue d'Aberdeen, Saint-Lambert 514-797-7981",
       "url": "https://sortiesjazznights.com/events/anne-duchesne-jazz-band-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "3e69c7148575465f90088cf8@montreal-jazz-calendar": {
       "source_id": "event_69662_0",
@@ -152,8 +152,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/donny-lives-iii-clerel-david-vandervort-charles-william-mpondo-fred-doston-ronny-desinor-hendry-massamba/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "36c0ade91308939becdc19ad@montreal-jazz-calendar": {
       "source_id": "event_70905_0",
@@ -163,8 +163,8 @@
       "venue": "O Patro Vys",
       "address": "356 Mont-Royal E 514-845-3855",
       "url": "https://sortiesjazznights.com/events/acid-bunny-concert-de-lancement-mirage-2026/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "95263b6be8936e010fbe0eb5@montreal-jazz-calendar": {
       "source_id": "event_70199_0",
@@ -174,8 +174,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/rafael-salazar-devon-gillingham-tommy-crane-jam/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "a8e1d727fbae6473305306cd@montreal-jazz-calendar": {
       "source_id": "event_70606_0",
@@ -185,8 +185,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/rafael-salazar-jam-session/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "ed1ba62e0c1423af7dd15d7a@montreal-jazz-calendar": {
       "source_id": "event_71044_0",
@@ -196,8 +196,8 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/james-greer-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
