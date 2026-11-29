@@ -1,72 +1,6 @@
 {
-  "updated": "2026-11-28T15:30:51.175952-05:00",
+  "updated": "2026-11-29T02:55:16.934498-05:00",
   "events": {
-    "b88a11dc23871cd07c210424@montreal-jazz-calendar": {
-      "source_id": "event_70902_0",
-      "title": "Anne Duchesne Jazz Band",
-      "start": "2026-11-28T18:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Café Sage - Les Sessions Sage",
-      "address": "52 Rue d'Aberdeen, Saint-Lambert 514-797-7981",
-      "url": "https://sortiesjazznights.com/events/anne-duchesne-jazz-band-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3e69c7148575465f90088cf8@montreal-jazz-calendar": {
-      "source_id": "event_69662_0",
-      "title": "Donny Lives III - Clerel David Vandervort Charles-William Mpondo Fred Doston Ronny Désinor Hendry Massamba",
-      "start": "2026-11-28T19:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/donny-lives-iii-clerel-david-vandervort-charles-william-mpondo-fred-doston-ronny-desinor-hendry-massamba/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "36c0ade91308939becdc19ad@montreal-jazz-calendar": {
-      "source_id": "event_70905_0",
-      "title": "Jean-Nicolas Trottier's Acid Bunny - concert de lancement : « Mirage » (2026)",
-      "start": "2026-11-28T20:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "O Patro Vys",
-      "address": "356 Mont-Royal E 514-845-3855",
-      "url": "https://sortiesjazznights.com/events/acid-bunny-concert-de-lancement-mirage-2026/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "95263b6be8936e010fbe0eb5@montreal-jazz-calendar": {
-      "source_id": "event_70199_0",
-      "title": "Rafael Salazar Devon Gillingham Tommy Crane + jam",
-      "start": "2026-11-28T20:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-devon-gillingham-tommy-crane-jam/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a8e1d727fbae6473305306cd@montreal-jazz-calendar": {
-      "source_id": "event_70606_0",
-      "title": "Rafael Salazar Jam Session",
-      "start": "2026-11-28T20:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-jam-session/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ed1ba62e0c1423af7dd15d7a@montreal-jazz-calendar": {
-      "source_id": "event_71044_0",
-      "title": "James Greer Trio",
-      "start": "2026-11-28T20:30:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/james-greer-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "1ba843bf731ee6c4b2a72583@montreal-jazz-calendar": {
       "source_id": "event_71211_0",
       "title": "Greg Clayton et Richard Whiteman",
@@ -199,71 +133,71 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "27a55ebde29edc1f7985e4e3@montreal-jazz-calendar": {
-      "source_id": "event_71039_0",
-      "title": "Jean-Pierre Zanella 4tet",
-      "start": "2026-11-27T19:00:00-05:00",
-      "end": "2026-11-27T23:59:00-05:00",
+    "b88a11dc23871cd07c210424@montreal-jazz-calendar": {
+      "source_id": "event_70902_0",
+      "title": "Anne Duchesne Jazz Band",
+      "start": "2026-11-28T18:00:00-05:00",
+      "end": "2026-11-28T23:59:00-05:00",
+      "venue": "Café Sage - Les Sessions Sage",
+      "address": "52 Rue d'Aberdeen, Saint-Lambert 514-797-7981",
+      "url": "https://sortiesjazznights.com/events/anne-duchesne-jazz-band-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "3e69c7148575465f90088cf8@montreal-jazz-calendar": {
+      "source_id": "event_69662_0",
+      "title": "Donny Lives III - Clerel David Vandervort Charles-William Mpondo Fred Doston Ronny Désinor Hendry Massamba",
+      "start": "2026-11-28T19:00:00-05:00",
+      "end": "2026-11-28T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/jean-pierre-zanella-4tet-2/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/donny-lives-iii-clerel-david-vandervort-charles-william-mpondo-fred-doston-ronny-desinor-hendry-massamba/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "450bab0cabfa98e161fec4e5@montreal-jazz-calendar": {
-      "source_id": "event_71226_0",
-      "title": "Maracujá - Elie Haroun John Sadowy André Faleiros Sacha Daoud",
-      "start": "2026-11-27T19:00:00-05:00",
-      "end": "2026-11-27T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/maracuja-elie-haroun-john-sadowy-andre-faleiros-sacha-daoud-3/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "36c0ade91308939becdc19ad@montreal-jazz-calendar": {
+      "source_id": "event_70905_0",
+      "title": "Jean-Nicolas Trottier's Acid Bunny - concert de lancement : « Mirage » (2026)",
+      "start": "2026-11-28T20:00:00-05:00",
+      "end": "2026-11-28T23:59:00-05:00",
+      "venue": "O Patro Vys",
+      "address": "356 Mont-Royal E 514-845-3855",
+      "url": "https://sortiesjazznights.com/events/acid-bunny-concert-de-lancement-mirage-2026/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "21c5a0525d5b9ab5ff1f673d@montreal-jazz-calendar": {
-      "source_id": "event_69241_0",
-      "title": "Charlotte Désilets en duo",
-      "start": "2026-11-27T19:30:00-05:00",
-      "end": "2026-11-27T23:59:00-05:00",
-      "venue": "Maison Félix-Leclerc",
-      "address": "186 Chemin de l'Anse, Vaudreuil-Dorion 450-455-3371",
-      "url": "https://sortiesjazznights.com/events/charlotte-desilets-en-duo/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "feb1a73c67cbf73941b5a649@montreal-jazz-calendar": {
-      "source_id": "event_70605_0",
-      "title": "Isabella Hallia 4tet",
-      "start": "2026-11-27T20:00:00-05:00",
-      "end": "2026-11-27T23:59:00-05:00",
+    "95263b6be8936e010fbe0eb5@montreal-jazz-calendar": {
+      "source_id": "event_70199_0",
+      "title": "Rafael Salazar Devon Gillingham Tommy Crane + jam",
+      "start": "2026-11-28T20:00:00-05:00",
+      "end": "2026-11-28T23:59:00-05:00",
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/isabelle-hallia-4tet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-devon-gillingham-tommy-crane-jam/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "3efcef70ff3503c537a52b23@montreal-jazz-calendar": {
-      "source_id": "event_69228_0",
-      "title": "Élizabeth Cormier - Hommage à Dinah Washington",
-      "start": "2026-11-27T20:00:00-05:00",
-      "end": "2026-11-27T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/elizabeth-cormier-hommage-a-dinah-washington/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "a8e1d727fbae6473305306cd@montreal-jazz-calendar": {
+      "source_id": "event_70606_0",
+      "title": "Rafael Salazar Jam Session",
+      "start": "2026-11-28T20:00:00-05:00",
+      "end": "2026-11-28T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-jam-session/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "1f0bea7c9f6e2800c35faeec@montreal-jazz-calendar": {
-      "source_id": "event_71043_0",
-      "title": "Raiz Viva Music",
-      "start": "2026-11-27T20:30:00-05:00",
-      "end": "2026-11-27T23:59:00-05:00",
+    "ed1ba62e0c1423af7dd15d7a@montreal-jazz-calendar": {
+      "source_id": "event_71044_0",
+      "title": "James Greer Trio",
+      "start": "2026-11-28T20:30:00-05:00",
+      "end": "2026-11-28T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/raiz-viva-music/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/james-greer-trio-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
