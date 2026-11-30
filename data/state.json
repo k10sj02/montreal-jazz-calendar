@@ -1,83 +1,6 @@
 {
-  "updated": "2026-11-29T15:51:33.894959-05:00",
+  "updated": "2026-11-30T03:56:55.456323-05:00",
   "events": {
-    "1ba843bf731ee6c4b2a72583@montreal-jazz-calendar": {
-      "source_id": "event_71211_0",
-      "title": "Greg Clayton et Richard Whiteman",
-      "start": "2026-11-29T10:30:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "Lakeshore Unitarian Universalist Congregation",
-      "address": "5065 Sherbrooke W 514-637-6974",
-      "url": "https://sortiesjazznights.com/events/greg-clayton-et-richard-whiteman/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ca1066f1506ae4bfb676383d@montreal-jazz-calendar": {
-      "source_id": "event_71009_0",
-      "title": "Aguila de Luz Trio - Géraldine Eguiluz Patrick Dostie Pierre Cartier",
-      "start": "2026-11-29T17:00:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "Vices & Versa",
-      "address": "6631, boul. St-Laurent 514-272-2498",
-      "url": "https://sortiesjazznights.com/events/aguila-de-luz-trio-geraldine-eguiluz-patrick-dostie-pierre-cartier/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "7f7af3202c63773450e66f2b@montreal-jazz-calendar": {
-      "source_id": "event_70688_0",
-      "title": "Robert Ménard Lauréat Cormier Yvon Plouffe",
-      "start": "2026-11-29T17:00:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "Chez Roger",
-      "address": "2300 Rue Beaubien E 514-593-4200",
-      "url": "https://sortiesjazznights.com/events/robert-menard-frederic-laureat-cormier-yvon-plouffe/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3427a00843bcfa1073493333@montreal-jazz-calendar": {
-      "source_id": "event_70747_0",
-      "title": "Félix Stüssi invite Pierre Tanguay",
-      "start": "2026-11-29T18:30:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "Les Soeurs Grises",
-      "address": "3188 Rue Masson 514-508-1615",
-      "url": "https://sortiesjazznights.com/events/felix-stussi-invite-pierre-tanguay-7/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "b675d228ed401ca164464ef1@montreal-jazz-calendar": {
-      "source_id": "event_70737_0",
-      "title": "Ariane Racicot - danser avec Bach (Festival International Bach Montréal)",
-      "start": "2026-11-29T19:00:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "",
-      "address": "",
-      "url": "https://sortiesjazznights.com/events/ariane-racicot-danser-avec-bach/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d796507afcc2d8fad02cc1f8@montreal-jazz-calendar": {
-      "source_id": "event_67371_2",
-      "title": "Coral Egan Trio +21h",
-      "start": "2026-11-29T19:00:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-2.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "b04e4dd40428967812868561@montreal-jazz-calendar": {
-      "source_id": "event_71045_0",
-      "title": "Hommage à Shirley Scott - Hammond Organ Sundays avec Kevin Dean!",
-      "start": "2026-11-29T20:30:00-05:00",
-      "end": "2026-11-29T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/hommage-a-shirley-scott-hammond-organ-sundays-avec-kevin-dean/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "fdba0e2807629ae605f0035f@montreal-jazz-calendar": {
       "source_id": "event_68290_13",
       "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
@@ -111,6 +34,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "0ab262e560fb59558b0449c5@montreal-jazz-calendar": {
+      "source_id": "event_71384_0",
+      "title": "Combo jazz - dir. André Leroux",
+      "start": "2026-11-30T19:30:00-05:00",
+      "end": "2026-11-30T23:59:00-05:00",
+      "venue": "Conservatoire de musique de Montréal",
+      "address": "4750 Henri-Julien 514-873-4031",
+      "url": "https://sortiesjazznights.com/events/combo-jazz-dir-andre-leroux/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "80c8abba5aae41038e77d790@montreal-jazz-calendar": {
       "source_id": "event_71048_0",
       "title": "Orchestre de jazz de McGill I : Mary Lou Williams et Carla Bley : Des voix originales",
@@ -133,71 +67,82 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "b88a11dc23871cd07c210424@montreal-jazz-calendar": {
-      "source_id": "event_70902_0",
-      "title": "Anne Duchesne Jazz Band",
-      "start": "2026-11-28T18:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Café Sage - Les Sessions Sage",
-      "address": "52 Rue d'Aberdeen, Saint-Lambert 514-797-7981",
-      "url": "https://sortiesjazznights.com/events/anne-duchesne-jazz-band-2/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "1ba843bf731ee6c4b2a72583@montreal-jazz-calendar": {
+      "source_id": "event_71211_0",
+      "title": "Greg Clayton et Richard Whiteman",
+      "start": "2026-11-29T10:30:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
+      "venue": "Lakeshore Unitarian Universalist Congregation",
+      "address": "5065 Sherbrooke W 514-637-6974",
+      "url": "https://sortiesjazznights.com/events/greg-clayton-et-richard-whiteman/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "3e69c7148575465f90088cf8@montreal-jazz-calendar": {
-      "source_id": "event_69662_0",
-      "title": "Donny Lives III - Clerel David Vandervort Charles-William Mpondo Fred Doston Ronny Désinor Hendry Massamba",
-      "start": "2026-11-28T19:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
+    "ca1066f1506ae4bfb676383d@montreal-jazz-calendar": {
+      "source_id": "event_71009_0",
+      "title": "Aguila de Luz Trio - Géraldine Eguiluz Patrick Dostie Pierre Cartier",
+      "start": "2026-11-29T17:00:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
+      "venue": "Vices & Versa",
+      "address": "6631, boul. St-Laurent 514-272-2498",
+      "url": "https://sortiesjazznights.com/events/aguila-de-luz-trio-geraldine-eguiluz-patrick-dostie-pierre-cartier/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "7f7af3202c63773450e66f2b@montreal-jazz-calendar": {
+      "source_id": "event_70688_0",
+      "title": "Robert Ménard Lauréat Cormier Yvon Plouffe",
+      "start": "2026-11-29T17:00:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
+      "venue": "Chez Roger",
+      "address": "2300 Rue Beaubien E 514-593-4200",
+      "url": "https://sortiesjazznights.com/events/robert-menard-frederic-laureat-cormier-yvon-plouffe/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "3427a00843bcfa1073493333@montreal-jazz-calendar": {
+      "source_id": "event_70747_0",
+      "title": "Félix Stüssi invite Pierre Tanguay",
+      "start": "2026-11-29T18:30:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
+      "venue": "Les Soeurs Grises",
+      "address": "3188 Rue Masson 514-508-1615",
+      "url": "https://sortiesjazznights.com/events/felix-stussi-invite-pierre-tanguay-7/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "b675d228ed401ca164464ef1@montreal-jazz-calendar": {
+      "source_id": "event_70737_0",
+      "title": "Ariane Racicot - danser avec Bach (Festival International Bach Montréal)",
+      "start": "2026-11-29T19:00:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
+      "venue": "",
+      "address": "",
+      "url": "https://sortiesjazznights.com/events/ariane-racicot-danser-avec-bach/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "d796507afcc2d8fad02cc1f8@montreal-jazz-calendar": {
+      "source_id": "event_67371_2",
+      "title": "Coral Egan Trio +21h",
+      "start": "2026-11-29T19:00:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/donny-lives-iii-clerel-david-vandervort-charles-william-mpondo-fred-doston-ronny-desinor-hendry-massamba/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-2.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "36c0ade91308939becdc19ad@montreal-jazz-calendar": {
-      "source_id": "event_70905_0",
-      "title": "Jean-Nicolas Trottier's Acid Bunny - concert de lancement : « Mirage » (2026)",
-      "start": "2026-11-28T20:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "O Patro Vys",
-      "address": "356 Mont-Royal E 514-845-3855",
-      "url": "https://sortiesjazznights.com/events/acid-bunny-concert-de-lancement-mirage-2026/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "95263b6be8936e010fbe0eb5@montreal-jazz-calendar": {
-      "source_id": "event_70199_0",
-      "title": "Rafael Salazar Devon Gillingham Tommy Crane + jam",
-      "start": "2026-11-28T20:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-devon-gillingham-tommy-crane-jam/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "a8e1d727fbae6473305306cd@montreal-jazz-calendar": {
-      "source_id": "event_70606_0",
-      "title": "Rafael Salazar Jam Session",
-      "start": "2026-11-28T20:00:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-jam-session/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "ed1ba62e0c1423af7dd15d7a@montreal-jazz-calendar": {
-      "source_id": "event_71044_0",
-      "title": "James Greer Trio",
-      "start": "2026-11-28T20:30:00-05:00",
-      "end": "2026-11-28T23:59:00-05:00",
+    "b04e4dd40428967812868561@montreal-jazz-calendar": {
+      "source_id": "event_71045_0",
+      "title": "Hommage à Shirley Scott - Hammond Organ Sundays avec Kevin Dean!",
+      "start": "2026-11-29T20:30:00-05:00",
+      "end": "2026-11-29T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/james-greer-trio-2/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/hommage-a-shirley-scott-hammond-organ-sundays-avec-kevin-dean/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
