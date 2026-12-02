@@ -7,88 +7,1600 @@ X-WR-CALNAME:Greater Montréal Jazz
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
-DTSTART;TZID="UTC-05:00":20261130T190000
-DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261201T030513Z
-UID:fdba0e2807629ae605f0035f@montreal-jazz-calendar
+SUMMARY:Mardis Big Band - Yves Turgeon et le Big Band'YT
+DTSTART;TZID="UTC-05:00":20261201T190000
+DTEND;TZID="UTC-05:00":20261201T235900
+DTSTAMP:20261202T032808Z
+UID:c55ca076b2ae4eeab2de3030@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-13.l-L1
+ s/mardis-big-band-yves-turgeon-et-le-big-bandyt-4/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mardis-big-band-yves-turgeon-et-l
+ e-big-bandyt-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Julián Gutiérrez et l'Ensemble de musiques du monde de l’UdeM 
+ + jazz
+DTSTART;TZID="UTC-05:00":20261201T193000
+DTEND;TZID="UTC-05:00":20261201T235900
+DTSTAMP:20261202T032808Z
+UID:11a71e44a1fd47eeae10f546@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/julian-gutierrez-et-lensemble-de-musiques-du-monde-de-ludem-jazz/
+LOCATION:Université de Montréal - Salle Claude Champagne\, 220 Vincent-d
+ 'Indy 514-343-6427
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/julian-gutierrez-et-lensemble-de-
+ musiques-du-monde-de-ludem-jazz/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mardi Spaghetti : Lily Finnegan Will Greene / Aaron Leany Ben Brow
+ n Karl A Rozenkovic / Mona Mojo Daniel Nashville Daniel Corrigan
+DTSTART;TZID="UTC-05:00":20261201T200000
+DTEND;TZID="UTC-05:00":20261201T235900
+DTSTAMP:20261202T032808Z
+UID:84c1556d08456a9cdfe517d1@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mardi-spaghetti-lily-finnegan-will-greene-aaron-leany-ben-brown-karl-a-r
+ ozenkovic-mona-mojo-daniel-nashville-daniel-corrigan/
+LOCATION:Casa del Popolo\, 4873 St-Laurent 514-284-3804
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mardi-spaghetti-lily-finnegan-wil
+ l-greene-aaron-leany-ben-brown-karl-a-rozenkovic-mona-mojo-daniel-nashvill
+ e-daniel-corrigan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz jam Rive-Sud avec le Mood Jazz Trio - Adel Jouini André Asse
+ lin Pierre Goguen
+DTSTART;TZID="UTC-05:00":20261201T203000
+DTEND;TZID="UTC-05:00":20261201T235900
+DTSTAMP:20261202T032808Z
+UID:e4384b509c1b772add4c309c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/jazz-jam-rive-sud-avec-le-mood-jazz-trio-adel-jouini-andre-asselin-pierr
+ e-goguen-6/
+LOCATION:Pub Le Vieux (Boucherville)\, 650 Boul. du Fort-Saint-Louis Bouch
+ erville 450-655-9117
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/jazz-jam-rive-sud-avec-le-mood-ja
+ zz-trio-adel-jouini-andre-asselin-pierre-goguen-6/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Trio avec invités + jam session
+DTSTART;TZID="UTC-05:00":20261201T213000
+DTEND;TZID="UTC-05:00":20261201T235900
+DTSTAMP:20261202T032808Z
+UID:c7956c1a0d3ad1c9fbc505dc@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-trio-avec-invites-jam-session/var/ri-18.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites
+ -jam-session/var/ri-18.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261202T183000
+DTEND;TZID="UTC-05:00":20261202T235900
+DTSTAMP:20261202T032808Z
+UID:7abc6459ea40a57b397f569a@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-et-amis/var/ri-24.l-L1
+LOCATION:Café Passion\, 476 Victoria / Saint-Lambert 450-671-1405
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-24.l-L
+ 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mat Jon 4tet
+DTSTART;TZID="UTC-05:00":20261202T183000
+DTEND;TZID="UTC-05:00":20261202T235900
+DTSTAMP:20261202T032808Z
+UID:120baa9e641b5809d686a4df@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mat-jon-4tet-4/var/ri-15.l-L1
+LOCATION:Marcus Restaurant - Hotel Four Seasons\, 1440 Rue de la Montagne 
+ Montréal 514-843-2525
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mat-jon-4tet-4/var/ri-15.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercredi soir jazz - Tevet Sela Pierre François
+DTSTART;TZID="UTC-05:00":20261202T200000
+DTEND;TZID="UTC-05:00":20261202T235900
+DTSTAMP:20261202T032808Z
+UID:2f54d1fd7ac8f9c76827edf2@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mercredi-soir-jazz-tevet-sela-pierre-francois/
+LOCATION:Brasserie Beaubien\, 73 Beaubien E 514-495-8141
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mercredi-soir-jazz-tevet-sela-pie
+ rre-francois/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MaB Jazz Trio : Thomas Durant et invités
+DTSTART;TZID="UTC-05:00":20261203T180000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:5b1647330711a7e84d6e2fa6@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-4.l-L1
+LOCATION:MaBrasserie\, 2300 Rue Holt 514-508-3309
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-in
+ vites-3/var/ri-4.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samuel Lechasseur Trio
+DTSTART;TZID="UTC-05:00":20261203T180000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:c4ce406f2641971c4c3a2200@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/samuel-lechasseur-trio-6/var/ri-16.l-L1
+LOCATION:Nevski\, 75 rue Queen 514-397-0743
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-1
+ 6.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Apéro Jazz avec Christine Tassan et Caroline Nadeau
+DTSTART;TZID="UTC-05:00":20261203T183000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:90fa7dea7d25d379021e8b28@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/apero-jazz-avec-christine-tassan-et-invites-4/
+LOCATION:La Brassée\, 2522 Beaubien E
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/apero-jazz-avec-christine-tassan-
+ et-invites-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Combos jazz de l'Université de Montréal
+DTSTART;TZID="UTC-05:00":20261203T190000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:30508a385192f9827b1a2146@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/combos-jazz-de-luniversite-de-montreal/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/combos-jazz-de-luniversite-de-mon
+ treal/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chris Thile repousse les frontières des styles (Festival Internat
+ ional Bach Montréal)
+DTSTART;TZID="UTC-05:00":20261203T193000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:d9d5344d15471c03699a13ea@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/chris-thile-repousse-les-frontieres-des-styles-festival-international-ba
+ ch-montreal/
+LOCATION:Musée des beaux-arts de Montréal - Salle Bourgie\, 1339 Sherbro
+ oke O 514-285-2000
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/chris-thile-repousse-les-frontier
+ es-des-styles-festival-international-bach-montreal/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EDDM : Eamon van den Berg Daniel Marmer Daniel Green Mason Jeffery
+ -Off + No Cosmos Trio
+DTSTART;TZID="UTC-05:00":20261203T203000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:8d946d13913084681cf5a730@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/eddm-eamon-van-den-berg-daniel-marmer-daniel-green-mason-jeffery-off-no-
+ cosmos-trio/
+LOCATION:P'tit Ours\, 5589 Ave. Du Parc
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/eddm-eamon-van-den-berg-daniel-ma
+ rmer-daniel-green-mason-jeffery-off-no-cosmos-trio/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Julian Shively 4tet - Hommage à Bill Evans + jam
+DTSTART;TZID="UTC-05:00":20261203T203000
+DTEND;TZID="UTC-05:00":20261203T235900
+DTSTAMP:20261202T032808Z
+UID:60c1f3f6354a67aebbd2a518@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/julian-shively-4tet-hommage-a-bill-evans-jam/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/julian-shively-4tet-hommage-a-bil
+ l-evans-jam/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Leo Codiga Trio
+DTSTART;TZID="UTC-05:00":20261204T180000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:717774faf61865d51e8e7aa4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/leo-codiga-trio/
+LOCATION:Livres Phoenix\, 5928 Sherbrooke O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/leo-codiga-trio/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ayelet Rose Gottlieb et Samuel Bonnet
+DTSTART;TZID="UTC-05:00":20261204T183000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:d1389335cecb1c36bbe305a5@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/ayelet-rose-gottlieb-et-samuel-bonnet/
+LOCATION:Café Shaïka\, 5526 Sherbrooke O / 514-482-3898
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bo
+ nnet/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marianne Trudel Trio
+DTSTART;TZID="UTC-05:00":20261204T190000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:058a623209ae215c12c2d018@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/marianne-trudel-trio-2/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/marianne-trudel-trio-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Touche Manouche
+DTSTART;TZID="UTC-05:00":20261204T193000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:cb52bd607bc28d6d1cb76ca8@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/la-touche-manouche-21/
+LOCATION:La Brassée\, 2522 Beaubien E
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/la-touche-manouche-21/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Holly Cole - Un Noël qui swing avec cordes
+DTSTART;TZID="UTC-05:00":20261204T200000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:6848d0eb0fc5ee0a683d6165@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/holly-cole-un-noel-qui-swing-avec-cordes/
+LOCATION:Théâtre Outremont\, 1248 Bernard O 514-495-9444
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/holly-cole-un-noel-qui-swing-avec
+ -cordes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joe Sullivan Big Band - Noël en swing!
+DTSTART;TZID="UTC-05:00":20261204T200000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:a3b8129fbaebd050f2b650a7@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/joe-sullivan-big-band-noel-en-swing/
+LOCATION:Église Saint-Joachim de Pointe-Claire\, 2 Ave Ste-Anne / Pointe-
+ Claire / 514-695-3612
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/joe-sullivan-big-band-noel-en-swi
+ ng/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Swing Sisters Orchestra + Amrita Saini & Veronica Chasnoff Quintet
+DTSTART;TZID="UTC-05:00":20261204T203000
+DTEND;TZID="UTC-05:00":20261204T235900
+DTSTAMP:20261202T032808Z
+UID:3d61e712e844c66f94b59612@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/swing-sisters-orchestra-amrita-saini-veronica-chasnoff-quintet/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/swing-sisters-orchestra-amrita-sa
+ ini-veronica-chasnoff-quintet/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christian Cardinal Trio
+DTSTART;TZID="UTC-05:00":20261205T170000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:692fc26de45f7b7bc69553e3@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/christian-cardinal-trio-36/
+LOCATION:Bar Le West\, 1562 Mont-Royal E/438-386-1110
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/christian-cardinal-trio-36/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Élizabeth Cormier et le Treat Big Band
+DTSTART;TZID="UTC-05:00":20261205T170000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:e008c3ba5a17f0cc06eb834c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/elizabeth-cormier-et-le-treat-big-band/
+LOCATION:Café La Ligne Verte\, 2531 Rue Ontario E\, 514-767-0477
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/elizabeth-cormier-et-le-treat-big
+ -band/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ron Di Lauro Sextet - Kind of Blue
+DTSTART;TZID="UTC-05:00":20261205T190000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:533453997fdd0d9530e9defc@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/ron-di-lauro-sextet-kind-of-blue-3/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Café Bohémia
+DTSTART;TZID="UTC-05:00":20261205T193000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:727482bc4ca9d032ff7908d2@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/cafe-bohemia-2/
+LOCATION:La Brassée\, 2522 Beaubien E
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/cafe-bohemia-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rob Duguay's Songevity - Some for Sunny' +21h30
+DTSTART;TZID="UTC-05:00":20261205T193000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:c169c8412b893c87272c55ea@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/rob-duguays-songevity-some-for-sunny/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/rob-duguays-songevity-some-for-su
+ nny/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emilie-Claire Barlow - La plus belle saison
+DTSTART;TZID="UTC-05:00":20261205T200000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:6e169c283895232c4b53e0ce@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/emilie-claire-barlow-la-plus-belle-saison-12/
+LOCATION:Salle Pauline-Julien\, 15615 boul. Gouin O / 514-626-1616
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-bell
+ e-saison-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JazzFizz 2026 : Félix Stüssi et Helmut Lipsky - François Bouras
+ sa Yves Léveillé Marie-Josée Simard (En Trois Couleurs)
+DTSTART;TZID="UTC-05:00":20261205T200000
+DTEND;TZID="UTC-05:00":20261205T235900
+DTSTAMP:20261202T032808Z
+UID:4447ced96b6fe51e6772b2cf@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/jazzfizz-2026-felix-stussi-et-helmut-lipsky-francois-bourassa-yves-levei
+ lle-marie-josee-simard-en-trois-couleurs/
+LOCATION:Studio PJE\, 4560 rue Adam - 514-493-6830
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/jazzfizz-2026-felix-stussi-et-hel
+ mut-lipsky-francois-bourassa-yves-leveille-marie-josee-simard-en-trois-cou
+ leurs/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261206T130000
+DTEND;TZID="UTC-05:00":20261206T235900
+DTSTAMP:20261202T032808Z
+UID:f50eb4452e7bc3f0454defc8@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-trio-22/
+LOCATION:Robin des Bois\, 3933 av. du Parc-Lafontaine 514-288-1010
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-trio-22/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz jam avec Greg Amirault et invités
+DTSTART;TZID="UTC-05:00":20261206T160000
+DTEND;TZID="UTC-05:00":20261206T235900
+DTSTAMP:20261202T032808Z
+UID:f262458429a4307bdc3f3ece@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/jazz-jam-avec-greg-amirault-et-invites-2/
+LOCATION:Brasserie Beaubien\, 73 Beaubien E 514-495-8141
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/jazz-jam-avec-greg-amirault-et-in
+ vites-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Ménard Frédéric Darveau Alain Bastien
+DTSTART;TZID="UTC-05:00":20261206T170000
+DTEND;TZID="UTC-05:00":20261206T235900
+DTSTAMP:20261202T032808Z
+UID:7e2a8a4607927eee0a1dd075@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/robert-menard-frederic-darveau-alain-bastien-48/
+LOCATION:Chez Roger\, 2300 Rue Beaubien E 514-593-4200
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/robert-menard-frederic-darveau-al
+ ain-bastien-48/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Coral Egan Trio +21h
+DTSTART;TZID="UTC-05:00":20261206T190000
+DTEND;TZID="UTC-05:00":20261206T235900
+DTSTAMP:20261202T032808Z
+UID:715dac8ed32ce5791ddba2e6@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/coral-egan-trio-21h-13/var/ri-3.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-3.l
+ -L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Série Compositeurs Jazz : Lex French Omar Valdez Shahrzad Sabzeha
+ li Alex Lefaivre Mark Nelson
+DTSTART;TZID="UTC-05:00":20261206T203000
+DTEND;TZID="UTC-05:00":20261206T235900
+DTSTAMP:20261202T032808Z
+UID:e1e88a565f9aaad9ad868972@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/serie-compositeurs-jazz-lex-french-omar-valdez-shahrzad-sabzehali-alex-l
+ efaivre-mark-nelson/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/serie-compositeurs-jazz-lex-frenc
+ h-omar-valdez-shahrzad-sabzehali-alex-lefaivre-mark-nelson/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
+DTSTART;TZID="UTC-05:00":20261207T190000
+DTEND;TZID="UTC-05:00":20261207T235900
+DTSTAMP:20261202T032808Z
+UID:1cd6ab7d9135233fccc686c4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-14.l-L1
 LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
 STATUS:CONFIRMED
 URL:https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-2
- 1h30/var/ri-13.l-L1
+ 1h30/var/ri-14.l-L1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
-DTSTART;TZID="UTC-05:00":20261130T190000
-DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261201T030513Z
-UID:36c03966ffacf3574f7820f4@montreal-jazz-calendar
+DTSTART;TZID="UTC-05:00":20261207T190000
+DTEND;TZID="UTC-05:00":20261207T235900
+DTSTAMP:20261202T032808Z
+UID:f272ed298bab48d57a5ef75f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/august-mckinney-duncan-hunter-neale-max-keller/
+ s/august-mckinney-duncan-hunter-neale-max-keller/var/ri-1.l-L1
 STATUS:CONFIRMED
 URL:https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-nea
- le-max-keller/
+ le-max-keller/var/ri-1.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mardis Big Band - Joe Sullivan Big Band
+DTSTART;TZID="UTC-05:00":20261208T190000
+DTEND;TZID="UTC-05:00":20261208T235900
+DTSTAMP:20261202T032808Z
+UID:c78ec0a837daa57ddc5c6e21@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mardis-big-band-joe-sullivan-big-band-5/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mardis-big-band-joe-sullivan-big-
+ band-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Trio avec invités + jam session
+DTSTART;TZID="UTC-05:00":20261208T213000
+DTEND;TZID="UTC-05:00":20261208T235900
+DTSTAMP:20261202T032808Z
+UID:18ddb006fd71a3302a168823@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-trio-avec-invites-jam-session/var/ri-19.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites
+ -jam-session/var/ri-19.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261209T183000
+DTEND;TZID="UTC-05:00":20261209T235900
+DTSTAMP:20261202T032808Z
+UID:27cb0ee815feb89adc77c98c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-et-amis/var/ri-25.l-L1
+LOCATION:Café Passion\, 476 Victoria / Saint-Lambert 450-671-1405
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-25.l-L
+ 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercredi soir jazz -  Dani Fontana et invité.e.s
+DTSTART;TZID="UTC-05:00":20261209T200000
+DTEND;TZID="UTC-05:00":20261209T235900
+DTSTAMP:20261202T032808Z
+UID:99e60e2d47e70047ece55a98@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mercredi-soir-jazz-dani-fontana-et-invite-e-s/
+LOCATION:Brasserie Beaubien\, 73 Beaubien E 514-495-8141
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mercredi-soir-jazz-dani-fontana-e
+ t-invite-e-s/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MaB Jazz Trio : Thomas Durant et invités
+DTSTART;TZID="UTC-05:00":20261210T180000
+DTEND;TZID="UTC-05:00":20261210T235900
+DTSTAMP:20261202T032808Z
+UID:6a72dd8a0c02ff321c8ebc15@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-5.l-L1
+LOCATION:MaBrasserie\, 2300 Rue Holt 514-508-3309
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-in
+ vites-3/var/ri-5.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samuel Lechasseur Trio
+DTSTART;TZID="UTC-05:00":20261210T180000
+DTEND;TZID="UTC-05:00":20261210T235900
+DTSTAMP:20261202T032808Z
+UID:e12f2b15d636fddf0b8733cc@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/samuel-lechasseur-trio-6/var/ri-17.l-L1
+LOCATION:Nevski\, 75 rue Queen 514-397-0743
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-1
+ 7.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ron Di Lauro Sextet - Kind of Blue
+DTSTART;TZID="UTC-05:00":20261210T190000
+DTEND;TZID="UTC-05:00":20261210T235900
+DTSTAMP:20261202T032808Z
+UID:5c192ab05a84a335d1ad039d@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/ron-di-lauro-sextet-kind-of-blue-4/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-
+ 4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Benoit Paradis Trio
+DTSTART;TZID="UTC-05:00":20261210T200000
+DTEND;TZID="UTC-05:00":20261210T235900
+DTSTAMP:20261202T032808Z
+UID:924eef8cd8f26d5de4b87c31@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/benoit-paradis-trio-4/
+LOCATION:Maison de la culture Maisonneuve\, 4200 Ontario E 514-872-2200
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/benoit-paradis-trio-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emilie-Claire Barlow - La plus belle saison
+DTSTART;TZID="UTC-05:00":20261210T200000
+DTEND;TZID="UTC-05:00":20261210T235900
+DTSTAMP:20261202T032808Z
+UID:37180b96733f8a450bdde4ab@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/emilie-claire-barlow-la-plus-belle-saison-13/
+LOCATION:Salle Pauline-Julien\, 15615 boul. Gouin O / 514-626-1616
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-bell
+ e-saison-13/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Floww + Tetraterium
+DTSTART;TZID="UTC-05:00":20261210T210000
+DTEND;TZID="UTC-05:00":20261210T235900
+DTSTAMP:20261202T032808Z
+UID:5d39ee730a5de7c5764d0de4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/floww-tetraterium/
+LOCATION:Balattou\, 4372 St-Laurent 514-845-5447
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/floww-tetraterium/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261211T170000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:db13f57297b05bafa2e8b368@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-trio-23/
+LOCATION:Bar Le West\, 1562 Mont-Royal E/438-386-1110
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-trio-23/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ayelet Rose Gottlieb et Samuel Bonnet
+DTSTART;TZID="UTC-05:00":20261211T183000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:f78729f72d76528edc7827b8@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/ayelet-rose-gottlieb-et-samuel-bonnet-2/
+LOCATION:Café Shaïka\, 5526 Sherbrooke O / 514-482-3898
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bo
+ nnet-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sarahmée
+DTSTART;TZID="UTC-05:00":20261211T190000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:1f191c1f87dcb69d0e4d75dd@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/sarahmee-2/
+LOCATION:Salle Désilets (Cégep Marie-Victorin)\, 7000 Marie-Victorin 514
+ -328-3878
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/sarahmee-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yannick Rieu 4tet joue Coltrane
+DTSTART;TZID="UTC-05:00":20261211T190000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:67a971be6b964d73b940670a@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/yannick-rieu-4tet-joue-coltrane/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carl Mayotte Jonathan Barber et Yannick Anctil +21h45
+DTSTART;TZID="UTC-05:00":20261211T193000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:f7832226a67400eb61264726@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/carl-mayotte-jonathan-barber-et-yannick-anctil-21h45/
+LOCATION:Upstairs Jazz Bar et Grill\, 1254 Mackay 514-931-6808
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/carl-mayotte-jonathan-barber-et-y
+ annick-anctil-21h45/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chant Jazz - Faculté de musique de l'UdeM
+DTSTART;TZID="UTC-05:00":20261211T193000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:de8d510e798440e78bca08b0@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/chant-jazz-faculte-de-musique-de-ludem-10/
+LOCATION:Maison de la culture Côte-des-Neiges\, 5290 Côte-des-Neiges 514
+ -872-6889
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/chant-jazz-faculte-de-musique-de-
+ ludem-10/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Salomé Perli 4tet
+DTSTART;TZID="UTC-05:00":20261211T203000
+DTEND;TZID="UTC-05:00":20261211T235900
+DTSTAMP:20261202T032808Z
+UID:bfc359c63ffcdb1c3a03ac7d@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/salome-perli-4tet/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/salome-perli-4tet/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:James Gelfand XMas Trio avec Morgan Moore Jim Doxas + Ron Di Lauro
+DTSTART;TZID="UTC-05:00":20261212T190000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:6fba0f68494ab199239eca06@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/james-gelfand-xmas-trio-avec-morgan-moore-jim-doxas-ron-di-lauro/
+LOCATION:Upstairs Jazz Bar et Grill\, 1254 Mackay 514-931-6808
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/james-gelfand-xmas-trio-avec-morg
+ an-moore-jim-doxas-ron-di-lauro/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yannick Rieu 4tet joue Coltrane
+DTSTART;TZID="UTC-05:00":20261212T190000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:2e902e68b7616254bd8345c4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/yannick-rieu-4tet-joue-coltrane-2/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane-2
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:B. Good Trio - Al McLean Steve Amirault Brandon Goodwin
+DTSTART;TZID="UTC-05:00":20261212T193000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:64ea6d1b8c317a3c4cf2ed46@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/b-good-trio-al-mclean-steve-amirault-brandon-goodwin/
+LOCATION:Le Billy\, 4019 Wellington
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/b-good-trio-al-mclean-steve-amira
+ ult-brandon-goodwin/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PNP Jazz présente les 3P - Federico Penserini Alain Picotte Perry
+  Pansieri
+DTSTART;TZID="UTC-05:00":20261212T193000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:4fd216b51072208af33d90ac@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/pnp-jazz-presente-les-3p-federico-penserini-alain-picotte-perry-pansieri
+ -3/
+LOCATION:Centre d'Art de Montréal\, 1832 William / 514-667-2270
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/pnp-jazz-presente-les-3p-federico
+ -penserini-alain-picotte-perry-pansieri-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Taurey Butler - Classiques des Fêtes
+DTSTART;TZID="UTC-05:00":20261212T193000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:ee3a17daf140005a60f1d0c0@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/taurey-butler-classiques-des-fetes/
+LOCATION:Église Unie Valois\, 70 Belmont Pointe-Claire
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/taurey-butler-classiques-des-fete
+ s/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trio Choro de Quintal
+DTSTART;TZID="UTC-05:00":20261212T193000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:a27524f39915fc82ada592ac@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/trio-choro-de-quintal-2/
+LOCATION:La Brassée\, 2522 Beaubien E
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/trio-choro-de-quintal-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le Noël de Charlie Brown - Anna Bel Trio
+DTSTART;TZID="UTC-05:00":20261212T200000
+DTEND;TZID="UTC-05:00":20261212T235900
+DTSTAMP:20261202T032808Z
+UID:c4919be83957b8c96219279e@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/le-noel-de-charlie-brown-anna-bel-trio/
+LOCATION:Salle Désilets (Cégep Marie-Victorin)\, 7000 Marie-Victorin 514
+ -328-3878
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/le-noel-de-charlie-brown-anna-bel
+ -trio/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Ménard Richard Beaudet Frédéric Darveau Alain Bastien
+DTSTART;TZID="UTC-05:00":20261213T170000
+DTEND;TZID="UTC-05:00":20261213T235900
+DTSTAMP:20261202T032808Z
+UID:bcc14557e0233860d55dc615@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/robert-menard-richard-beaudet-frederic-darveau-alain-bastien-3/
+LOCATION:Chez Roger\, 2300 Rue Beaubien E 514-593-4200
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/robert-menard-richard-beaudet-fre
+ deric-darveau-alain-bastien-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz vocal avec Annie Gagné et Denis Campeau
+DTSTART;TZID="UTC-05:00":20261213T183000
+DTEND;TZID="UTC-05:00":20261213T235900
+DTSTAMP:20261202T032808Z
+UID:a897d06a42c4d5e21b01330b@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/jazz-vocal-avec-annie-gagne-et-denis-campeau-10/
+LOCATION:Brasserie artisanale Les sans-taverne\, Bâtiment 7 - 1900 rue Le
+  Ber Pointe-St-Charles 514-536-0134
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/jazz-vocal-avec-annie-gagne-et-de
+ nis-campeau-10/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Coral Egan Trio +21h
+DTSTART;TZID="UTC-05:00":20261213T190000
+DTEND;TZID="UTC-05:00":20261213T235900
+DTSTAMP:20261202T032808Z
+UID:3d3d520abd06989aa7b5da40@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/coral-egan-trio-21h-13/var/ri-4.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-4.l
+ -L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Altsys Jazz Orchestra célèbre le temps des Fêtes
+DTSTART;TZID="UTC-05:00":20261213T200000
+DTEND;TZID="UTC-05:00":20261213T235900
+DTSTAMP:20261202T032808Z
+UID:8ca6c91c811ac7da42437398@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/altsys-jazz-orchestra-celebre-le-temps-des-fetes/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/altsys-jazz-orchestra-celebre-le-
+ temps-des-fetes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
+DTSTART;TZID="UTC-05:00":20261214T190000
+DTEND;TZID="UTC-05:00":20261214T235900
+DTSTAMP:20261202T032808Z
+UID:cc22e74447d15158d621390b@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-15.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-2
+ 1h30/var/ri-15.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
+DTSTART;TZID="UTC-05:00":20261214T190000
+DTEND;TZID="UTC-05:00":20261214T235900
+DTSTAMP:20261202T032808Z
+UID:2ec77929b4f4891f6220cb12@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/august-mckinney-duncan-hunter-neale-max-keller/var/ri-2.l-L1
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-nea
+ le-max-keller/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s
-DTSTART;TZID="UTC-05:00":20261130T190000
-DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261201T030513Z
-UID:d324089e4b12c6157296b779@montreal-jazz-calendar
+DTSTART;TZID="UTC-05:00":20261214T190000
+DTEND;TZID="UTC-05:00":20261214T235900
+DTSTAMP:20261202T032808Z
+UID:e03a82a5ef9c831db16584ac@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-4/
+ s/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-5/
 LOCATION:Restaurant Au 14\, 14 Prince-Arthur O
 STATUS:CONFIRMED
 URL:https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitc
- hell-et-amies-4/
+ hell-et-amies-5/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Combo jazz - dir. André Leroux
-DTSTART;TZID="UTC-05:00":20261130T193000
-DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261201T030513Z
-UID:0ab262e560fb59558b0449c5@montreal-jazz-calendar
+SUMMARY:Taurey Butler Trio - Le Noël de Charlie Brown
+DTSTART;TZID="UTC-05:00":20261215T180000
+DTEND;TZID="UTC-05:00":20261215T235900
+DTSTAMP:20261202T032808Z
+UID:49299235a8548aca4d32652d@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/combo-jazz-dir-andre-leroux/
-LOCATION:Conservatoire de musique de Montréal\, 4750 Henri-Julien 514-873
- -4031
+ s/taurey-butler-trio-le-noel-de-charlie-brown/
+LOCATION:Musée des beaux-arts de Montréal - Salle Bourgie\, 1339 Sherbro
+ oke O 514-285-2000
 STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/combo-jazz-dir-andre-leroux/
+URL:https://sortiesjazznights.com/events/taurey-butler-trio-le-noel-de-cha
+ rlie-brown/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Orchestre de jazz de McGill I : Mary Lou Williams et Carla Bley : 
- Des voix originales
-DTSTART;TZID="UTC-05:00":20261130T193000
-DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261201T030513Z
-UID:80c8abba5aae41038e77d790@montreal-jazz-calendar
+SUMMARY:Mardis Big Band - Altsys Orchestra
+DTSTART;TZID="UTC-05:00":20261215T190000
+DTEND;TZID="UTC-05:00":20261215T235900
+DTSTAMP:20261202T032808Z
+UID:6af485f17537e28479cda2ea@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/orchestre-de-jazz-de-mcgill-i-mary-lou-williams-et-carla-bley-des-voix-o
- riginales/
-LOCATION:Université McGill - Salle Tanna Schulich\, 527 Sherbrooke O / 51
- 4-398-4547
+ s/mardis-big-band-altsys-orchestra-4/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
 STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/orchestre-de-jazz-de-mcgill-i-mar
- y-lou-williams-et-carla-bley-des-voix-originales/
+URL:https://sortiesjazznights.com/events/mardis-big-band-altsys-orchestra-
+ 4/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Stella White Quartet + jam !
-DTSTART;TZID="UTC-05:00":20261130T203000
-DTEND;TZID="UTC-05:00":20261130T235900
-DTSTAMP:20261201T030513Z
-UID:ed8068028a0a80427129ca3d@montreal-jazz-calendar
+SUMMARY:Lorraine Desmarais Trio + Jean-Pierre Zanella : Jazz pour Noël
+DTSTART;TZID="UTC-05:00":20261215T193000
+DTEND;TZID="UTC-05:00":20261215T235900
+DTSTAMP:20261202T032808Z
+UID:7a978374b9887baa6f10b02f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/stella-white-quartet-jam/
+ s/lorraine-desmarais-trio-jean-pierre-zanella-jazz-pour-noel/
+LOCATION:Théâtre Gilles-Vigneault\, 118 Rue de la Gare / St-Jérôme / 4
+ 50-432-0660
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/lorraine-desmarais-trio-jean-pier
+ re-zanella-jazz-pour-noel/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Trio avec invités + jam session
+DTSTART;TZID="UTC-05:00":20261215T213000
+DTEND;TZID="UTC-05:00":20261215T235900
+DTSTAMP:20261202T032808Z
+UID:5a22ff2bb4748be433584361@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-trio-avec-invites-jam-session/var/ri-20.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites
+ -jam-session/var/ri-20.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Ri
+ vard plus ami.e.s
+DTSTART;TZID="UTC-05:00":20261216T173000
+DTEND;TZID="UTC-05:00":20261216T235900
+DTSTAMP:20261202T032808Z
+UID:b9df3974c2d84016d97395de@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/tchin-tchin-claude-thibault-claude-chap-chapleau-sophie-rivard-eric-st-j
+ ean-orlando-cabrera/
+LOCATION:Bar Le West\, 1562 Mont-Royal E/438-386-1110
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/tchin-tchin-claude-thibault-claud
+ e-chap-chapleau-sophie-rivard-eric-st-jean-orlando-cabrera/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261216T183000
+DTEND;TZID="UTC-05:00":20261216T235900
+DTSTAMP:20261202T032808Z
+UID:b1b6dd5cf976ed6d1df005c8@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-et-amis/var/ri-26.l-L1
+LOCATION:Café Passion\, 476 Victoria / Saint-Lambert 450-671-1405
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-26.l-L
+ 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercredi soir jazz -  JS Williams et invité.e.s : pré-lancement 
+ « Capitol Blue »
+DTSTART;TZID="UTC-05:00":20261216T200000
+DTEND;TZID="UTC-05:00":20261216T235900
+DTSTAMP:20261202T032808Z
+UID:0883f343a25514eb1e9c97c5@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mercredi-soir-jazz-js-williams-et-invite-e-s-pre-lancement-capitol-blue/
+LOCATION:Brasserie Beaubien\, 73 Beaubien E 514-495-8141
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mercredi-soir-jazz-js-williams-et
+ -invite-e-s-pre-lancement-capitol-blue/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MaB Jazz Trio : Thomas Durant et invités
+DTSTART;TZID="UTC-05:00":20261217T180000
+DTEND;TZID="UTC-05:00":20261217T235900
+DTSTAMP:20261202T032808Z
+UID:8d58177a7960346275836e5c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-6.l-L1
+LOCATION:MaBrasserie\, 2300 Rue Holt 514-508-3309
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-in
+ vites-3/var/ri-6.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samuel Lechasseur Trio
+DTSTART;TZID="UTC-05:00":20261217T180000
+DTEND;TZID="UTC-05:00":20261217T235900
+DTSTAMP:20261202T032808Z
+UID:f421c997ebf1c767b0f8c67e@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/samuel-lechasseur-trio-6/var/ri-18.l-L1
+LOCATION:Nevski\, 75 rue Queen 514-397-0743
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-1
+ 8.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
+DTSTART;TZID="UTC-05:00":20261217T190000
+DTEND;TZID="UTC-05:00":20261217T235900
+DTSTAMP:20261202T032808Z
+UID:9dbd18c278031e132121f63c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/daniel-thouin-trio-le-noel-de-charlie-brown-2/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-cha
+ rlie-brown-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz Jam : Melody & The Mellow Tones avec Mélodie Vanier et ami.e
+ .s
+DTSTART;TZID="UTC-05:00":20261217T200000
+DTEND;TZID="UTC-05:00":20261217T235900
+DTSTAMP:20261202T032808Z
+UID:28aced4b4835cf8f1f6effa6@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/jazz-jam-melody-the-mellow-tones-avec-melodie-vanier-et-ami-e-s/
+LOCATION:Verre Bouteille\, 2112 Mont-Royal E / 514-521-9409
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/jazz-jam-melody-the-mellow-tones-
+ avec-melodie-vanier-et-ami-e-s/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lorraine Desmarais Trio + Jean-Pierre Zanella : Jazz pour Noël
+DTSTART;TZID="UTC-05:00":20261217T200000
+DTEND;TZID="UTC-05:00":20261217T235900
+DTSTAMP:20261202T032808Z
+UID:73600daae2ed98fd290ca798@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/lorraine-desmarais-trio-jean-pierre-zanella-jazz-pour-noel-2/
+LOCATION:Théâtre de la Ville (Longueuil)\, 150 Gentilly E / 450-670-1616
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/lorraine-desmarais-trio-jean-pier
+ re-zanella-jazz-pour-noel-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
+DTSTART;TZID="UTC-05:00":20261218T190000
+DTEND;TZID="UTC-05:00":20261218T235900
+DTSTAMP:20261202T032808Z
+UID:e72cc0e3cd864c444791d803@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/daniel-thouin-trio-le-noel-de-charlie-brown-3/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-cha
+ rlie-brown-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Électrique Jazz 4tet - François A. Ouimet Guillaume Dostaler Cha
+ rles Bellerose Charles Beauregard
+DTSTART;TZID="UTC-05:00":20261218T190000
+DTEND;TZID="UTC-05:00":20261218T235900
+DTSTAMP:20261202T032808Z
+UID:097943638e406e6fd5216441@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/electrique-jazz-4tet-francois-a-ouimet-guillaume-dostaler-charles-beller
+ ose-charles-beauregard/
+LOCATION:Bar Le West\, 1562 Mont-Royal E/438-386-1110
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/electrique-jazz-4tet-francois-a-o
+ uimet-guillaume-dostaler-charles-bellerose-charles-beauregard/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Isabella Hallia - concert de lancement « A Formal Introduction »
+  +22h
+DTSTART;TZID="UTC-05:00":20261218T200000
+DTEND;TZID="UTC-05:00":20261218T235900
+DTSTAMP:20261202T032808Z
+UID:62499996562e351d4e6cf4b7@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/isabella-hallia-concert-de-lancement-a-formal-introduction/
+LOCATION:Magpie Magique\, 4670 rue Saint-Denis 514-759-6247
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/isabella-hallia-concert-de-lancem
+ ent-a-formal-introduction/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christian Cardinal 4tet et invités
+DTSTART;TZID="UTC-05:00":20261219T190000
+DTEND;TZID="UTC-05:00":20261219T235900
+DTSTAMP:20261202T032808Z
+UID:53552987435a4441ae590f95@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/christian-cardinal-4tet-et-invites-2/
+LOCATION:La Brassée\, 2522 Beaubien E
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/christian-cardinal-4tet-et-invite
+ s-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Normand Guilbeault Ensemble - Hommage à Mingus
+DTSTART;TZID="UTC-05:00":20261219T190000
+DTEND;TZID="UTC-05:00":20261219T235900
+DTSTAMP:20261202T032808Z
+UID:d9118d7bdaab65fdcdde499f@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/normand-guilbeault-ensemble-hommage-a-mingus/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/normand-guilbeault-ensemble-homma
+ ge-a-mingus/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Loui
+ s-Jean Cormier Chœur Métropolitain Yannick Nézet-Séguin et l'Orchestre
+  Métropolitain
+DTSTART;TZID="UTC-05:00":20261219T193000
+DTEND;TZID="UTC-05:00":20261219T235900
+DTSTAMP:20261202T032808Z
+UID:fdad2d7f295e04393c9a2f03@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/des-airs-de-fetes-dominique-fils-aime-elisabeth-st-gelais-louis-jean-cor
+ mier-choeur-metropolitain-yannick-nezet-seguin-et-lorchestre-metropolitain
+ /
+LOCATION:La Maison symphonique\, 1600 St-Urbain (Place des Arts) 514-842-2
+ 112
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/des-airs-de-fetes-dominique-fils-
+ aime-elisabeth-st-gelais-louis-jean-cormier-choeur-metropolitain-yannick-n
+ ezet-seguin-et-lorchestre-metropolitain/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vi
+ ncent Dessureault Olivier Tanguay
+DTSTART;TZID="UTC-05:00":20261219T200000
+DTEND;TZID="UTC-05:00":20261219T235900
+DTSTAMP:20261202T032808Z
+UID:de16e8ab88ea112405f0f0a3@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/anna-bel-trio-le-noel-de-charlie-brown-avec-annabelle-gagno-vincent-dess
+ ureault-olivier-tanguay/
+LOCATION:Verre Bouteille\, 2112 Mont-Royal E / 514-521-9409
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/anna-bel-trio-le-noel-de-charlie-
+ brown-avec-annabelle-gagno-vincent-dessureault-olivier-tanguay/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Frank Lozano Gentiane MG Alex Leblanc Michel Lambert
+DTSTART;TZID="UTC-05:00":20261219T203000
+DTEND;TZID="UTC-05:00":20261219T235900
+DTSTAMP:20261202T032808Z
+UID:91ad3e9ea938d3d7605ef777@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/frank-lozano-gentiane-mg-alex-leblanc-michel-lambert/
 LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
 STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/stella-white-quartet-jam/
+URL:https://sortiesjazznights.com/events/frank-lozano-gentiane-mg-alex-leb
+ lanc-michel-lambert/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Loui
+ s-Jean Cormier Chœur Métropolitain Yannick Nézet-Séguin et l'Orchestre
+  Métropolitain
+DTSTART;TZID="UTC-05:00":20261220T110000
+DTEND;TZID="UTC-05:00":20261220T235900
+DTSTAMP:20261202T032808Z
+UID:7d044460d6c12a70927305c7@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/des-airs-de-fetes-dominique-fils-aime-elisabeth-st-gelais-louis-jean-cor
+ mier-choeur-metropolitain-yannick-nezet-seguin-et-lorchestre-metropolitain
+ -2/
+LOCATION:La Maison symphonique\, 1600 St-Urbain (Place des Arts) 514-842-2
+ 112
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/des-airs-de-fetes-dominique-fils-
+ aime-elisabeth-st-gelais-louis-jean-cormier-choeur-metropolitain-yannick-n
+ ezet-seguin-et-lorchestre-metropolitain-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Loui
+ s-Jean Cormier Chœur Métropolitain Yannick Nézet-Séguin et l'Orchestre
+  Métropolitain
+DTSTART;TZID="UTC-05:00":20261220T150000
+DTEND;TZID="UTC-05:00":20261220T235900
+DTSTAMP:20261202T032808Z
+UID:54eb6885238a6e714f8b05fc@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/des-airs-de-fetes-dominique-fils-aime-elisabeth-st-gelais-louis-jean-cor
+ mier-choeur-metropolitain-yannick-nezet-seguin-et-lorchestre-metropolitain
+ -3/
+LOCATION:La Maison symphonique\, 1600 St-Urbain (Place des Arts) 514-842-2
+ 112
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/des-airs-de-fetes-dominique-fils-
+ aime-elisabeth-st-gelais-louis-jean-cormier-choeur-metropolitain-yannick-n
+ ezet-seguin-et-lorchestre-metropolitain-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mood Jazz Trio
+DTSTART;TZID="UTC-05:00":20261220T170000
+DTEND;TZID="UTC-05:00":20261220T235900
+DTSTAMP:20261202T032808Z
+UID:de06cb94b74d10003974a128@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mood-jazz-trio/
+LOCATION:Brasserie artisanale Les sans-taverne\, Bâtiment 7 - 1900 rue Le
+  Ber Pointe-St-Charles 514-536-0134
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mood-jazz-trio/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Ménard Maxime St-Pierre François D'Amours Frédéric Darv
+ eau Alain Bastien
+DTSTART;TZID="UTC-05:00":20261220T170000
+DTEND;TZID="UTC-05:00":20261220T235900
+DTSTAMP:20261202T032808Z
+UID:9a05d5898da1e8a6006cf9a5@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/robert-menard-frederic-darveau-alain-bastien-richard-beaudet/
+LOCATION:Chez Roger\, 2300 Rue Beaubien E 514-593-4200
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/robert-menard-frederic-darveau-al
+ ain-bastien-richard-beaudet/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vi
+ ncent Dessureault Olivier Tanguay
+DTSTART;TZID="UTC-05:00":20261220T200000
+DTEND;TZID="UTC-05:00":20261220T235900
+DTSTAMP:20261202T032808Z
+UID:cc81bd4df729431fd6b08d7f@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/anna-bel-trio-le-noel-de-charlie-brown-avec-annabelle-gagnon-vincent-des
+ sureault-olivier-tanguay/
+LOCATION:Verre Bouteille\, 2112 Mont-Royal E / 514-521-9409
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/anna-bel-trio-le-noel-de-charlie-
+ brown-avec-annabelle-gagnon-vincent-dessureault-olivier-tanguay/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PKW Organ Trio - Ted Perry Geoffrey Kim Jacob Wutzke
+DTSTART;TZID="UTC-05:00":20261220T200000
+DTEND;TZID="UTC-05:00":20261220T235900
+DTSTAMP:20261202T032808Z
+UID:cd252cd54ae72760c1efb617@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/pkw-organ-trio-ted-perry-geoffrey-kim-jacob-wutzke/
+LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/pkw-organ-trio-ted-perry-geoffrey
+ -kim-jacob-wutzke/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
+DTSTART;TZID="UTC-05:00":20261221T190000
+DTEND;TZID="UTC-05:00":20261221T235900
+DTSTAMP:20261202T032808Z
+UID:2c3976a0875a69f9967f6d17@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-16.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-2
+ 1h30/var/ri-16.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
+DTSTART;TZID="UTC-05:00":20261221T190000
+DTEND;TZID="UTC-05:00":20261221T235900
+DTSTAMP:20261202T032808Z
+UID:399cee0fb10597007eb6777c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/august-mckinney-duncan-hunter-neale-max-keller/var/ri-3.l-L1
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-nea
+ le-max-keller/var/ri-3.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lorraine Desmarais Trio avec l’Orchestre du Festival Classica - 
+ Hommage symphonique à l’univers musical du Noël de Charlie Brown
+DTSTART;TZID="UTC-05:00":20261222T190000
+DTEND;TZID="UTC-05:00":20261222T235900
+DTSTAMP:20261202T032808Z
+UID:550125a870cd59eb9d10b1ad@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/lorraine-desmarais-trio-avec-lorchestre-du-festival-classica-hommage-sym
+ phonique-a-lunivers-musical-du-noel-de-charlie-brown/
+LOCATION:La Maison symphonique\, 1600 St-Urbain (Place des Arts) 514-842-2
+ 112
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/lorraine-desmarais-trio-avec-lorc
+ hestre-du-festival-classica-hommage-symphonique-a-lunivers-musical-du-noel
+ -de-charlie-brown/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Touche Manouche - jam manouche mensuel
+DTSTART;TZID="UTC-05:00":20261222T193000
+DTEND;TZID="UTC-05:00":20261222T235900
+DTSTAMP:20261202T032808Z
+UID:b9b5801ad6c2a93ed5ad1fb6@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/la-touche-manouche-jam-manouche-mensuel-4/
+LOCATION:La Brassée\, 2522 Beaubien E
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/la-touche-manouche-jam-manouche-m
+ ensuel-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Trio avec invités + jam session
+DTSTART;TZID="UTC-05:00":20261222T213000
+DTEND;TZID="UTC-05:00":20261222T235900
+DTSTAMP:20261202T032808Z
+UID:e0a31d0328d2bf12c71f85e5@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-trio-avec-invites-jam-session/var/ri-21.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites
+ -jam-session/var/ri-21.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261223T183000
+DTEND;TZID="UTC-05:00":20261223T235900
+DTSTAMP:20261202T032808Z
+UID:6081f58cc1b1a3324055309c@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-et-amis/var/ri-27.l-L1
+LOCATION:Café Passion\, 476 Victoria / Saint-Lambert 450-671-1405
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-27.l-L
+ 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
+DTSTART;TZID="UTC-05:00":20261223T190000
+DTEND;TZID="UTC-05:00":20261223T235900
+DTSTAMP:20261202T032808Z
+UID:6c99797e86d9fc0718e9179d@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/daniel-thouin-trio-le-noel-de-charlie-brown-4/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-cha
+ rlie-brown-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MaB Jazz Trio : Thomas Durant et invités
+DTSTART;TZID="UTC-05:00":20261224T180000
+DTEND;TZID="UTC-05:00":20261224T235900
+DTSTAMP:20261202T032808Z
+UID:74e7d49a8edb047a2435e5b4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-7.l-L1
+LOCATION:MaBrasserie\, 2300 Rue Holt 514-508-3309
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-in
+ vites-3/var/ri-7.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samuel Lechasseur Trio
+DTSTART;TZID="UTC-05:00":20261224T180000
+DTEND;TZID="UTC-05:00":20261224T235900
+DTSTAMP:20261202T032808Z
+UID:679c96c23255e9e2bf93859f@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/samuel-lechasseur-trio-6/var/ri-19.l-L1
+LOCATION:Nevski\, 75 rue Queen 514-397-0743
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-1
+ 9.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jean-Michel Pilc Trio
+DTSTART;TZID="UTC-05:00":20261226T190000
+DTEND;TZID="UTC-05:00":20261226T235900
+DTSTAMP:20261202T032808Z
+UID:30885acb3b4b838ee3b20ab4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/jean-michel-pilc-trio-2/
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/jean-michel-pilc-trio-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Ménard Frédéric Darveau Alain Bastien
+DTSTART;TZID="UTC-05:00":20261227T170000
+DTEND;TZID="UTC-05:00":20261227T235900
+DTSTAMP:20261202T032808Z
+UID:6f5d19bae21234b6dc058d7a@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/robert-menard-frederic-darveau-alain-bastien-49/
+LOCATION:Chez Roger\, 2300 Rue Beaubien E 514-593-4200
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/robert-menard-frederic-darveau-al
+ ain-bastien-49/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
+DTSTART;TZID="UTC-05:00":20261228T190000
+DTEND;TZID="UTC-05:00":20261228T235900
+DTSTAMP:20261202T032808Z
+UID:3395cb6fb54286796293fa3b@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-17.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-2
+ 1h30/var/ri-17.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
+DTSTART;TZID="UTC-05:00":20261228T190000
+DTEND;TZID="UTC-05:00":20261228T235900
+DTSTAMP:20261202T032808Z
+UID:0d59e3a31dcd3bae7b1e77ac@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/august-mckinney-duncan-hunter-neale-max-keller/var/ri-4.l-L1
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-nea
+ le-max-keller/var/ri-4.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s
+DTSTART;TZID="UTC-05:00":20261228T190000
+DTEND;TZID="UTC-05:00":20261228T235900
+DTSTAMP:20261202T032808Z
+UID:3a4ad71240eb499e856a6c7b@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-6/
+LOCATION:Restaurant Au 14\, 14 Prince-Arthur O
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitc
+ hell-et-amies-6/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Bellegarde Trio avec invités + jam session
+DTSTART;TZID="UTC-05:00":20261229T213000
+DTEND;TZID="UTC-05:00":20261229T235900
+DTSTAMP:20261202T032808Z
+UID:8c257f7023a6ff9aa8d32007@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/alex-bellegarde-trio-avec-invites-jam-session/var/ri-22.l-L1
+LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites
+ -jam-session/var/ri-22.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John Klepko Trio
+DTSTART;TZID="UTC-05:00":20261230T183000
+DTEND;TZID="UTC-05:00":20261230T235900
+DTSTAMP:20261202T032808Z
+UID:a2a96b332b3a17db48e8aabe@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/john-klepko-et-amis/var/ri-28.l-L1
+LOCATION:Café Passion\, 476 Victoria / Saint-Lambert 450-671-1405
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-28.l-L
+ 1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MaB Jazz Trio : Thomas Durant et invités
+DTSTART;TZID="UTC-05:00":20261231T180000
+DTEND;TZID="UTC-05:00":20261231T235900
+DTSTAMP:20261202T032808Z
+UID:ed15ce60590a7f1f5c17aaa3@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-8.l-L1
+LOCATION:MaBrasserie\, 2300 Rue Holt 514-508-3309
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-in
+ vites-3/var/ri-8.l-L1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samuel Lechasseur Trio
+DTSTART;TZID="UTC-05:00":20261231T180000
+DTEND;TZID="UTC-05:00":20261231T235900
+DTSTAMP:20261202T032808Z
+UID:75c38d0ad48cce7321738fd4@montreal-jazz-calendar
+CATEGORIES:Jazz
+DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
+ s/samuel-lechasseur-trio-6/var/ri-20.l-L1
+LOCATION:Nevski\, 75 rue Queen 514-397-0743
+STATUS:CONFIRMED
+URL:https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-2
+ 0.l-L1
 END:VEVENT
 END:VCALENDAR
