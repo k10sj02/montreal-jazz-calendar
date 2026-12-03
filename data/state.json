@@ -1,94 +1,6 @@
 {
-  "updated": "2026-12-01T22:28:08.188473-05:00",
+  "updated": "2026-12-03T03:10:01.167599-05:00",
   "events": {
-    "c55ca076b2ae4eeab2de3030@montreal-jazz-calendar": {
-      "source_id": "event_71379_0",
-      "title": "Mardis Big Band - Yves Turgeon et le Big Band'YT",
-      "start": "2026-12-01T19:00:00-05:00",
-      "end": "2026-12-01T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/mardis-big-band-yves-turgeon-et-le-big-bandyt-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "11a71e44a1fd47eeae10f546@montreal-jazz-calendar": {
-      "source_id": "event_71396_0",
-      "title": "Julián Gutiérrez et l'Ensemble de musiques du monde de l’UdeM + jazz",
-      "start": "2026-12-01T19:30:00-05:00",
-      "end": "2026-12-01T23:59:00-05:00",
-      "venue": "Université de Montréal - Salle Claude Champagne",
-      "address": "220 Vincent-d'Indy 514-343-6427",
-      "url": "https://sortiesjazznights.com/events/julian-gutierrez-et-lensemble-de-musiques-du-monde-de-ludem-jazz/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "84c1556d08456a9cdfe517d1@montreal-jazz-calendar": {
-      "source_id": "event_71131_0",
-      "title": "Mardi Spaghetti : Lily Finnegan Will Greene / Aaron Leany Ben Brown Karl A Rozenkovic / Mona Mojo Daniel Nashville Daniel Corrigan",
-      "start": "2026-12-01T20:00:00-05:00",
-      "end": "2026-12-01T23:59:00-05:00",
-      "venue": "Casa del Popolo",
-      "address": "4873 St-Laurent 514-284-3804",
-      "url": "https://sortiesjazznights.com/events/mardi-spaghetti-lily-finnegan-will-greene-aaron-leany-ben-brown-karl-a-rozenkovic-mona-mojo-daniel-nashville-daniel-corrigan/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e4384b509c1b772add4c309c@montreal-jazz-calendar": {
-      "source_id": "event_67869_0",
-      "title": "Jazz jam Rive-Sud avec le Mood Jazz Trio - Adel Jouini André Asselin Pierre Goguen",
-      "start": "2026-12-01T20:30:00-05:00",
-      "end": "2026-12-01T23:59:00-05:00",
-      "venue": "Pub Le Vieux (Boucherville)",
-      "address": "650 Boul. du Fort-Saint-Louis Boucherville 450-655-9117",
-      "url": "https://sortiesjazznights.com/events/jazz-jam-rive-sud-avec-le-mood-jazz-trio-adel-jouini-andre-asselin-pierre-goguen-6/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c7956c1a0d3ad1c9fbc505dc@montreal-jazz-calendar": {
-      "source_id": "event_61330_18",
-      "title": "Alex Bellegarde Trio avec invités + jam session",
-      "start": "2026-12-01T21:30:00-05:00",
-      "end": "2026-12-01T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-18.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "7abc6459ea40a57b397f569a@montreal-jazz-calendar": {
-      "source_id": "event_55012_24",
-      "title": "John Klepko Trio",
-      "start": "2026-12-02T18:30:00-05:00",
-      "end": "2026-12-02T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-24.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "120baa9e641b5809d686a4df@montreal-jazz-calendar": {
-      "source_id": "event_67814_15",
-      "title": "Mat Jon 4tet",
-      "start": "2026-12-02T18:30:00-05:00",
-      "end": "2026-12-02T23:59:00-05:00",
-      "venue": "Marcus Restaurant - Hotel Four Seasons",
-      "address": "1440 Rue de la Montagne Montréal 514-843-2525",
-      "url": "https://sortiesjazznights.com/events/mat-jon-4tet-4/var/ri-15.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2f54d1fd7ac8f9c76827edf2@montreal-jazz-calendar": {
-      "source_id": "event_71370_0",
-      "title": "Mercredi soir jazz - Tevet Sela Pierre François",
-      "start": "2026-12-02T20:00:00-05:00",
-      "end": "2026-12-02T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-tevet-sela-pierre-francois/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "5b1647330711a7e84d6e2fa6@montreal-jazz-calendar": {
       "source_id": "event_60744_4",
       "title": "MaB Jazz Trio : Thomas Durant et invités",
@@ -331,6 +243,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "eb72583cdc9fa2ac0a77abd6@montreal-jazz-calendar": {
+      "source_id": "event_71483_0",
+      "title": "Délicieux et délirant jam manouche avec Marie-Andrée Joly et ami.e.s",
+      "start": "2026-12-06T16:00:00-05:00",
+      "end": "2026-12-06T23:59:00-05:00",
+      "venue": "Café Komma Rosta",
+      "address": "5300 Wellington 438-375-4265",
+      "url": "https://sortiesjazznights.com/events/delicieux-et-delirant-jam-manouche-avec-marie-andree-joly-et-ami-e-s/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "f262458429a4307bdc3f3ece@montreal-jazz-calendar": {
       "source_id": "event_71371_0",
       "title": "Jazz jam avec Greg Amirault et invités",
@@ -419,6 +342,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "b562642f0789d4377b41c2f9@montreal-jazz-calendar": {
+      "source_id": "event_71484_0",
+      "title": "Délicieux et délirant jam manouche avec Marie-Andrée Joly et ami.e.s",
+      "start": "2026-12-09T17:30:00-05:00",
+      "end": "2026-12-09T23:59:00-05:00",
+      "venue": "Bar Le West",
+      "address": "1562 Mont-Royal E/438-386-1110",
+      "url": "https://sortiesjazznights.com/events/delicieux-et-delirant-jam-manouche-avec-marie-andree-joly-et-ami-e-s-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "27cb0ee815feb89adc77c98c@montreal-jazz-calendar": {
       "source_id": "event_55012_25",
       "title": "John Klepko Trio",
@@ -438,6 +372,17 @@
       "venue": "Brasserie Beaubien",
       "address": "73 Beaubien E 514-495-8141",
       "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-dani-fontana-et-invite-e-s/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "5959d04f84c37a2cc4284e6c@montreal-jazz-calendar": {
+      "source_id": "event_71482_0",
+      "title": "Off Brasil",
+      "start": "2026-12-10T17:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Bar Le West",
+      "address": "1562 Mont-Royal E/438-386-1110",
+      "url": "https://sortiesjazznights.com/events/off-brasil-10/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -581,6 +526,17 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/salome-perli-4tet/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "848e036d91413d8f438663ba@montreal-jazz-calendar": {
+      "source_id": "event_71481_0",
+      "title": "Jazzebo : Olivia Norrmén-Smith Richard Jutras Pierre Thériault Gualter Azevedo Luc Melanson",
+      "start": "2026-12-12T17:00:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Quai des brumes",
+      "address": "4481 St-Denis 514-499-0467",
+      "url": "https://sortiesjazznights.com/events/jazzebo-olivia-norrmen-smith-richard-jutras-pierre-theriault-gualter-azevedo-luc-melanson/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1221,6 +1177,39 @@
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "7abc6459ea40a57b397f569a@montreal-jazz-calendar": {
+      "source_id": "event_55012_24",
+      "title": "John Klepko Trio",
+      "start": "2026-12-02T18:30:00-05:00",
+      "end": "2026-12-02T23:59:00-05:00",
+      "venue": "Café Passion",
+      "address": "476 Victoria / Saint-Lambert 450-671-1405",
+      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-24.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "120baa9e641b5809d686a4df@montreal-jazz-calendar": {
+      "source_id": "event_67814_15",
+      "title": "Mat Jon 4tet",
+      "start": "2026-12-02T18:30:00-05:00",
+      "end": "2026-12-02T23:59:00-05:00",
+      "venue": "Marcus Restaurant - Hotel Four Seasons",
+      "address": "1440 Rue de la Montagne Montréal 514-843-2525",
+      "url": "https://sortiesjazznights.com/events/mat-jon-4tet-4/var/ri-15.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "2f54d1fd7ac8f9c76827edf2@montreal-jazz-calendar": {
+      "source_id": "event_71370_0",
+      "title": "Mercredi soir jazz - Tevet Sela Pierre François",
+      "start": "2026-12-02T20:00:00-05:00",
+      "end": "2026-12-02T23:59:00-05:00",
+      "venue": "Brasserie Beaubien",
+      "address": "73 Beaubien E 514-495-8141",
+      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-tevet-sela-pierre-francois/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
