@@ -1,83 +1,6 @@
 {
-  "updated": "2026-12-03T03:10:01.167599-05:00",
+  "updated": "2026-12-04T03:07:52.098402-05:00",
   "events": {
-    "5b1647330711a7e84d6e2fa6@montreal-jazz-calendar": {
-      "source_id": "event_60744_4",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-4.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c4ce406f2641971c4c3a2200@montreal-jazz-calendar": {
-      "source_id": "event_66572_16",
-      "title": "Samuel Lechasseur Trio",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "Nevski",
-      "address": "75 rue Queen 514-397-0743",
-      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-16.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "90fa7dea7d25d379021e8b28@montreal-jazz-calendar": {
-      "source_id": "event_70151_0",
-      "title": "Apéro Jazz avec Christine Tassan et Caroline Nadeau",
-      "start": "2026-12-03T18:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/apero-jazz-avec-christine-tassan-et-invites-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "30508a385192f9827b1a2146@montreal-jazz-calendar": {
-      "source_id": "event_71380_0",
-      "title": "Combos jazz de l'Université de Montréal",
-      "start": "2026-12-03T19:00:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/combos-jazz-de-luniversite-de-montreal/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d9d5344d15471c03699a13ea@montreal-jazz-calendar": {
-      "source_id": "event_70739_0",
-      "title": "Chris Thile repousse les frontières des styles (Festival International Bach Montréal)",
-      "start": "2026-12-03T19:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "Musée des beaux-arts de Montréal - Salle Bourgie",
-      "address": "1339 Sherbrooke O 514-285-2000",
-      "url": "https://sortiesjazznights.com/events/chris-thile-repousse-les-frontieres-des-styles-festival-international-bach-montreal/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "8d946d13913084681cf5a730@montreal-jazz-calendar": {
-      "source_id": "event_71227_0",
-      "title": "EDDM : Eamon van den Berg Daniel Marmer Daniel Green Mason Jeffery-Off + No Cosmos Trio",
-      "start": "2026-12-03T20:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "P'tit Ours",
-      "address": "5589 Ave. Du Parc",
-      "url": "https://sortiesjazznights.com/events/eddm-eamon-van-den-berg-daniel-marmer-daniel-green-mason-jeffery-off-no-cosmos-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "60c1f3f6354a67aebbd2a518@montreal-jazz-calendar": {
-      "source_id": "event_71411_0",
-      "title": "Julian Shively 4tet - Hommage à Bill Evans + jam",
-      "start": "2026-12-03T20:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/julian-shively-4tet-hommage-a-bill-evans-jam/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "717774faf61865d51e8e7aa4@montreal-jazz-calendar": {
       "source_id": "event_70964_0",
       "title": "Leo Codiga Trio",
@@ -232,6 +155,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "31355682a920f8c2afb66df8@montreal-jazz-calendar": {
+      "source_id": "event_71562_0",
+      "title": "Rafael Salazar Trio",
+      "start": "2026-12-05T20:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "f50eb4452e7bc3f0454defc8@montreal-jazz-calendar": {
       "source_id": "event_68929_0",
       "title": "John Klepko Trio",
@@ -317,6 +251,17 @@
       "venue": "",
       "address": "",
       "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-1.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "4bb16a68b94d50142c304a0d@montreal-jazz-calendar": {
+      "source_id": "event_71558_0",
+      "title": "Step One avec Darrell Green + jam",
+      "start": "2026-12-07T20:30:00-05:00",
+      "end": "2026-12-07T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/step-one-avec-darrell-green-jam/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -474,6 +419,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "3fb6442a7c02de8f1ddb4854@montreal-jazz-calendar": {
+      "source_id": "event_71567_0",
+      "title": "Carl Mayotte invite Jonathan Barber",
+      "start": "2026-12-11T19:00:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
+      "venue": "Upstairs Jazz Bar et Grill",
+      "address": "1254 Mackay 514-931-6808",
+      "url": "https://sortiesjazznights.com/events/carl-mayotte-invite-jonathan-barber/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "1f191c1f87dcb69d0e4d75dd@montreal-jazz-calendar": {
       "source_id": "event_69849_0",
       "title": "Sarahmée",
@@ -614,6 +570,17 @@
       "venue": "Salle Désilets (Cégep Marie-Victorin)",
       "address": "7000 Marie-Victorin 514-328-3878",
       "url": "https://sortiesjazznights.com/events/le-noel-de-charlie-brown-anna-bel-trio/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "e04ef5280a38ec605d98ddbe@montreal-jazz-calendar": {
+      "source_id": "event_71566_0",
+      "title": "Rafael Salazar 4tet",
+      "start": "2026-12-12T20:00:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-4tet/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -903,6 +870,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "dd38c6f213c78b197fe4647e@montreal-jazz-calendar": {
+      "source_id": "event_71563_0",
+      "title": "Rafael Salazar Trio",
+      "start": "2026-12-19T20:00:00-05:00",
+      "end": "2026-12-19T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-3/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "91ad3e9ea938d3d7605ef777@montreal-jazz-calendar": {
       "source_id": "event_70903_0",
       "title": "Frank Lozano Gentiane MG Alex Leblanc Michel Lambert",
@@ -1090,6 +1068,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "3b38f5466322b4726e105fac@montreal-jazz-calendar": {
+      "source_id": "event_71565_0",
+      "title": "Rafael Salazar Trio",
+      "start": "2026-12-26T20:00:00-05:00",
+      "end": "2026-12-26T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-4/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "6f5d19bae21234b6dc058d7a@montreal-jazz-calendar": {
       "source_id": "event_70692_0",
       "title": "Robert Ménard Frédéric Darveau Alain Bastien",
@@ -1178,36 +1167,80 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "7abc6459ea40a57b397f569a@montreal-jazz-calendar": {
-      "source_id": "event_55012_24",
-      "title": "John Klepko Trio",
-      "start": "2026-12-02T18:30:00-05:00",
-      "end": "2026-12-02T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-24.l-L1",
+    "5b1647330711a7e84d6e2fa6@montreal-jazz-calendar": {
+      "source_id": "event_60744_4",
+      "title": "MaB Jazz Trio : Thomas Durant et invités",
+      "start": "2026-12-03T18:00:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "MaBrasserie",
+      "address": "2300 Rue Holt 514-508-3309",
+      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-4.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "120baa9e641b5809d686a4df@montreal-jazz-calendar": {
-      "source_id": "event_67814_15",
-      "title": "Mat Jon 4tet",
-      "start": "2026-12-02T18:30:00-05:00",
-      "end": "2026-12-02T23:59:00-05:00",
-      "venue": "Marcus Restaurant - Hotel Four Seasons",
-      "address": "1440 Rue de la Montagne Montréal 514-843-2525",
-      "url": "https://sortiesjazznights.com/events/mat-jon-4tet-4/var/ri-15.l-L1",
+    "c4ce406f2641971c4c3a2200@montreal-jazz-calendar": {
+      "source_id": "event_66572_16",
+      "title": "Samuel Lechasseur Trio",
+      "start": "2026-12-03T18:00:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "Nevski",
+      "address": "75 rue Queen 514-397-0743",
+      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-16.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "2f54d1fd7ac8f9c76827edf2@montreal-jazz-calendar": {
-      "source_id": "event_71370_0",
-      "title": "Mercredi soir jazz - Tevet Sela Pierre François",
-      "start": "2026-12-02T20:00:00-05:00",
-      "end": "2026-12-02T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-tevet-sela-pierre-francois/",
+    "90fa7dea7d25d379021e8b28@montreal-jazz-calendar": {
+      "source_id": "event_70151_0",
+      "title": "Apéro Jazz avec Christine Tassan et Caroline Nadeau",
+      "start": "2026-12-03T18:30:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "La Brassée",
+      "address": "2522 Beaubien E",
+      "url": "https://sortiesjazznights.com/events/apero-jazz-avec-christine-tassan-et-invites-4/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "30508a385192f9827b1a2146@montreal-jazz-calendar": {
+      "source_id": "event_71380_0",
+      "title": "Combos jazz de l'Université de Montréal",
+      "start": "2026-12-03T19:00:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/combos-jazz-de-luniversite-de-montreal/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "d9d5344d15471c03699a13ea@montreal-jazz-calendar": {
+      "source_id": "event_70739_0",
+      "title": "Chris Thile repousse les frontières des styles (Festival International Bach Montréal)",
+      "start": "2026-12-03T19:30:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "Musée des beaux-arts de Montréal - Salle Bourgie",
+      "address": "1339 Sherbrooke O 514-285-2000",
+      "url": "https://sortiesjazznights.com/events/chris-thile-repousse-les-frontieres-des-styles-festival-international-bach-montreal/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "8d946d13913084681cf5a730@montreal-jazz-calendar": {
+      "source_id": "event_71227_0",
+      "title": "EDDM : Eamon van den Berg Daniel Marmer Daniel Green Mason Jeffery-Off + No Cosmos Trio",
+      "start": "2026-12-03T20:30:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "P'tit Ours",
+      "address": "5589 Ave. Du Parc",
+      "url": "https://sortiesjazznights.com/events/eddm-eamon-van-den-berg-daniel-marmer-daniel-green-mason-jeffery-off-no-cosmos-trio/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "60c1f3f6354a67aebbd2a518@montreal-jazz-calendar": {
+      "source_id": "event_71411_0",
+      "title": "Julian Shively 4tet - Hommage à Bill Evans + jam",
+      "start": "2026-12-03T20:30:00-05:00",
+      "end": "2026-12-03T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/julian-shively-4tet-hommage-a-bill-evans-jam/",
       "status": "CONFIRMED",
       "missing_runs": 1
     }
