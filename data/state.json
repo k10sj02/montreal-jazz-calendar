@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:07:52.098402-05:00",
+  "updated": "2026-12-04T16:09:27.062120-05:00",
   "events": {
     "717774faf61865d51e8e7aa4@montreal-jazz-calendar": {
       "source_id": "event_70964_0",
@@ -97,6 +97,17 @@
       "venue": "Café La Ligne Verte",
       "address": "2531 Rue Ontario E, 514-767-0477",
       "url": "https://sortiesjazznights.com/events/elizabeth-cormier-et-le-treat-big-band/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "0f1e8a99248d747db46160ee@montreal-jazz-calendar": {
+      "source_id": "event_71602_0",
+      "title": "Big Band de l'École de musique Vincent-d'Indy + L'ensemble jazz de l'École Secondaire Saint-Luc",
+      "start": "2026-12-05T19:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "École de musique Vincent-d'Indy",
+      "address": "628 Chemin de la Côte-Sainte-Catherine 514-735-5261",
+      "url": "https://sortiesjazznights.com/events/big-band-de-lecole-de-musique-vincent-dindy-lensemble-jazz-de-lecole-secondaire-saint-luc/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -311,7 +322,7 @@
     },
     "99e60e2d47e70047ece55a98@montreal-jazz-calendar": {
       "source_id": "event_71372_0",
-      "title": "Mercredi soir jazz -  Dani Fontana et invité.e.s",
+      "title": "Mercredi soir jazz - Erik Hove JS Williams Alex LeBlanc Kyle Hutchins",
       "start": "2026-12-09T20:00:00-05:00",
       "end": "2026-12-09T23:59:00-05:00",
       "venue": "Brasserie Beaubien",
@@ -793,6 +804,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "b4f6efa4b7b8118df914f4e1@montreal-jazz-calendar": {
+      "source_id": "event_71601_0",
+      "title": "Petit plaisir jazz - Dani Fontana et invitées",
+      "start": "2026-12-17T20:00:00-05:00",
+      "end": "2026-12-17T23:59:00-05:00",
+      "venue": "Brasserie Beaubien",
+      "address": "73 Beaubien E 514-495-8141",
+      "url": "https://sortiesjazznights.com/events/petit-plaisir-jazz-dani-fontana-et-invitees/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "e72cc0e3cd864c444791d803@montreal-jazz-calendar": {
       "source_id": "event_71407_0",
       "title": "Daniel Thouin Trio - Le Noël de Charlie Brown",
@@ -1175,8 +1197,8 @@
       "venue": "MaBrasserie",
       "address": "2300 Rue Holt 514-508-3309",
       "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-4.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c4ce406f2641971c4c3a2200@montreal-jazz-calendar": {
       "source_id": "event_66572_16",
@@ -1186,8 +1208,8 @@
       "venue": "Nevski",
       "address": "75 rue Queen 514-397-0743",
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-16.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "90fa7dea7d25d379021e8b28@montreal-jazz-calendar": {
       "source_id": "event_70151_0",
@@ -1197,8 +1219,8 @@
       "venue": "La Brassée",
       "address": "2522 Beaubien E",
       "url": "https://sortiesjazznights.com/events/apero-jazz-avec-christine-tassan-et-invites-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "30508a385192f9827b1a2146@montreal-jazz-calendar": {
       "source_id": "event_71380_0",
@@ -1208,8 +1230,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/combos-jazz-de-luniversite-de-montreal/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d9d5344d15471c03699a13ea@montreal-jazz-calendar": {
       "source_id": "event_70739_0",
@@ -1219,8 +1241,8 @@
       "venue": "Musée des beaux-arts de Montréal - Salle Bourgie",
       "address": "1339 Sherbrooke O 514-285-2000",
       "url": "https://sortiesjazznights.com/events/chris-thile-repousse-les-frontieres-des-styles-festival-international-bach-montreal/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "8d946d13913084681cf5a730@montreal-jazz-calendar": {
       "source_id": "event_71227_0",
@@ -1230,8 +1252,8 @@
       "venue": "P'tit Ours",
       "address": "5589 Ave. Du Parc",
       "url": "https://sortiesjazznights.com/events/eddm-eamon-van-den-berg-daniel-marmer-daniel-green-mason-jeffery-off-no-cosmos-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "60c1f3f6354a67aebbd2a518@montreal-jazz-calendar": {
       "source_id": "event_71411_0",
@@ -1241,8 +1263,8 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/julian-shively-4tet-hommage-a-bill-evans-jam/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
