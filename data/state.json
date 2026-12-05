@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:22:33.240043-05:00",
+  "updated": "2026-12-05T15:50:57.958467-05:00",
   "events": {
     "692fc26de45f7b7bc69553e3@montreal-jazz-calendar": {
       "source_id": "event_69819_0",
@@ -108,6 +108,17 @@
       "venue": "Robin des Bois",
       "address": "3933 av. du Parc-Lafontaine 514-288-1010",
       "url": "https://sortiesjazznights.com/events/john-klepko-trio-22/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6982e356ca7b9c1c17d858da@montreal-jazz-calendar": {
+      "source_id": "event_71606_0",
+      "title": "Noël jazzé - Rémi Bolduc",
+      "start": "2026-12-06T15:00:00-05:00",
+      "end": "2026-12-06T23:59:00-05:00",
+      "venue": "Maison de la culture NDG (Botrel)",
+      "address": "3755 Botrel 514-872-2157",
+      "url": "https://sortiesjazznights.com/events/noel-jazze-remi-bolduc/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -240,6 +251,17 @@
       "venue": "Café Passion",
       "address": "476 Victoria / Saint-Lambert 450-671-1405",
       "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-25.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a55fe3acfcd0697566f2cfef@montreal-jazz-calendar": {
+      "source_id": "event_71609_0",
+      "title": "Rose-Aimée Cloutier Shahrzad Sabzehali Roberto Lavastida Sersa Tom Yáñez",
+      "start": "2026-12-09T19:30:00-05:00",
+      "end": "2026-12-09T23:59:00-05:00",
+      "venue": "Subterra du SonoLux",
+      "address": "225 rue Saint-Jacques 514-657-7659",
+      "url": "https://sortiesjazznights.com/events/rose-aimee-cloutier-shahrzad-sabzehali-roberto-lavastida-sersa-tom-yanez/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -641,7 +663,7 @@
     },
     "b9df3974c2d84016d97395de@montreal-jazz-calendar": {
       "source_id": "event_68966_0",
-      "title": "Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Rivard plus ami.e.s",
+      "title": "Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Rivard Zach Mozel Pierre-Armand Tremblay",
       "start": "2026-12-16T17:30:00-05:00",
       "end": "2026-12-16T23:59:00-05:00",
       "venue": "Bar Le West",
@@ -1120,8 +1142,8 @@
       "venue": "Livres Phoenix",
       "address": "5928 Sherbrooke O",
       "url": "https://sortiesjazznights.com/events/leo-codiga-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "d1389335cecb1c36bbe305a5@montreal-jazz-calendar": {
       "source_id": "event_71375_0",
@@ -1131,8 +1153,8 @@
       "venue": "Café Shaïka",
       "address": "5526 Sherbrooke O / 514-482-3898",
       "url": "https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bonnet/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "058a623209ae215c12c2d018@montreal-jazz-calendar": {
       "source_id": "event_71381_0",
@@ -1142,8 +1164,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/marianne-trudel-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "cb52bd607bc28d6d1cb76ca8@montreal-jazz-calendar": {
       "source_id": "event_70157_0",
@@ -1153,8 +1175,8 @@
       "venue": "La Brassée",
       "address": "2522 Beaubien E",
       "url": "https://sortiesjazznights.com/events/la-touche-manouche-21/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "6848d0eb0fc5ee0a683d6165@montreal-jazz-calendar": {
       "source_id": "event_67920_0",
@@ -1164,8 +1186,8 @@
       "venue": "Théâtre Outremont",
       "address": "1248 Bernard O 514-495-9444",
       "url": "https://sortiesjazznights.com/events/holly-cole-un-noel-qui-swing-avec-cordes/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "a3b8129fbaebd050f2b650a7@montreal-jazz-calendar": {
       "source_id": "event_70853_0",
@@ -1175,8 +1197,8 @@
       "venue": "Église Saint-Joachim de Pointe-Claire",
       "address": "2 Ave Ste-Anne / Pointe-Claire / 514-695-3612",
       "url": "https://sortiesjazznights.com/events/joe-sullivan-big-band-noel-en-swing/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "3d61e712e844c66f94b59612@montreal-jazz-calendar": {
       "source_id": "event_71412_0",
@@ -1186,8 +1208,8 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/swing-sisters-orchestra-amrita-saini-veronica-chasnoff-quintet/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
