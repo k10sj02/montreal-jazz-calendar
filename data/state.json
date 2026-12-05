@@ -1,83 +1,6 @@
 {
-  "updated": "2026-12-04T16:09:27.062120-05:00",
+  "updated": "2026-12-05T03:22:33.240043-05:00",
   "events": {
-    "717774faf61865d51e8e7aa4@montreal-jazz-calendar": {
-      "source_id": "event_70964_0",
-      "title": "Leo Codiga Trio",
-      "start": "2026-12-04T18:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Livres Phoenix",
-      "address": "5928 Sherbrooke O",
-      "url": "https://sortiesjazznights.com/events/leo-codiga-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "d1389335cecb1c36bbe305a5@montreal-jazz-calendar": {
-      "source_id": "event_71375_0",
-      "title": "Ayelet Rose Gottlieb et Samuel Bonnet",
-      "start": "2026-12-04T18:30:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Café Shaïka",
-      "address": "5526 Sherbrooke O / 514-482-3898",
-      "url": "https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bonnet/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "058a623209ae215c12c2d018@montreal-jazz-calendar": {
-      "source_id": "event_71381_0",
-      "title": "Marianne Trudel Trio",
-      "start": "2026-12-04T19:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/marianne-trudel-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "cb52bd607bc28d6d1cb76ca8@montreal-jazz-calendar": {
-      "source_id": "event_70157_0",
-      "title": "La Touche Manouche",
-      "start": "2026-12-04T19:30:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/la-touche-manouche-21/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6848d0eb0fc5ee0a683d6165@montreal-jazz-calendar": {
-      "source_id": "event_67920_0",
-      "title": "Holly Cole - Un Noël qui swing avec cordes",
-      "start": "2026-12-04T20:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Théâtre Outremont",
-      "address": "1248 Bernard O 514-495-9444",
-      "url": "https://sortiesjazznights.com/events/holly-cole-un-noel-qui-swing-avec-cordes/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a3b8129fbaebd050f2b650a7@montreal-jazz-calendar": {
-      "source_id": "event_70853_0",
-      "title": "Joe Sullivan Big Band - Noël en swing!",
-      "start": "2026-12-04T20:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Église Saint-Joachim de Pointe-Claire",
-      "address": "2 Ave Ste-Anne / Pointe-Claire / 514-695-3612",
-      "url": "https://sortiesjazznights.com/events/joe-sullivan-big-band-noel-en-swing/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3d61e712e844c66f94b59612@montreal-jazz-calendar": {
-      "source_id": "event_71412_0",
-      "title": "Swing Sisters Orchestra + Amrita Saini & Veronica Chasnoff Quintet",
-      "start": "2026-12-04T20:30:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/swing-sisters-orchestra-amrita-saini-veronica-chasnoff-quintet/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "692fc26de45f7b7bc69553e3@montreal-jazz-calendar": {
       "source_id": "event_69819_0",
       "title": "Christian Cardinal Trio",
@@ -1189,82 +1112,82 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "5b1647330711a7e84d6e2fa6@montreal-jazz-calendar": {
-      "source_id": "event_60744_4",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-4.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "717774faf61865d51e8e7aa4@montreal-jazz-calendar": {
+      "source_id": "event_70964_0",
+      "title": "Leo Codiga Trio",
+      "start": "2026-12-04T18:00:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
+      "venue": "Livres Phoenix",
+      "address": "5928 Sherbrooke O",
+      "url": "https://sortiesjazznights.com/events/leo-codiga-trio/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "c4ce406f2641971c4c3a2200@montreal-jazz-calendar": {
-      "source_id": "event_66572_16",
-      "title": "Samuel Lechasseur Trio",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "Nevski",
-      "address": "75 rue Queen 514-397-0743",
-      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-16.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "d1389335cecb1c36bbe305a5@montreal-jazz-calendar": {
+      "source_id": "event_71375_0",
+      "title": "Ayelet Rose Gottlieb et Samuel Bonnet",
+      "start": "2026-12-04T18:30:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
+      "venue": "Café Shaïka",
+      "address": "5526 Sherbrooke O / 514-482-3898",
+      "url": "https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bonnet/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "90fa7dea7d25d379021e8b28@montreal-jazz-calendar": {
-      "source_id": "event_70151_0",
-      "title": "Apéro Jazz avec Christine Tassan et Caroline Nadeau",
-      "start": "2026-12-03T18:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/apero-jazz-avec-christine-tassan-et-invites-4/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "30508a385192f9827b1a2146@montreal-jazz-calendar": {
-      "source_id": "event_71380_0",
-      "title": "Combos jazz de l'Université de Montréal",
-      "start": "2026-12-03T19:00:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
+    "058a623209ae215c12c2d018@montreal-jazz-calendar": {
+      "source_id": "event_71381_0",
+      "title": "Marianne Trudel Trio",
+      "start": "2026-12-04T19:00:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/combos-jazz-de-luniversite-de-montreal/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/marianne-trudel-trio-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "d9d5344d15471c03699a13ea@montreal-jazz-calendar": {
-      "source_id": "event_70739_0",
-      "title": "Chris Thile repousse les frontières des styles (Festival International Bach Montréal)",
-      "start": "2026-12-03T19:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "Musée des beaux-arts de Montréal - Salle Bourgie",
-      "address": "1339 Sherbrooke O 514-285-2000",
-      "url": "https://sortiesjazznights.com/events/chris-thile-repousse-les-frontieres-des-styles-festival-international-bach-montreal/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "cb52bd607bc28d6d1cb76ca8@montreal-jazz-calendar": {
+      "source_id": "event_70157_0",
+      "title": "La Touche Manouche",
+      "start": "2026-12-04T19:30:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
+      "venue": "La Brassée",
+      "address": "2522 Beaubien E",
+      "url": "https://sortiesjazznights.com/events/la-touche-manouche-21/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "8d946d13913084681cf5a730@montreal-jazz-calendar": {
-      "source_id": "event_71227_0",
-      "title": "EDDM : Eamon van den Berg Daniel Marmer Daniel Green Mason Jeffery-Off + No Cosmos Trio",
-      "start": "2026-12-03T20:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
-      "venue": "P'tit Ours",
-      "address": "5589 Ave. Du Parc",
-      "url": "https://sortiesjazznights.com/events/eddm-eamon-van-den-berg-daniel-marmer-daniel-green-mason-jeffery-off-no-cosmos-trio/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "6848d0eb0fc5ee0a683d6165@montreal-jazz-calendar": {
+      "source_id": "event_67920_0",
+      "title": "Holly Cole - Un Noël qui swing avec cordes",
+      "start": "2026-12-04T20:00:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
+      "venue": "Théâtre Outremont",
+      "address": "1248 Bernard O 514-495-9444",
+      "url": "https://sortiesjazznights.com/events/holly-cole-un-noel-qui-swing-avec-cordes/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "60c1f3f6354a67aebbd2a518@montreal-jazz-calendar": {
-      "source_id": "event_71411_0",
-      "title": "Julian Shively 4tet - Hommage à Bill Evans + jam",
-      "start": "2026-12-03T20:30:00-05:00",
-      "end": "2026-12-03T23:59:00-05:00",
+    "a3b8129fbaebd050f2b650a7@montreal-jazz-calendar": {
+      "source_id": "event_70853_0",
+      "title": "Joe Sullivan Big Band - Noël en swing!",
+      "start": "2026-12-04T20:00:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
+      "venue": "Église Saint-Joachim de Pointe-Claire",
+      "address": "2 Ave Ste-Anne / Pointe-Claire / 514-695-3612",
+      "url": "https://sortiesjazznights.com/events/joe-sullivan-big-band-noel-en-swing/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "3d61e712e844c66f94b59612@montreal-jazz-calendar": {
+      "source_id": "event_71412_0",
+      "title": "Swing Sisters Orchestra + Amrita Saini & Veronica Chasnoff Quintet",
+      "start": "2026-12-04T20:30:00-05:00",
+      "end": "2026-12-04T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/julian-shively-4tet-hommage-a-bill-evans-jam/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/swing-sisters-orchestra-amrita-saini-veronica-chasnoff-quintet/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
