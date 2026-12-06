@@ -1,105 +1,6 @@
 {
-  "updated": "2026-12-05T15:50:57.958467-05:00",
+  "updated": "2026-12-06T03:05:53.108294-05:00",
   "events": {
-    "692fc26de45f7b7bc69553e3@montreal-jazz-calendar": {
-      "source_id": "event_69819_0",
-      "title": "Christian Cardinal Trio",
-      "start": "2026-12-05T17:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/christian-cardinal-trio-36/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e008c3ba5a17f0cc06eb834c@montreal-jazz-calendar": {
-      "source_id": "event_71378_0",
-      "title": "Élizabeth Cormier et le Treat Big Band",
-      "start": "2026-12-05T17:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Café La Ligne Verte",
-      "address": "2531 Rue Ontario E, 514-767-0477",
-      "url": "https://sortiesjazznights.com/events/elizabeth-cormier-et-le-treat-big-band/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "0f1e8a99248d747db46160ee@montreal-jazz-calendar": {
-      "source_id": "event_71602_0",
-      "title": "Big Band de l'École de musique Vincent-d'Indy + L'ensemble jazz de l'École Secondaire Saint-Luc",
-      "start": "2026-12-05T19:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "École de musique Vincent-d'Indy",
-      "address": "628 Chemin de la Côte-Sainte-Catherine 514-735-5261",
-      "url": "https://sortiesjazznights.com/events/big-band-de-lecole-de-musique-vincent-dindy-lensemble-jazz-de-lecole-secondaire-saint-luc/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "533453997fdd0d9530e9defc@montreal-jazz-calendar": {
-      "source_id": "event_71382_0",
-      "title": "Ron Di Lauro Sextet - Kind of Blue",
-      "start": "2026-12-05T19:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "727482bc4ca9d032ff7908d2@montreal-jazz-calendar": {
-      "source_id": "event_70159_0",
-      "title": "Café Bohémia",
-      "start": "2026-12-05T19:30:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/cafe-bohemia-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c169c8412b893c87272c55ea@montreal-jazz-calendar": {
-      "source_id": "event_71413_0",
-      "title": "Rob Duguay's Songevity - Some for Sunny' +21h30",
-      "start": "2026-12-05T19:30:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/rob-duguays-songevity-some-for-sunny/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6e169c283895232c4b53e0ce@montreal-jazz-calendar": {
-      "source_id": "event_69859_0",
-      "title": "Emilie-Claire Barlow - La plus belle saison",
-      "start": "2026-12-05T20:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Salle Pauline-Julien",
-      "address": "15615 boul. Gouin O / 514-626-1616",
-      "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-12/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "4447ced96b6fe51e6772b2cf@montreal-jazz-calendar": {
-      "source_id": "event_69591_0",
-      "title": "JazzFizz 2026 : Félix Stüssi et Helmut Lipsky - François Bourassa Yves Léveillé Marie-Josée Simard (En Trois Couleurs)",
-      "start": "2026-12-05T20:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Studio PJE",
-      "address": "4560 rue Adam - 514-493-6830",
-      "url": "https://sortiesjazznights.com/events/jazzfizz-2026-felix-stussi-et-helmut-lipsky-francois-bourassa-yves-leveille-marie-josee-simard-en-trois-couleurs/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "31355682a920f8c2afb66df8@montreal-jazz-calendar": {
-      "source_id": "event_71562_0",
-      "title": "Rafael Salazar Trio",
-      "start": "2026-12-05T20:00:00-05:00",
-      "end": "2026-12-05T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "f50eb4452e7bc3f0454defc8@montreal-jazz-calendar": {
       "source_id": "event_68929_0",
       "title": "John Klepko Trio",
@@ -1134,82 +1035,104 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "717774faf61865d51e8e7aa4@montreal-jazz-calendar": {
-      "source_id": "event_70964_0",
-      "title": "Leo Codiga Trio",
-      "start": "2026-12-04T18:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Livres Phoenix",
-      "address": "5928 Sherbrooke O",
-      "url": "https://sortiesjazznights.com/events/leo-codiga-trio/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "692fc26de45f7b7bc69553e3@montreal-jazz-calendar": {
+      "source_id": "event_69819_0",
+      "title": "Christian Cardinal Trio",
+      "start": "2026-12-05T17:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "Bar Le West",
+      "address": "1562 Mont-Royal E/438-386-1110",
+      "url": "https://sortiesjazznights.com/events/christian-cardinal-trio-36/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "d1389335cecb1c36bbe305a5@montreal-jazz-calendar": {
-      "source_id": "event_71375_0",
-      "title": "Ayelet Rose Gottlieb et Samuel Bonnet",
-      "start": "2026-12-04T18:30:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Café Shaïka",
-      "address": "5526 Sherbrooke O / 514-482-3898",
-      "url": "https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bonnet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "e008c3ba5a17f0cc06eb834c@montreal-jazz-calendar": {
+      "source_id": "event_71378_0",
+      "title": "Élizabeth Cormier et le Treat Big Band",
+      "start": "2026-12-05T17:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "Café La Ligne Verte",
+      "address": "2531 Rue Ontario E, 514-767-0477",
+      "url": "https://sortiesjazznights.com/events/elizabeth-cormier-et-le-treat-big-band/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "058a623209ae215c12c2d018@montreal-jazz-calendar": {
-      "source_id": "event_71381_0",
-      "title": "Marianne Trudel Trio",
-      "start": "2026-12-04T19:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
+    "0f1e8a99248d747db46160ee@montreal-jazz-calendar": {
+      "source_id": "event_71602_0",
+      "title": "Big Band de l'École de musique Vincent-d'Indy + L'ensemble jazz de l'École Secondaire Saint-Luc",
+      "start": "2026-12-05T19:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "École de musique Vincent-d'Indy",
+      "address": "628 Chemin de la Côte-Sainte-Catherine 514-735-5261",
+      "url": "https://sortiesjazznights.com/events/big-band-de-lecole-de-musique-vincent-dindy-lensemble-jazz-de-lecole-secondaire-saint-luc/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "533453997fdd0d9530e9defc@montreal-jazz-calendar": {
+      "source_id": "event_71382_0",
+      "title": "Ron Di Lauro Sextet - Kind of Blue",
+      "start": "2026-12-05T19:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/marianne-trudel-trio-2/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-3/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "cb52bd607bc28d6d1cb76ca8@montreal-jazz-calendar": {
-      "source_id": "event_70157_0",
-      "title": "La Touche Manouche",
-      "start": "2026-12-04T19:30:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
+    "727482bc4ca9d032ff7908d2@montreal-jazz-calendar": {
+      "source_id": "event_70159_0",
+      "title": "Café Bohémia",
+      "start": "2026-12-05T19:30:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
       "venue": "La Brassée",
       "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/la-touche-manouche-21/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/cafe-bohemia-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "6848d0eb0fc5ee0a683d6165@montreal-jazz-calendar": {
-      "source_id": "event_67920_0",
-      "title": "Holly Cole - Un Noël qui swing avec cordes",
-      "start": "2026-12-04T20:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Théâtre Outremont",
-      "address": "1248 Bernard O 514-495-9444",
-      "url": "https://sortiesjazznights.com/events/holly-cole-un-noel-qui-swing-avec-cordes/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "a3b8129fbaebd050f2b650a7@montreal-jazz-calendar": {
-      "source_id": "event_70853_0",
-      "title": "Joe Sullivan Big Band - Noël en swing!",
-      "start": "2026-12-04T20:00:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
-      "venue": "Église Saint-Joachim de Pointe-Claire",
-      "address": "2 Ave Ste-Anne / Pointe-Claire / 514-695-3612",
-      "url": "https://sortiesjazznights.com/events/joe-sullivan-big-band-noel-en-swing/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "3d61e712e844c66f94b59612@montreal-jazz-calendar": {
-      "source_id": "event_71412_0",
-      "title": "Swing Sisters Orchestra + Amrita Saini & Veronica Chasnoff Quintet",
-      "start": "2026-12-04T20:30:00-05:00",
-      "end": "2026-12-04T23:59:00-05:00",
+    "c169c8412b893c87272c55ea@montreal-jazz-calendar": {
+      "source_id": "event_71413_0",
+      "title": "Rob Duguay's Songevity - Some for Sunny' +21h30",
+      "start": "2026-12-05T19:30:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/swing-sisters-orchestra-amrita-saini-veronica-chasnoff-quintet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/rob-duguays-songevity-some-for-sunny/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "6e169c283895232c4b53e0ce@montreal-jazz-calendar": {
+      "source_id": "event_69859_0",
+      "title": "Emilie-Claire Barlow - La plus belle saison",
+      "start": "2026-12-05T20:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "Salle Pauline-Julien",
+      "address": "15615 boul. Gouin O / 514-626-1616",
+      "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-12/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "4447ced96b6fe51e6772b2cf@montreal-jazz-calendar": {
+      "source_id": "event_69591_0",
+      "title": "JazzFizz 2026 : Félix Stüssi et Helmut Lipsky - François Bourassa Yves Léveillé Marie-Josée Simard (En Trois Couleurs)",
+      "start": "2026-12-05T20:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "Studio PJE",
+      "address": "4560 rue Adam - 514-493-6830",
+      "url": "https://sortiesjazznights.com/events/jazzfizz-2026-felix-stussi-et-helmut-lipsky-francois-bourassa-yves-leveille-marie-josee-simard-en-trois-couleurs/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "31355682a920f8c2afb66df8@montreal-jazz-calendar": {
+      "source_id": "event_71562_0",
+      "title": "Rafael Salazar Trio",
+      "start": "2026-12-05T20:00:00-05:00",
+      "end": "2026-12-05T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
