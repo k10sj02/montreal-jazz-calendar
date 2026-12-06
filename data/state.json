@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:05:53.108294-05:00",
+  "updated": "2026-12-06T15:53:19.502387-05:00",
   "events": {
     "f50eb4452e7bc3f0454defc8@montreal-jazz-calendar": {
       "source_id": "event_68929_0",
@@ -1043,8 +1043,8 @@
       "venue": "Bar Le West",
       "address": "1562 Mont-Royal E/438-386-1110",
       "url": "https://sortiesjazznights.com/events/christian-cardinal-trio-36/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "e008c3ba5a17f0cc06eb834c@montreal-jazz-calendar": {
       "source_id": "event_71378_0",
@@ -1054,8 +1054,8 @@
       "venue": "Café La Ligne Verte",
       "address": "2531 Rue Ontario E, 514-767-0477",
       "url": "https://sortiesjazznights.com/events/elizabeth-cormier-et-le-treat-big-band/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "0f1e8a99248d747db46160ee@montreal-jazz-calendar": {
       "source_id": "event_71602_0",
@@ -1065,8 +1065,8 @@
       "venue": "École de musique Vincent-d'Indy",
       "address": "628 Chemin de la Côte-Sainte-Catherine 514-735-5261",
       "url": "https://sortiesjazznights.com/events/big-band-de-lecole-de-musique-vincent-dindy-lensemble-jazz-de-lecole-secondaire-saint-luc/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "533453997fdd0d9530e9defc@montreal-jazz-calendar": {
       "source_id": "event_71382_0",
@@ -1076,8 +1076,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "727482bc4ca9d032ff7908d2@montreal-jazz-calendar": {
       "source_id": "event_70159_0",
@@ -1087,8 +1087,8 @@
       "venue": "La Brassée",
       "address": "2522 Beaubien E",
       "url": "https://sortiesjazznights.com/events/cafe-bohemia-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c169c8412b893c87272c55ea@montreal-jazz-calendar": {
       "source_id": "event_71413_0",
@@ -1098,8 +1098,8 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/rob-duguays-songevity-some-for-sunny/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "6e169c283895232c4b53e0ce@montreal-jazz-calendar": {
       "source_id": "event_69859_0",
@@ -1109,8 +1109,8 @@
       "venue": "Salle Pauline-Julien",
       "address": "15615 boul. Gouin O / 514-626-1616",
       "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-12/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "4447ced96b6fe51e6772b2cf@montreal-jazz-calendar": {
       "source_id": "event_69591_0",
@@ -1120,8 +1120,8 @@
       "venue": "Studio PJE",
       "address": "4560 rue Adam - 514-493-6830",
       "url": "https://sortiesjazznights.com/events/jazzfizz-2026-felix-stussi-et-helmut-lipsky-francois-bourassa-yves-leveille-marie-josee-simard-en-trois-couleurs/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "31355682a920f8c2afb66df8@montreal-jazz-calendar": {
       "source_id": "event_71562_0",
@@ -1131,8 +1131,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
