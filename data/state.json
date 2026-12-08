@@ -1,39 +1,6 @@
 {
-  "updated": "2026-12-07T21:32:01.385725-05:00",
+  "updated": "2026-12-08T13:59:42.887373-05:00",
   "events": {
-    "1cd6ab7d9135233fccc686c4@montreal-jazz-calendar": {
-      "source_id": "event_68290_14",
-      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
-      "start": "2026-12-07T19:00:00-05:00",
-      "end": "2026-12-07T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-14.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f272ed298bab48d57a5ef75f@montreal-jazz-calendar": {
-      "source_id": "event_71019_1",
-      "title": "August McKinney Duncan Hunter-Neale Max Keller",
-      "start": "2026-12-07T19:00:00-05:00",
-      "end": "2026-12-07T23:59:00-05:00",
-      "venue": "",
-      "address": "",
-      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-1.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "4bb16a68b94d50142c304a0d@montreal-jazz-calendar": {
-      "source_id": "event_71558_0",
-      "title": "Step One avec Darrell Green + jam",
-      "start": "2026-12-07T20:30:00-05:00",
-      "end": "2026-12-07T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/step-one-avec-darrell-green-jam/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "c78ec0a837daa57ddc5c6e21@montreal-jazz-calendar": {
       "source_id": "event_71401_0",
       "title": "Mardis Big Band - Joe Sullivan Big Band",
@@ -968,6 +935,39 @@
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "1cd6ab7d9135233fccc686c4@montreal-jazz-calendar": {
+      "source_id": "event_68290_14",
+      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
+      "start": "2026-12-07T19:00:00-05:00",
+      "end": "2026-12-07T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-14.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "f272ed298bab48d57a5ef75f@montreal-jazz-calendar": {
+      "source_id": "event_71019_1",
+      "title": "August McKinney Duncan Hunter-Neale Max Keller",
+      "start": "2026-12-07T19:00:00-05:00",
+      "end": "2026-12-07T23:59:00-05:00",
+      "venue": "",
+      "address": "",
+      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-1.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "4bb16a68b94d50142c304a0d@montreal-jazz-calendar": {
+      "source_id": "event_71558_0",
+      "title": "Step One avec Darrell Green + jam",
+      "start": "2026-12-07T20:30:00-05:00",
+      "end": "2026-12-07T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/step-one-avec-darrell-green-jam/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
