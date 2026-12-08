@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:53:16.075266-05:00",
+  "updated": "2026-12-07T21:32:01.385725-05:00",
   "events": {
     "1cd6ab7d9135233fccc686c4@montreal-jazz-calendar": {
       "source_id": "event_68290_14",
@@ -163,6 +163,17 @@
       "venue": "Salle Pauline-Julien",
       "address": "15615 boul. Gouin O / 514-626-1616",
       "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-13/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6418d37820e639afe2e5d610@montreal-jazz-calendar": {
+      "source_id": "event_71669_0",
+      "title": "Effendi Jazzlab Orchestra",
+      "start": "2026-12-10T20:30:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/effendi-jazzlab-orchestra/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -957,83 +968,6 @@
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "f50eb4452e7bc3f0454defc8@montreal-jazz-calendar": {
-      "source_id": "event_68929_0",
-      "title": "John Klepko Trio",
-      "start": "2026-12-06T13:00:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Robin des Bois",
-      "address": "3933 av. du Parc-Lafontaine 514-288-1010",
-      "url": "https://sortiesjazznights.com/events/john-klepko-trio-22/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "6982e356ca7b9c1c17d858da@montreal-jazz-calendar": {
-      "source_id": "event_71606_0",
-      "title": "Noël jazzé - Rémi Bolduc",
-      "start": "2026-12-06T15:00:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Maison de la culture NDG (Botrel)",
-      "address": "3755 Botrel 514-872-2157",
-      "url": "https://sortiesjazznights.com/events/noel-jazze-remi-bolduc/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "eb72583cdc9fa2ac0a77abd6@montreal-jazz-calendar": {
-      "source_id": "event_71483_0",
-      "title": "Délicieux et délirant jam manouche avec Marie-Andrée Joly et ami.e.s",
-      "start": "2026-12-06T16:00:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Café Komma Rosta",
-      "address": "5300 Wellington 438-375-4265",
-      "url": "https://sortiesjazznights.com/events/delicieux-et-delirant-jam-manouche-avec-marie-andree-joly-et-ami-e-s/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "f262458429a4307bdc3f3ece@montreal-jazz-calendar": {
-      "source_id": "event_71371_0",
-      "title": "Jazz jam avec Greg Amirault et invités",
-      "start": "2026-12-06T16:00:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/jazz-jam-avec-greg-amirault-et-invites-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "7e2a8a4607927eee0a1dd075@montreal-jazz-calendar": {
-      "source_id": "event_70690_0",
-      "title": "Robert Ménard Frédéric Darveau Alain Bastien",
-      "start": "2026-12-06T17:00:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Chez Roger",
-      "address": "2300 Rue Beaubien E 514-593-4200",
-      "url": "https://sortiesjazznights.com/events/robert-menard-frederic-darveau-alain-bastien-48/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "715dac8ed32ce5791ddba2e6@montreal-jazz-calendar": {
-      "source_id": "event_67371_3",
-      "title": "Coral Egan Trio +21h",
-      "start": "2026-12-06T19:00:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-3.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "e1e88a565f9aaad9ad868972@montreal-jazz-calendar": {
-      "source_id": "event_71414_0",
-      "title": "Série Compositeurs Jazz : Lex French Omar Valdez Shahrzad Sabzehali Alex Lefaivre Mark Nelson",
-      "start": "2026-12-06T20:30:00-05:00",
-      "end": "2026-12-06T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/serie-compositeurs-jazz-lex-french-omar-valdez-shahrzad-sabzehali-alex-lefaivre-mark-nelson/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
     }
   }
 }
