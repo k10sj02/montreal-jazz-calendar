@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-09T22:34:17.704060-05:00",
+  "updated": "2026-12-10T18:28:01.706198-05:00",
   "events": {
-    "b562642f0789d4377b41c2f9@montreal-jazz-calendar": {
-      "source_id": "event_71484_0",
-      "title": "Délicieux et délirant jam manouche avec Marie-Andrée Joly et ami.e.s",
-      "start": "2026-12-09T17:30:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/delicieux-et-delirant-jam-manouche-avec-marie-andree-joly-et-ami-e-s-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "27cb0ee815feb89adc77c98c@montreal-jazz-calendar": {
-      "source_id": "event_55012_25",
-      "title": "John Klepko Trio",
-      "start": "2026-12-09T18:30:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-25.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a55fe3acfcd0697566f2cfef@montreal-jazz-calendar": {
-      "source_id": "event_71609_0",
-      "title": "Rose-Aimée Cloutier Shahrzad Sabzehali Roberto Lavastida Sersa Tom Yáñez",
-      "start": "2026-12-09T19:30:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Subterra du SonoLux",
-      "address": "225 rue Saint-Jacques 514-657-7659",
-      "url": "https://sortiesjazznights.com/events/rose-aimee-cloutier-shahrzad-sabzehali-roberto-lavastida-sersa-tom-yanez/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "99e60e2d47e70047ece55a98@montreal-jazz-calendar": {
-      "source_id": "event_71372_0",
-      "title": "Mercredi soir jazz - Erik Hove JS Williams Alex LeBlanc Kyle Hutchins",
-      "start": "2026-12-09T20:00:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-dani-fontana-et-invite-e-s/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "5959d04f84c37a2cc4284e6c@montreal-jazz-calendar": {
       "source_id": "event_71482_0",
       "title": "Off Brasil",
@@ -320,6 +276,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "9b26fb3f8b0c566338b177f0@montreal-jazz-calendar": {
+      "source_id": "event_71801_0",
+      "title": "Jazz'N'Geek - concert de lancement « Anime Grooves »",
+      "start": "2026-12-12T20:30:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/jazzngeek-concert-de-lancement-anime-grooves/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "bcc14557e0233860d55dc615@montreal-jazz-calendar": {
       "source_id": "event_70693_0",
       "title": "Robert Ménard Richard Beaudet Frédéric Darveau Alain Bastien",
@@ -405,6 +372,17 @@
       "venue": "Restaurant Au 14",
       "address": "14 Prince-Arthur O",
       "url": "https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-5/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6335151826b58bf326b92f5f@montreal-jazz-calendar": {
+      "source_id": "event_71800_0",
+      "title": "Tibao Leborgne Chordless Trio",
+      "start": "2026-12-14T20:30:00-05:00",
+      "end": "2026-12-14T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/tibao-leborgne-chordless-trio/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -946,6 +924,39 @@
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "27cb0ee815feb89adc77c98c@montreal-jazz-calendar": {
+      "source_id": "event_55012_25",
+      "title": "John Klepko Trio",
+      "start": "2026-12-09T18:30:00-05:00",
+      "end": "2026-12-09T23:59:00-05:00",
+      "venue": "Café Passion",
+      "address": "476 Victoria / Saint-Lambert 450-671-1405",
+      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-25.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "a55fe3acfcd0697566f2cfef@montreal-jazz-calendar": {
+      "source_id": "event_71609_0",
+      "title": "Rose-Aimée Cloutier Shahrzad Sabzehali Roberto Lavastida Sersa Tom Yáñez",
+      "start": "2026-12-09T19:30:00-05:00",
+      "end": "2026-12-09T23:59:00-05:00",
+      "venue": "Subterra du SonoLux",
+      "address": "225 rue Saint-Jacques 514-657-7659",
+      "url": "https://sortiesjazznights.com/events/rose-aimee-cloutier-shahrzad-sabzehali-roberto-lavastida-sersa-tom-yanez/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "99e60e2d47e70047ece55a98@montreal-jazz-calendar": {
+      "source_id": "event_71372_0",
+      "title": "Mercredi soir jazz - Erik Hove JS Williams Alex LeBlanc Kyle Hutchins",
+      "start": "2026-12-09T20:00:00-05:00",
+      "end": "2026-12-09T23:59:00-05:00",
+      "venue": "Brasserie Beaubien",
+      "address": "73 Beaubien E 514-495-8141",
+      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-dani-fontana-et-invite-e-s/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
