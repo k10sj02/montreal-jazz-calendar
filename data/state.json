@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:56:15.165613-05:00",
+  "updated": "2026-12-09T22:34:17.704060-05:00",
   "events": {
     "b562642f0789d4377b41c2f9@montreal-jazz-calendar": {
       "source_id": "event_71484_0",
@@ -946,28 +946,6 @@
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "c78ec0a837daa57ddc5c6e21@montreal-jazz-calendar": {
-      "source_id": "event_71401_0",
-      "title": "Mardis Big Band - Joe Sullivan Big Band",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-08T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/mardis-big-band-joe-sullivan-big-band-5/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "18ddb006fd71a3302a168823@montreal-jazz-calendar": {
-      "source_id": "event_61330_19",
-      "title": "Alex Bellegarde Trio avec invités + jam session",
-      "start": "2026-12-08T21:30:00-05:00",
-      "end": "2026-12-08T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-19.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
     }
   }
 }
