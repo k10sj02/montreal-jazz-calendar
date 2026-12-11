@@ -1,94 +1,6 @@
 {
-  "updated": "2026-12-10T18:28:01.706198-05:00",
+  "updated": "2026-12-11T10:42:30.198624-05:00",
   "events": {
-    "5959d04f84c37a2cc4284e6c@montreal-jazz-calendar": {
-      "source_id": "event_71482_0",
-      "title": "Off Brasil",
-      "start": "2026-12-10T17:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/off-brasil-10/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6a72dd8a0c02ff321c8ebc15@montreal-jazz-calendar": {
-      "source_id": "event_60744_5",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-5.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e12f2b15d636fddf0b8733cc@montreal-jazz-calendar": {
-      "source_id": "event_66572_17",
-      "title": "Samuel Lechasseur Trio",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Nevski",
-      "address": "75 rue Queen 514-397-0743",
-      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-17.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "5c192ab05a84a335d1ad039d@montreal-jazz-calendar": {
-      "source_id": "event_71403_0",
-      "title": "Ron Di Lauro Sextet - Kind of Blue",
-      "start": "2026-12-10T19:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "924eef8cd8f26d5de4b87c31@montreal-jazz-calendar": {
-      "source_id": "event_70904_0",
-      "title": "Benoit Paradis Trio",
-      "start": "2026-12-10T20:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Maison de la culture Maisonneuve",
-      "address": "4200 Ontario E 514-872-2200",
-      "url": "https://sortiesjazznights.com/events/benoit-paradis-trio-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "37180b96733f8a450bdde4ab@montreal-jazz-calendar": {
-      "source_id": "event_69860_0",
-      "title": "Emilie-Claire Barlow - La plus belle saison",
-      "start": "2026-12-10T20:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Salle Pauline-Julien",
-      "address": "15615 boul. Gouin O / 514-626-1616",
-      "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-13/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6418d37820e639afe2e5d610@montreal-jazz-calendar": {
-      "source_id": "event_71669_0",
-      "title": "Effendi Jazzlab Orchestra",
-      "start": "2026-12-10T20:30:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/effendi-jazzlab-orchestra/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "5d39ee730a5de7c5764d0de4@montreal-jazz-calendar": {
-      "source_id": "event_70875_0",
-      "title": "Floww + Tetraterium",
-      "start": "2026-12-10T21:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Balattou",
-      "address": "4372 St-Laurent 514-845-5447",
-      "url": "https://sortiesjazznights.com/events/floww-tetraterium/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "db13f57297b05bafa2e8b368@montreal-jazz-calendar": {
       "source_id": "event_68930_0",
       "title": "John Klepko Trio",
@@ -694,6 +606,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "4716933be8b03706b3cc3d0a@montreal-jazz-calendar": {
+      "source_id": "event_71803_0",
+      "title": "Daniel Thouin Trio - Le Noël de Charlie Brown",
+      "start": "2026-12-20T19:00:00-05:00",
+      "end": "2026-12-20T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-5/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "cc81bd4df729431fd6b08d7f@montreal-jazz-calendar": {
       "source_id": "event_71393_0",
       "title": "Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vincent Dessureault Olivier Tanguay",
@@ -925,36 +848,91 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "27cb0ee815feb89adc77c98c@montreal-jazz-calendar": {
-      "source_id": "event_55012_25",
-      "title": "John Klepko Trio",
-      "start": "2026-12-09T18:30:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-25.l-L1",
+    "5959d04f84c37a2cc4284e6c@montreal-jazz-calendar": {
+      "source_id": "event_71482_0",
+      "title": "Off Brasil",
+      "start": "2026-12-10T17:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Bar Le West",
+      "address": "1562 Mont-Royal E/438-386-1110",
+      "url": "https://sortiesjazznights.com/events/off-brasil-10/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "a55fe3acfcd0697566f2cfef@montreal-jazz-calendar": {
-      "source_id": "event_71609_0",
-      "title": "Rose-Aimée Cloutier Shahrzad Sabzehali Roberto Lavastida Sersa Tom Yáñez",
-      "start": "2026-12-09T19:30:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Subterra du SonoLux",
-      "address": "225 rue Saint-Jacques 514-657-7659",
-      "url": "https://sortiesjazznights.com/events/rose-aimee-cloutier-shahrzad-sabzehali-roberto-lavastida-sersa-tom-yanez/",
+    "6a72dd8a0c02ff321c8ebc15@montreal-jazz-calendar": {
+      "source_id": "event_60744_5",
+      "title": "MaB Jazz Trio : Thomas Durant et invités",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "MaBrasserie",
+      "address": "2300 Rue Holt 514-508-3309",
+      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-5.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "99e60e2d47e70047ece55a98@montreal-jazz-calendar": {
-      "source_id": "event_71372_0",
-      "title": "Mercredi soir jazz - Erik Hove JS Williams Alex LeBlanc Kyle Hutchins",
-      "start": "2026-12-09T20:00:00-05:00",
-      "end": "2026-12-09T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-dani-fontana-et-invite-e-s/",
+    "e12f2b15d636fddf0b8733cc@montreal-jazz-calendar": {
+      "source_id": "event_66572_17",
+      "title": "Samuel Lechasseur Trio",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Nevski",
+      "address": "75 rue Queen 514-397-0743",
+      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-17.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "5c192ab05a84a335d1ad039d@montreal-jazz-calendar": {
+      "source_id": "event_71403_0",
+      "title": "Ron Di Lauro Sextet - Kind of Blue",
+      "start": "2026-12-10T19:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-4/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "924eef8cd8f26d5de4b87c31@montreal-jazz-calendar": {
+      "source_id": "event_70904_0",
+      "title": "Benoit Paradis Trio",
+      "start": "2026-12-10T20:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Maison de la culture Maisonneuve",
+      "address": "4200 Ontario E 514-872-2200",
+      "url": "https://sortiesjazznights.com/events/benoit-paradis-trio-4/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "37180b96733f8a450bdde4ab@montreal-jazz-calendar": {
+      "source_id": "event_69860_0",
+      "title": "Emilie-Claire Barlow - La plus belle saison",
+      "start": "2026-12-10T20:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Salle Pauline-Julien",
+      "address": "15615 boul. Gouin O / 514-626-1616",
+      "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-13/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "6418d37820e639afe2e5d610@montreal-jazz-calendar": {
+      "source_id": "event_71669_0",
+      "title": "Effendi Jazzlab Orchestra",
+      "start": "2026-12-10T20:30:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/effendi-jazzlab-orchestra/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "5d39ee730a5de7c5764d0de4@montreal-jazz-calendar": {
+      "source_id": "event_70875_0",
+      "title": "Floww + Tetraterium",
+      "start": "2026-12-10T21:00:00-05:00",
+      "end": "2026-12-10T23:59:00-05:00",
+      "venue": "Balattou",
+      "address": "4372 St-Laurent 514-845-5447",
+      "url": "https://sortiesjazznights.com/events/floww-tetraterium/",
       "status": "CONFIRMED",
       "missing_runs": 1
     }
