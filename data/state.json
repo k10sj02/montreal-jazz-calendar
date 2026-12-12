@@ -1,94 +1,6 @@
 {
-  "updated": "2026-12-11T10:42:30.198624-05:00",
+  "updated": "2026-12-12T04:53:53.633626-05:00",
   "events": {
-    "db13f57297b05bafa2e8b368@montreal-jazz-calendar": {
-      "source_id": "event_68930_0",
-      "title": "John Klepko Trio",
-      "start": "2026-12-11T17:00:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/john-klepko-trio-23/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f78729f72d76528edc7827b8@montreal-jazz-calendar": {
-      "source_id": "event_71376_0",
-      "title": "Ayelet Rose Gottlieb et Samuel Bonnet",
-      "start": "2026-12-11T18:30:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Café Shaïka",
-      "address": "5526 Sherbrooke O / 514-482-3898",
-      "url": "https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bonnet-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3fb6442a7c02de8f1ddb4854@montreal-jazz-calendar": {
-      "source_id": "event_71567_0",
-      "title": "Carl Mayotte invite Jonathan Barber",
-      "start": "2026-12-11T19:00:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/carl-mayotte-invite-jonathan-barber/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "1f191c1f87dcb69d0e4d75dd@montreal-jazz-calendar": {
-      "source_id": "event_69849_0",
-      "title": "Sarahmée",
-      "start": "2026-12-11T19:00:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Salle Désilets (Cégep Marie-Victorin)",
-      "address": "7000 Marie-Victorin 514-328-3878",
-      "url": "https://sortiesjazznights.com/events/sarahmee-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "67a971be6b964d73b940670a@montreal-jazz-calendar": {
-      "source_id": "event_71404_0",
-      "title": "Yannick Rieu 4tet joue Coltrane",
-      "start": "2026-12-11T19:00:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "f7832226a67400eb61264726@montreal-jazz-calendar": {
-      "source_id": "event_67651_0",
-      "title": "Carl Mayotte Jonathan Barber et Yannick Anctil +21h45",
-      "start": "2026-12-11T19:30:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/carl-mayotte-jonathan-barber-et-yannick-anctil-21h45/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "de8d510e798440e78bca08b0@montreal-jazz-calendar": {
-      "source_id": "event_69421_0",
-      "title": "Chant Jazz - Faculté de musique de l'UdeM",
-      "start": "2026-12-11T19:30:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Maison de la culture Côte-des-Neiges",
-      "address": "5290 Côte-des-Neiges 514-872-6889",
-      "url": "https://sortiesjazznights.com/events/chant-jazz-faculte-de-musique-de-ludem-10/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "bfc359c63ffcdb1c3a03ac7d@montreal-jazz-calendar": {
-      "source_id": "event_71415_0",
-      "title": "Salomé Perli 4tet",
-      "start": "2026-12-11T20:30:00-05:00",
-      "end": "2026-12-11T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/salome-perli-4tet/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "848e036d91413d8f438663ba@montreal-jazz-calendar": {
       "source_id": "event_71481_0",
       "title": "Jazzebo : Olivia Norrmén-Smith Richard Jutras Pierre Thériault Gualter Azevedo Luc Melanson",
@@ -771,6 +683,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "203ed6f54273427ff55fef97@montreal-jazz-calendar": {
+      "source_id": "event_71804_0",
+      "title": "Hommage a Joni Mitchell avec Coral Egan",
+      "start": "2026-12-27T19:00:00-05:00",
+      "end": "2026-12-27T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/hommage-a-joni-mitchell-avec-coral-egan/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "3395cb6fb54286796293fa3b@montreal-jazz-calendar": {
       "source_id": "event_68290_17",
       "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
@@ -848,91 +771,91 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "5959d04f84c37a2cc4284e6c@montreal-jazz-calendar": {
-      "source_id": "event_71482_0",
-      "title": "Off Brasil",
-      "start": "2026-12-10T17:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
+    "db13f57297b05bafa2e8b368@montreal-jazz-calendar": {
+      "source_id": "event_68930_0",
+      "title": "John Klepko Trio",
+      "start": "2026-12-11T17:00:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
       "venue": "Bar Le West",
       "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/off-brasil-10/",
+      "url": "https://sortiesjazznights.com/events/john-klepko-trio-23/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "6a72dd8a0c02ff321c8ebc15@montreal-jazz-calendar": {
-      "source_id": "event_60744_5",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-5.l-L1",
+    "f78729f72d76528edc7827b8@montreal-jazz-calendar": {
+      "source_id": "event_71376_0",
+      "title": "Ayelet Rose Gottlieb et Samuel Bonnet",
+      "start": "2026-12-11T18:30:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
+      "venue": "Café Shaïka",
+      "address": "5526 Sherbrooke O / 514-482-3898",
+      "url": "https://sortiesjazznights.com/events/ayelet-rose-gottlieb-et-samuel-bonnet-2/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "e12f2b15d636fddf0b8733cc@montreal-jazz-calendar": {
-      "source_id": "event_66572_17",
-      "title": "Samuel Lechasseur Trio",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Nevski",
-      "address": "75 rue Queen 514-397-0743",
-      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-17.l-L1",
+    "3fb6442a7c02de8f1ddb4854@montreal-jazz-calendar": {
+      "source_id": "event_71567_0",
+      "title": "Carl Mayotte invite Jonathan Barber",
+      "start": "2026-12-11T19:00:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
+      "venue": "Upstairs Jazz Bar et Grill",
+      "address": "1254 Mackay 514-931-6808",
+      "url": "https://sortiesjazznights.com/events/carl-mayotte-invite-jonathan-barber/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "5c192ab05a84a335d1ad039d@montreal-jazz-calendar": {
-      "source_id": "event_71403_0",
-      "title": "Ron Di Lauro Sextet - Kind of Blue",
-      "start": "2026-12-10T19:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
+    "1f191c1f87dcb69d0e4d75dd@montreal-jazz-calendar": {
+      "source_id": "event_69849_0",
+      "title": "Sarahmée",
+      "start": "2026-12-11T19:00:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
+      "venue": "Salle Désilets (Cégep Marie-Victorin)",
+      "address": "7000 Marie-Victorin 514-328-3878",
+      "url": "https://sortiesjazznights.com/events/sarahmee-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "67a971be6b964d73b940670a@montreal-jazz-calendar": {
+      "source_id": "event_71404_0",
+      "title": "Yannick Rieu 4tet joue Coltrane",
+      "start": "2026-12-11T19:00:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/ron-di-lauro-sextet-kind-of-blue-4/",
+      "url": "https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "924eef8cd8f26d5de4b87c31@montreal-jazz-calendar": {
-      "source_id": "event_70904_0",
-      "title": "Benoit Paradis Trio",
-      "start": "2026-12-10T20:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Maison de la culture Maisonneuve",
-      "address": "4200 Ontario E 514-872-2200",
-      "url": "https://sortiesjazznights.com/events/benoit-paradis-trio-4/",
+    "f7832226a67400eb61264726@montreal-jazz-calendar": {
+      "source_id": "event_67651_0",
+      "title": "Carl Mayotte Jonathan Barber et Yannick Anctil +21h45",
+      "start": "2026-12-11T19:30:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
+      "venue": "Upstairs Jazz Bar et Grill",
+      "address": "1254 Mackay 514-931-6808",
+      "url": "https://sortiesjazznights.com/events/carl-mayotte-jonathan-barber-et-yannick-anctil-21h45/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "37180b96733f8a450bdde4ab@montreal-jazz-calendar": {
-      "source_id": "event_69860_0",
-      "title": "Emilie-Claire Barlow - La plus belle saison",
-      "start": "2026-12-10T20:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Salle Pauline-Julien",
-      "address": "15615 boul. Gouin O / 514-626-1616",
-      "url": "https://sortiesjazznights.com/events/emilie-claire-barlow-la-plus-belle-saison-13/",
+    "de8d510e798440e78bca08b0@montreal-jazz-calendar": {
+      "source_id": "event_69421_0",
+      "title": "Chant Jazz - Faculté de musique de l'UdeM",
+      "start": "2026-12-11T19:30:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
+      "venue": "Maison de la culture Côte-des-Neiges",
+      "address": "5290 Côte-des-Neiges 514-872-6889",
+      "url": "https://sortiesjazznights.com/events/chant-jazz-faculte-de-musique-de-ludem-10/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "6418d37820e639afe2e5d610@montreal-jazz-calendar": {
-      "source_id": "event_71669_0",
-      "title": "Effendi Jazzlab Orchestra",
-      "start": "2026-12-10T20:30:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
+    "bfc359c63ffcdb1c3a03ac7d@montreal-jazz-calendar": {
+      "source_id": "event_71415_0",
+      "title": "Salomé Perli 4tet",
+      "start": "2026-12-11T20:30:00-05:00",
+      "end": "2026-12-11T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/effendi-jazzlab-orchestra/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "5d39ee730a5de7c5764d0de4@montreal-jazz-calendar": {
-      "source_id": "event_70875_0",
-      "title": "Floww + Tetraterium",
-      "start": "2026-12-10T21:00:00-05:00",
-      "end": "2026-12-10T23:59:00-05:00",
-      "venue": "Balattou",
-      "address": "4372 St-Laurent 514-845-5447",
-      "url": "https://sortiesjazznights.com/events/floww-tetraterium/",
+      "url": "https://sortiesjazznights.com/events/salome-perli-4tet/",
       "status": "CONFIRMED",
       "missing_runs": 1
     }
