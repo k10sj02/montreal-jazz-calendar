@@ -1,94 +1,6 @@
 {
-  "updated": "2026-12-12T23:51:46.569170-05:00",
+  "updated": "2026-12-13T17:11:26.570597-05:00",
   "events": {
-    "6fba0f68494ab199239eca06@montreal-jazz-calendar": {
-      "source_id": "event_70744_0",
-      "title": "James Gelfand XMas Trio avec Morgan Moore Jim Doxas + Ron Di Lauro",
-      "start": "2026-12-12T19:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/james-gelfand-xmas-trio-avec-morgan-moore-jim-doxas-ron-di-lauro/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2e902e68b7616254bd8345c4@montreal-jazz-calendar": {
-      "source_id": "event_71405_0",
-      "title": "Yannick Rieu 4tet joue Coltrane",
-      "start": "2026-12-12T19:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "64ea6d1b8c317a3c4cf2ed46@montreal-jazz-calendar": {
-      "source_id": "event_71397_0",
-      "title": "B. Good Trio - Al McLean Steve Amirault Brandon Goodwin",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Le Billy",
-      "address": "4019 Wellington",
-      "url": "https://sortiesjazznights.com/events/b-good-trio-al-mclean-steve-amirault-brandon-goodwin/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "4fd216b51072208af33d90ac@montreal-jazz-calendar": {
-      "source_id": "event_70960_0",
-      "title": "PNP Jazz présente les 3P - Federico Penserini Alain Picotte Perry Pansieri",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Centre d'Art de Montréal",
-      "address": "1832 William / 514-667-2270",
-      "url": "https://sortiesjazznights.com/events/pnp-jazz-presente-les-3p-federico-penserini-alain-picotte-perry-pansieri-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ee3a17daf140005a60f1d0c0@montreal-jazz-calendar": {
-      "source_id": "event_71383_0",
-      "title": "Taurey Butler - Classiques des Fêtes",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Église Unie Valois",
-      "address": "70 Belmont Pointe-Claire",
-      "url": "https://sortiesjazznights.com/events/taurey-butler-classiques-des-fetes/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a27524f39915fc82ada592ac@montreal-jazz-calendar": {
-      "source_id": "event_70160_0",
-      "title": "Trio Choro de Quintal",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/trio-choro-de-quintal-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c4919be83957b8c96219279e@montreal-jazz-calendar": {
-      "source_id": "event_69850_0",
-      "title": "Le Noël de Charlie Brown - Anna Bel Trio",
-      "start": "2026-12-12T20:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Salle Désilets (Cégep Marie-Victorin)",
-      "address": "7000 Marie-Victorin 514-328-3878",
-      "url": "https://sortiesjazznights.com/events/le-noel-de-charlie-brown-anna-bel-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "9b26fb3f8b0c566338b177f0@montreal-jazz-calendar": {
-      "source_id": "event_71801_0",
-      "title": "Jazz'N'Geek - concert de lancement « Anime Grooves »",
-      "start": "2026-12-12T20:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/jazzngeek-concert-de-lancement-anime-grooves/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "bcc14557e0233860d55dc615@montreal-jazz-calendar": {
       "source_id": "event_70693_0",
       "title": "Robert Ménard Richard Beaudet Frédéric Darveau Alain Bastien",
@@ -562,6 +474,17 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "2815c089f59692742e52e68c@montreal-jazz-calendar": {
+      "source_id": "event_71829_0",
+      "title": "Quatuor manouche Tzygale - Catherine Laurin Sébastien Deshaies Nicholas Gosselin Denis Doucet +15h15/16h45",
+      "start": "2026-12-22T13:45:00-05:00",
+      "end": "2026-12-22T23:59:00-05:00",
+      "venue": "Parc Lafontaine - Noël dans le Parc",
+      "address": "3819 Ave. Calixa-Lavallée",
+      "url": "https://sortiesjazznights.com/events/quatuor-manouche-tzygale-catherine-laurin-sebastien-deshaies-nicholas-gosselin-denis-doucet/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "550125a870cd59eb9d10b1ad@montreal-jazz-calendar": {
       "source_id": "event_70795_0",
       "title": "Lorraine Desmarais Trio avec l’Orchestre du Festival Classica - Hommage symphonique à l’univers musical du Noël de Charlie Brown",
@@ -760,14 +683,102 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "848e036d91413d8f438663ba@montreal-jazz-calendar": {
-      "source_id": "event_71481_0",
-      "title": "Jazzebo : Olivia Norrmén-Smith Richard Jutras Pierre Thériault Gualter Azevedo Luc Melanson",
-      "start": "2026-12-12T17:00:00-05:00",
+    "c4668b98cefd4c1dfcce2382@montreal-jazz-calendar": {
+      "source_id": "event_71828_0",
+      "title": "Les Royal Pickles fêtent le Nouvel An",
+      "start": "2026-12-31T21:00:00-05:00",
+      "end": "2026-12-31T23:59:00-05:00",
+      "venue": "Lion d'Or",
+      "address": "1676 Ontario E 514-598-0709",
+      "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "6fba0f68494ab199239eca06@montreal-jazz-calendar": {
+      "source_id": "event_70744_0",
+      "title": "James Gelfand XMas Trio avec Morgan Moore Jim Doxas + Ron Di Lauro",
+      "start": "2026-12-12T19:00:00-05:00",
       "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Quai des brumes",
-      "address": "4481 St-Denis 514-499-0467",
-      "url": "https://sortiesjazznights.com/events/jazzebo-olivia-norrmen-smith-richard-jutras-pierre-theriault-gualter-azevedo-luc-melanson/",
+      "venue": "Upstairs Jazz Bar et Grill",
+      "address": "1254 Mackay 514-931-6808",
+      "url": "https://sortiesjazznights.com/events/james-gelfand-xmas-trio-avec-morgan-moore-jim-doxas-ron-di-lauro/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "2e902e68b7616254bd8345c4@montreal-jazz-calendar": {
+      "source_id": "event_71405_0",
+      "title": "Yannick Rieu 4tet joue Coltrane",
+      "start": "2026-12-12T19:00:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "64ea6d1b8c317a3c4cf2ed46@montreal-jazz-calendar": {
+      "source_id": "event_71397_0",
+      "title": "B. Good Trio - Al McLean Steve Amirault Brandon Goodwin",
+      "start": "2026-12-12T19:30:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Le Billy",
+      "address": "4019 Wellington",
+      "url": "https://sortiesjazznights.com/events/b-good-trio-al-mclean-steve-amirault-brandon-goodwin/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "4fd216b51072208af33d90ac@montreal-jazz-calendar": {
+      "source_id": "event_70960_0",
+      "title": "PNP Jazz présente les 3P - Federico Penserini Alain Picotte Perry Pansieri",
+      "start": "2026-12-12T19:30:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Centre d'Art de Montréal",
+      "address": "1832 William / 514-667-2270",
+      "url": "https://sortiesjazznights.com/events/pnp-jazz-presente-les-3p-federico-penserini-alain-picotte-perry-pansieri-3/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "ee3a17daf140005a60f1d0c0@montreal-jazz-calendar": {
+      "source_id": "event_71383_0",
+      "title": "Taurey Butler - Classiques des Fêtes",
+      "start": "2026-12-12T19:30:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Église Unie Valois",
+      "address": "70 Belmont Pointe-Claire",
+      "url": "https://sortiesjazznights.com/events/taurey-butler-classiques-des-fetes/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "a27524f39915fc82ada592ac@montreal-jazz-calendar": {
+      "source_id": "event_70160_0",
+      "title": "Trio Choro de Quintal",
+      "start": "2026-12-12T19:30:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "La Brassée",
+      "address": "2522 Beaubien E",
+      "url": "https://sortiesjazznights.com/events/trio-choro-de-quintal-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "c4919be83957b8c96219279e@montreal-jazz-calendar": {
+      "source_id": "event_69850_0",
+      "title": "Le Noël de Charlie Brown - Anna Bel Trio",
+      "start": "2026-12-12T20:00:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Salle Désilets (Cégep Marie-Victorin)",
+      "address": "7000 Marie-Victorin 514-328-3878",
+      "url": "https://sortiesjazznights.com/events/le-noel-de-charlie-brown-anna-bel-trio/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "9b26fb3f8b0c566338b177f0@montreal-jazz-calendar": {
+      "source_id": "event_71801_0",
+      "title": "Jazz'N'Geek - concert de lancement « Anime Grooves »",
+      "start": "2026-12-12T20:30:00-05:00",
+      "end": "2026-12-12T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/jazzngeek-concert-de-lancement-anime-grooves/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
@@ -779,8 +790,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/rafael-salazar-4tet/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
