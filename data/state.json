@@ -1,61 +1,6 @@
 {
-  "updated": "2026-12-13T17:11:26.570597-05:00",
+  "updated": "2026-12-14T09:50:51.149962-05:00",
   "events": {
-    "bcc14557e0233860d55dc615@montreal-jazz-calendar": {
-      "source_id": "event_70693_0",
-      "title": "Robert Ménard Richard Beaudet Frédéric Darveau Alain Bastien",
-      "start": "2026-12-13T17:00:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Chez Roger",
-      "address": "2300 Rue Beaubien E 514-593-4200",
-      "url": "https://sortiesjazznights.com/events/robert-menard-richard-beaudet-frederic-darveau-alain-bastien-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "ee67d663043655d01b1a0064@montreal-jazz-calendar": {
-      "source_id": "event_71711_0",
-      "title": "Félix Stüssi invite Daniel Lessard",
-      "start": "2026-12-13T18:30:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Les Soeurs Grises",
-      "address": "3188 Rue Masson 514-508-1615",
-      "url": "https://sortiesjazznights.com/events/felix-stussi-invite-daniel-lessard-5/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "a897d06a42c4d5e21b01330b@montreal-jazz-calendar": {
-      "source_id": "event_67997_0",
-      "title": "Jazz vocal avec Annie Gagné et Denis Campeau",
-      "start": "2026-12-13T18:30:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Brasserie artisanale Les sans-taverne",
-      "address": "Bâtiment 7 - 1900 rue Le Ber Pointe-St-Charles 514-536-0134",
-      "url": "https://sortiesjazznights.com/events/jazz-vocal-avec-annie-gagne-et-denis-campeau-10/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "3d3d520abd06989aa7b5da40@montreal-jazz-calendar": {
-      "source_id": "event_67371_4",
-      "title": "Coral Egan Trio +21h",
-      "start": "2026-12-13T19:00:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-4.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "8ca6c91c811ac7da42437398@montreal-jazz-calendar": {
-      "source_id": "event_71416_0",
-      "title": "Altsys Jazz Orchestra célèbre le temps des Fêtes",
-      "start": "2026-12-13T20:00:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/altsys-jazz-orchestra-celebre-le-temps-des-fetes/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "cc22e74447d15158d621390b@montreal-jazz-calendar": {
       "source_id": "event_68290_15",
       "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
@@ -694,104 +639,60 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "6fba0f68494ab199239eca06@montreal-jazz-calendar": {
-      "source_id": "event_70744_0",
-      "title": "James Gelfand XMas Trio avec Morgan Moore Jim Doxas + Ron Di Lauro",
-      "start": "2026-12-12T19:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/james-gelfand-xmas-trio-avec-morgan-moore-jim-doxas-ron-di-lauro/",
+    "bcc14557e0233860d55dc615@montreal-jazz-calendar": {
+      "source_id": "event_70693_0",
+      "title": "Robert Ménard Richard Beaudet Frédéric Darveau Alain Bastien",
+      "start": "2026-12-13T17:00:00-05:00",
+      "end": "2026-12-13T23:59:00-05:00",
+      "venue": "Chez Roger",
+      "address": "2300 Rue Beaubien E 514-593-4200",
+      "url": "https://sortiesjazznights.com/events/robert-menard-richard-beaudet-frederic-darveau-alain-bastien-3/",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "2e902e68b7616254bd8345c4@montreal-jazz-calendar": {
-      "source_id": "event_71405_0",
-      "title": "Yannick Rieu 4tet joue Coltrane",
-      "start": "2026-12-12T19:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
+    "ee67d663043655d01b1a0064@montreal-jazz-calendar": {
+      "source_id": "event_71711_0",
+      "title": "Félix Stüssi invite Daniel Lessard",
+      "start": "2026-12-13T18:30:00-05:00",
+      "end": "2026-12-13T23:59:00-05:00",
+      "venue": "Les Soeurs Grises",
+      "address": "3188 Rue Masson 514-508-1615",
+      "url": "https://sortiesjazznights.com/events/felix-stussi-invite-daniel-lessard-5/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "a897d06a42c4d5e21b01330b@montreal-jazz-calendar": {
+      "source_id": "event_67997_0",
+      "title": "Jazz vocal avec Annie Gagné et Denis Campeau",
+      "start": "2026-12-13T18:30:00-05:00",
+      "end": "2026-12-13T23:59:00-05:00",
+      "venue": "Brasserie artisanale Les sans-taverne",
+      "address": "Bâtiment 7 - 1900 rue Le Ber Pointe-St-Charles 514-536-0134",
+      "url": "https://sortiesjazznights.com/events/jazz-vocal-avec-annie-gagne-et-denis-campeau-10/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "3d3d520abd06989aa7b5da40@montreal-jazz-calendar": {
+      "source_id": "event_67371_4",
+      "title": "Coral Egan Trio +21h",
+      "start": "2026-12-13T19:00:00-05:00",
+      "end": "2026-12-13T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/yannick-rieu-4tet-joue-coltrane-2/",
+      "url": "https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-4.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "64ea6d1b8c317a3c4cf2ed46@montreal-jazz-calendar": {
-      "source_id": "event_71397_0",
-      "title": "B. Good Trio - Al McLean Steve Amirault Brandon Goodwin",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Le Billy",
-      "address": "4019 Wellington",
-      "url": "https://sortiesjazznights.com/events/b-good-trio-al-mclean-steve-amirault-brandon-goodwin/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "4fd216b51072208af33d90ac@montreal-jazz-calendar": {
-      "source_id": "event_70960_0",
-      "title": "PNP Jazz présente les 3P - Federico Penserini Alain Picotte Perry Pansieri",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Centre d'Art de Montréal",
-      "address": "1832 William / 514-667-2270",
-      "url": "https://sortiesjazznights.com/events/pnp-jazz-presente-les-3p-federico-penserini-alain-picotte-perry-pansieri-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "ee3a17daf140005a60f1d0c0@montreal-jazz-calendar": {
-      "source_id": "event_71383_0",
-      "title": "Taurey Butler - Classiques des Fêtes",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Église Unie Valois",
-      "address": "70 Belmont Pointe-Claire",
-      "url": "https://sortiesjazznights.com/events/taurey-butler-classiques-des-fetes/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "a27524f39915fc82ada592ac@montreal-jazz-calendar": {
-      "source_id": "event_70160_0",
-      "title": "Trio Choro de Quintal",
-      "start": "2026-12-12T19:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/trio-choro-de-quintal-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "c4919be83957b8c96219279e@montreal-jazz-calendar": {
-      "source_id": "event_69850_0",
-      "title": "Le Noël de Charlie Brown - Anna Bel Trio",
-      "start": "2026-12-12T20:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Salle Désilets (Cégep Marie-Victorin)",
-      "address": "7000 Marie-Victorin 514-328-3878",
-      "url": "https://sortiesjazznights.com/events/le-noel-de-charlie-brown-anna-bel-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "9b26fb3f8b0c566338b177f0@montreal-jazz-calendar": {
-      "source_id": "event_71801_0",
-      "title": "Jazz'N'Geek - concert de lancement « Anime Grooves »",
-      "start": "2026-12-12T20:30:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
+    "8ca6c91c811ac7da42437398@montreal-jazz-calendar": {
+      "source_id": "event_71416_0",
+      "title": "Altsys Jazz Orchestra célèbre le temps des Fêtes",
+      "start": "2026-12-13T20:00:00-05:00",
+      "end": "2026-12-13T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/jazzngeek-concert-de-lancement-anime-grooves/",
+      "url": "https://sortiesjazznights.com/events/altsys-jazz-orchestra-celebre-le-temps-des-fetes/",
       "status": "CONFIRMED",
       "missing_runs": 1
-    },
-    "e04ef5280a38ec605d98ddbe@montreal-jazz-calendar": {
-      "source_id": "event_71566_0",
-      "title": "Rafael Salazar 4tet",
-      "start": "2026-12-12T20:00:00-05:00",
-      "end": "2026-12-12T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-4tet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
     }
   }
 }
