@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-14T09:50:51.149962-05:00",
+  "updated": "2026-12-15T09:23:13.215564-05:00",
   "events": {
-    "cc22e74447d15158d621390b@montreal-jazz-calendar": {
-      "source_id": "event_68290_15",
-      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
-      "start": "2026-12-14T19:00:00-05:00",
-      "end": "2026-12-14T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-15.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2ec77929b4f4891f6220cb12@montreal-jazz-calendar": {
-      "source_id": "event_71019_2",
-      "title": "August McKinney Duncan Hunter-Neale Max Keller",
-      "start": "2026-12-14T19:00:00-05:00",
-      "end": "2026-12-14T23:59:00-05:00",
-      "venue": "",
-      "address": "",
-      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-2.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e03a82a5ef9c831db16584ac@montreal-jazz-calendar": {
-      "source_id": "event_68990_0",
-      "title": "Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s",
-      "start": "2026-12-14T19:00:00-05:00",
-      "end": "2026-12-14T23:59:00-05:00",
-      "venue": "Restaurant Au 14",
-      "address": "14 Prince-Arthur O",
-      "url": "https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-5/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6335151826b58bf326b92f5f@montreal-jazz-calendar": {
-      "source_id": "event_71800_0",
-      "title": "Tibao Leborgne Chordless Trio",
-      "start": "2026-12-14T20:30:00-05:00",
-      "end": "2026-12-14T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/tibao-leborgne-chordless-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "49299235a8548aca4d32652d@montreal-jazz-calendar": {
       "source_id": "event_71329_0",
       "title": "Taurey Butler Trio - Le Noël de Charlie Brown",
@@ -108,6 +64,17 @@
       "venue": "Café Passion",
       "address": "476 Victoria / Saint-Lambert 450-671-1405",
       "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-26.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "1543b12e30ce6afe233a4a88@montreal-jazz-calendar": {
+      "source_id": "event_71913_0",
+      "title": "Tarek Aaron Bouhennache Rose-Aimée Cloutier Shahrzad Sabzehali Max Roberto Lavastida Sersa Tom Yáñez",
+      "start": "2026-12-16T19:30:00-05:00",
+      "end": "2026-12-16T23:59:00-05:00",
+      "venue": "Subterra du SonoLux",
+      "address": "225 rue Saint-Jacques 514-657-7659",
+      "url": "https://sortiesjazznights.com/events/tarek-aaron-bouhennache-rose-aimee-cloutier-shahrzad-sabzehali-max-roberto-lavastida-sersa-tom-yanez/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -639,58 +606,47 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "bcc14557e0233860d55dc615@montreal-jazz-calendar": {
-      "source_id": "event_70693_0",
-      "title": "Robert Ménard Richard Beaudet Frédéric Darveau Alain Bastien",
-      "start": "2026-12-13T17:00:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Chez Roger",
-      "address": "2300 Rue Beaubien E 514-593-4200",
-      "url": "https://sortiesjazznights.com/events/robert-menard-richard-beaudet-frederic-darveau-alain-bastien-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "ee67d663043655d01b1a0064@montreal-jazz-calendar": {
-      "source_id": "event_71711_0",
-      "title": "Félix Stüssi invite Daniel Lessard",
-      "start": "2026-12-13T18:30:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Les Soeurs Grises",
-      "address": "3188 Rue Masson 514-508-1615",
-      "url": "https://sortiesjazznights.com/events/felix-stussi-invite-daniel-lessard-5/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "a897d06a42c4d5e21b01330b@montreal-jazz-calendar": {
-      "source_id": "event_67997_0",
-      "title": "Jazz vocal avec Annie Gagné et Denis Campeau",
-      "start": "2026-12-13T18:30:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
-      "venue": "Brasserie artisanale Les sans-taverne",
-      "address": "Bâtiment 7 - 1900 rue Le Ber Pointe-St-Charles 514-536-0134",
-      "url": "https://sortiesjazznights.com/events/jazz-vocal-avec-annie-gagne-et-denis-campeau-10/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "3d3d520abd06989aa7b5da40@montreal-jazz-calendar": {
-      "source_id": "event_67371_4",
-      "title": "Coral Egan Trio +21h",
-      "start": "2026-12-13T19:00:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
+    "cc22e74447d15158d621390b@montreal-jazz-calendar": {
+      "source_id": "event_68290_15",
+      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
+      "start": "2026-12-14T19:00:00-05:00",
+      "end": "2026-12-14T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/coral-egan-trio-21h-13/var/ri-4.l-L1",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-15.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 1
     },
-    "8ca6c91c811ac7da42437398@montreal-jazz-calendar": {
-      "source_id": "event_71416_0",
-      "title": "Altsys Jazz Orchestra célèbre le temps des Fêtes",
-      "start": "2026-12-13T20:00:00-05:00",
-      "end": "2026-12-13T23:59:00-05:00",
+    "2ec77929b4f4891f6220cb12@montreal-jazz-calendar": {
+      "source_id": "event_71019_2",
+      "title": "August McKinney Duncan Hunter-Neale Max Keller",
+      "start": "2026-12-14T19:00:00-05:00",
+      "end": "2026-12-14T23:59:00-05:00",
+      "venue": "",
+      "address": "",
+      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-2.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "e03a82a5ef9c831db16584ac@montreal-jazz-calendar": {
+      "source_id": "event_68990_0",
+      "title": "Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s",
+      "start": "2026-12-14T19:00:00-05:00",
+      "end": "2026-12-14T23:59:00-05:00",
+      "venue": "Restaurant Au 14",
+      "address": "14 Prince-Arthur O",
+      "url": "https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-5/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "6335151826b58bf326b92f5f@montreal-jazz-calendar": {
+      "source_id": "event_71800_0",
+      "title": "Tibao Leborgne Chordless Trio",
+      "start": "2026-12-14T20:30:00-05:00",
+      "end": "2026-12-14T23:59:00-05:00",
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/altsys-jazz-orchestra-celebre-le-temps-des-fetes/",
+      "url": "https://sortiesjazznights.com/events/tibao-leborgne-chordless-trio/",
       "status": "CONFIRMED",
       "missing_runs": 1
     }
