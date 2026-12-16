@@ -7,64 +7,10 @@ X-WR-CALNAME:Greater Montréal Jazz
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
-DTSTART;TZID="UTC-05:00":20261214T190000
-DTEND;TZID="UTC-05:00":20261214T235900
-DTSTAMP:20261215T142313Z
-UID:cc22e74447d15158d621390b@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-15.l-L1
-LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
-STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-2
- 1h30/var/ri-15.l-L1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
-DTSTART;TZID="UTC-05:00":20261214T190000
-DTEND;TZID="UTC-05:00":20261214T235900
-DTSTAMP:20261215T142313Z
-UID:2ec77929b4f4891f6220cb12@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/august-mckinney-duncan-hunter-neale-max-keller/var/ri-2.l-L1
-STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-nea
- le-max-keller/var/ri-2.l-L1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s
-DTSTART;TZID="UTC-05:00":20261214T190000
-DTEND;TZID="UTC-05:00":20261214T235900
-DTSTAMP:20261215T142313Z
-UID:e03a82a5ef9c831db16584ac@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-5/
-LOCATION:Restaurant Au 14\, 14 Prince-Arthur O
-STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitc
- hell-et-amies-5/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tibao Leborgne Chordless Trio
-DTSTART;TZID="UTC-05:00":20261214T203000
-DTEND;TZID="UTC-05:00":20261214T235900
-DTSTAMP:20261215T142313Z
-UID:6335151826b58bf326b92f5f@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/tibao-leborgne-chordless-trio/
-LOCATION:Le Cabaret Jazz L'Entracte\, 1112 Ste-Catherine O
-STATUS:CONFIRMED
-URL:https://sortiesjazznights.com/events/tibao-leborgne-chordless-trio/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Taurey Butler Trio - Le Noël de Charlie Brown
 DTSTART;TZID="UTC-05:00":20261215T180000
 DTEND;TZID="UTC-05:00":20261215T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:49299235a8548aca4d32652d@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -79,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Mardis Big Band - Altsys Orchestra
 DTSTART;TZID="UTC-05:00":20261215T190000
 DTEND;TZID="UTC-05:00":20261215T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:6af485f17537e28479cda2ea@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -93,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Lorraine Desmarais Trio + Jean-Pierre Zanella : Jazz pour Noël
 DTSTART;TZID="UTC-05:00":20261215T193000
 DTEND;TZID="UTC-05:00":20261215T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:7a978374b9887baa6f10b02f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -108,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Trio avec invités + jam session
 DTSTART;TZID="UTC-05:00":20261215T213000
 DTEND;TZID="UTC-05:00":20261215T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:5a22ff2bb4748be433584361@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -123,7 +69,7 @@ SUMMARY:Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Ri
  vard Zach Mozel Pierre-Armand Tremblay
 DTSTART;TZID="UTC-05:00":20261216T173000
 DTEND;TZID="UTC-05:00":20261216T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:b9df3974c2d84016d97395de@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -138,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:John Klepko Trio
 DTSTART;TZID="UTC-05:00":20261216T183000
 DTEND;TZID="UTC-05:00":20261216T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:b1b6dd5cf976ed6d1df005c8@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -153,7 +99,7 @@ SUMMARY:Tarek Aaron Bouhennache Rose-Aimée Cloutier Shahrzad Sabzehali Ma
  x Roberto Lavastida Sersa Tom Yáñez
 DTSTART;TZID="UTC-05:00":20261216T193000
 DTEND;TZID="UTC-05:00":20261216T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:1543b12e30ce6afe233a4a88@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -169,7 +115,7 @@ SUMMARY:Mercredi soir jazz -  JS Williams et invité.e.s : pré-lancement
  « Capitol Blue »
 DTSTART;TZID="UTC-05:00":20261216T200000
 DTEND;TZID="UTC-05:00":20261216T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:0883f343a25514eb1e9c97c5@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -183,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:MaB Jazz Trio : Thomas Durant et invités
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:8d58177a7960346275836e5c@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -197,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Samuel Lechasseur Trio
 DTSTART;TZID="UTC-05:00":20261217T180000
 DTEND;TZID="UTC-05:00":20261217T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:f421c997ebf1c767b0f8c67e@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -211,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
 DTSTART;TZID="UTC-05:00":20261217T190000
 DTEND;TZID="UTC-05:00":20261217T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:9dbd18c278031e132121f63c@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -226,7 +172,7 @@ SUMMARY:Jazz Jam : Melody & The Mellow Tones avec Mélodie Vanier et ami.e
  .s
 DTSTART;TZID="UTC-05:00":20261217T200000
 DTEND;TZID="UTC-05:00":20261217T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:28aced4b4835cf8f1f6effa6@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -240,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:Lorraine Desmarais Trio + Jean-Pierre Zanella : Jazz pour Noël
 DTSTART;TZID="UTC-05:00":20261217T200000
 DTEND;TZID="UTC-05:00":20261217T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:73600daae2ed98fd290ca798@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -254,7 +200,7 @@ BEGIN:VEVENT
 SUMMARY:Petit plaisir jazz - Dani Fontana et invitées
 DTSTART;TZID="UTC-05:00":20261217T200000
 DTEND;TZID="UTC-05:00":20261217T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:b4f6efa4b7b8118df914f4e1@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -268,7 +214,7 @@ BEGIN:VEVENT
 SUMMARY:Broue & Jazz avec Éric Proulx et ami.e.s
 DTSTART;TZID="UTC-05:00":20261218T180000
 DTEND;TZID="UTC-05:00":20261218T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:0f89fecfede8cf89a7e94aee@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -282,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
 DTSTART;TZID="UTC-05:00":20261218T190000
 DTEND;TZID="UTC-05:00":20261218T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:e72cc0e3cd864c444791d803@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -297,7 +243,7 @@ SUMMARY:Électrique Jazz 4tet - François A. Ouimet Guillaume Dostaler Cha
  rles Bellerose Charles Beauregard
 DTSTART;TZID="UTC-05:00":20261218T190000
 DTEND;TZID="UTC-05:00":20261218T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:097943638e406e6fd5216441@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -313,7 +259,7 @@ SUMMARY:Isabella Hallia - concert de lancement « A Formal Introduction »
   +22h
 DTSTART;TZID="UTC-05:00":20261218T200000
 DTEND;TZID="UTC-05:00":20261218T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:62499996562e351d4e6cf4b7@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -327,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:Renée Charron Jazz Project
 DTSTART;TZID="UTC-05:00":20261218T200000
 DTEND;TZID="UTC-05:00":20261218T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:fdebae171fb08e1e11b12f57@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -340,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:Christian Cardinal 4tet et invités
 DTSTART;TZID="UTC-05:00":20261219T190000
 DTEND;TZID="UTC-05:00":20261219T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:53552987435a4441ae590f95@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -354,7 +300,7 @@ BEGIN:VEVENT
 SUMMARY:Normand Guilbeault Ensemble - Hommage à Mingus
 DTSTART;TZID="UTC-05:00":20261219T190000
 DTEND;TZID="UTC-05:00":20261219T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:d9118d7bdaab65fdcdde499f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -370,7 +316,7 @@ SUMMARY:Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Loui
   Métropolitain
 DTSTART;TZID="UTC-05:00":20261219T193000
 DTEND;TZID="UTC-05:00":20261219T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:fdad2d7f295e04393c9a2f03@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -389,7 +335,7 @@ SUMMARY:Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vi
  ncent Dessureault Olivier Tanguay
 DTSTART;TZID="UTC-05:00":20261219T200000
 DTEND;TZID="UTC-05:00":20261219T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:de16e8ab88ea112405f0f0a3@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -404,7 +350,7 @@ BEGIN:VEVENT
 SUMMARY:Rafael Salazar Trio
 DTSTART;TZID="UTC-05:00":20261219T200000
 DTEND;TZID="UTC-05:00":20261219T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:dd38c6f213c78b197fe4647e@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -417,7 +363,7 @@ BEGIN:VEVENT
 SUMMARY:Frank Lozano Gentiane MG Alex Leblanc Michel Lambert
 DTSTART;TZID="UTC-05:00":20261219T203000
 DTEND;TZID="UTC-05:00":20261219T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:91ad3e9ea938d3d7605ef777@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -433,7 +379,7 @@ SUMMARY:Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Loui
   Métropolitain
 DTSTART;TZID="UTC-05:00":20261220T110000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:7d044460d6c12a70927305c7@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -453,7 +399,7 @@ SUMMARY:Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Loui
   Métropolitain
 DTSTART;TZID="UTC-05:00":20261220T150000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:54eb6885238a6e714f8b05fc@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -471,7 +417,7 @@ BEGIN:VEVENT
 SUMMARY:Mood Jazz Trio
 DTSTART;TZID="UTC-05:00":20261220T170000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:de06cb94b74d10003974a128@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -486,7 +432,7 @@ SUMMARY:Robert Ménard Maxime St-Pierre François D'Amours Frédéric Darv
  eau Alain Bastien
 DTSTART;TZID="UTC-05:00":20261220T170000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:9a05d5898da1e8a6006cf9a5@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -500,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Félix Stüssi invite Jean Derome
 DTSTART;TZID="UTC-05:00":20261220T183000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:75cb37f74f68afd341c42c3f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -514,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
 DTSTART;TZID="UTC-05:00":20261220T190000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:4716933be8b03706b3cc3d0a@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -529,7 +475,7 @@ SUMMARY:Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vi
  ncent Dessureault Olivier Tanguay
 DTSTART;TZID="UTC-05:00":20261220T200000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:cc81bd4df729431fd6b08d7f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -544,7 +490,7 @@ BEGIN:VEVENT
 SUMMARY:PKW Organ Trio - Ted Perry Geoffrey Kim Jacob Wutzke
 DTSTART;TZID="UTC-05:00":20261220T200000
 DTEND;TZID="UTC-05:00":20261220T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:cd252cd54ae72760c1efb617@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -558,7 +504,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
 DTSTART;TZID="UTC-05:00":20261221T190000
 DTEND;TZID="UTC-05:00":20261221T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:2c3976a0875a69f9967f6d17@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -572,7 +518,7 @@ BEGIN:VEVENT
 SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
 DTSTART;TZID="UTC-05:00":20261221T190000
 DTEND;TZID="UTC-05:00":20261221T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:399cee0fb10597007eb6777c@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -586,7 +532,7 @@ SUMMARY:Quatuor manouche Tzygale - Catherine Laurin Sébastien Deshaies Ni
  cholas Gosselin Denis Doucet +15h15/16h45
 DTSTART;TZID="UTC-05:00":20261222T134500
 DTEND;TZID="UTC-05:00":20261222T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:2815c089f59692742e52e68c@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -602,7 +548,7 @@ SUMMARY:Lorraine Desmarais Trio avec l’Orchestre du Festival Classica -
  Hommage symphonique à l’univers musical du Noël de Charlie Brown
 DTSTART;TZID="UTC-05:00":20261222T190000
 DTEND;TZID="UTC-05:00":20261222T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:550125a870cd59eb9d10b1ad@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -619,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:La Touche Manouche - jam manouche mensuel
 DTSTART;TZID="UTC-05:00":20261222T193000
 DTEND;TZID="UTC-05:00":20261222T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:b9b5801ad6c2a93ed5ad1fb6@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -633,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Trio avec invités + jam session
 DTSTART;TZID="UTC-05:00":20261222T213000
 DTEND;TZID="UTC-05:00":20261222T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:e0a31d0328d2bf12c71f85e5@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -647,7 +593,7 @@ BEGIN:VEVENT
 SUMMARY:John Klepko Trio
 DTSTART;TZID="UTC-05:00":20261223T183000
 DTEND;TZID="UTC-05:00":20261223T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:6081f58cc1b1a3324055309c@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -661,7 +607,7 @@ BEGIN:VEVENT
 SUMMARY:Daniel Thouin Trio - Le Noël de Charlie Brown
 DTSTART;TZID="UTC-05:00":20261223T190000
 DTEND;TZID="UTC-05:00":20261223T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:6c99797e86d9fc0718e9179d@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -675,7 +621,7 @@ BEGIN:VEVENT
 SUMMARY:MaB Jazz Trio : Thomas Durant et invités
 DTSTART;TZID="UTC-05:00":20261224T180000
 DTEND;TZID="UTC-05:00":20261224T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:74e7d49a8edb047a2435e5b4@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -689,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:Samuel Lechasseur Trio
 DTSTART;TZID="UTC-05:00":20261224T180000
 DTEND;TZID="UTC-05:00":20261224T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:679c96c23255e9e2bf93859f@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -703,7 +649,7 @@ BEGIN:VEVENT
 SUMMARY:Jean-Michel Pilc Trio
 DTSTART;TZID="UTC-05:00":20261226T190000
 DTEND;TZID="UTC-05:00":20261226T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:30885acb3b4b838ee3b20ab4@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -716,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:Rafael Salazar Trio
 DTSTART;TZID="UTC-05:00":20261226T200000
 DTEND;TZID="UTC-05:00":20261226T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:3b38f5466322b4726e105fac@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -729,7 +675,7 @@ BEGIN:VEVENT
 SUMMARY:Robert Ménard Frédéric Darveau Alain Bastien
 DTSTART;TZID="UTC-05:00":20261227T170000
 DTEND;TZID="UTC-05:00":20261227T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:6f5d19bae21234b6dc058d7a@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -743,7 +689,7 @@ BEGIN:VEVENT
 SUMMARY:Hommage a Joni Mitchell avec Coral Egan
 DTSTART;TZID="UTC-05:00":20261227T190000
 DTEND;TZID="UTC-05:00":20261227T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:203ed6f54273427ff55fef97@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -757,7 +703,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Jazz Latin 4tet +21h30
 DTSTART;TZID="UTC-05:00":20261228T190000
 DTEND;TZID="UTC-05:00":20261228T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:3395cb6fb54286796293fa3b@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -771,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
 DTSTART;TZID="UTC-05:00":20261228T190000
 DTEND;TZID="UTC-05:00":20261228T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:0d59e3a31dcd3bae7b1e77ac@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -784,7 +730,7 @@ BEGIN:VEVENT
 SUMMARY:Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s
 DTSTART;TZID="UTC-05:00":20261228T190000
 DTEND;TZID="UTC-05:00":20261228T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:3a4ad71240eb499e856a6c7b@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -798,7 +744,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Trio avec invités + jam session
 DTSTART;TZID="UTC-05:00":20261229T213000
 DTEND;TZID="UTC-05:00":20261229T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:8c257f7023a6ff9aa8d32007@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -812,7 +758,7 @@ BEGIN:VEVENT
 SUMMARY:John Klepko Trio
 DTSTART;TZID="UTC-05:00":20261230T183000
 DTEND;TZID="UTC-05:00":20261230T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:a2a96b332b3a17db48e8aabe@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -826,7 +772,7 @@ BEGIN:VEVENT
 SUMMARY:MaB Jazz Trio : Thomas Durant et invités
 DTSTART;TZID="UTC-05:00":20261231T180000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:ed15ce60590a7f1f5c17aaa3@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -840,7 +786,7 @@ BEGIN:VEVENT
 SUMMARY:Samuel Lechasseur Trio
 DTSTART;TZID="UTC-05:00":20261231T180000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:75c38d0ad48cce7321738fd4@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -854,7 +800,7 @@ BEGIN:VEVENT
 SUMMARY:Les Royal Pickles fêtent le Nouvel An
 DTSTART;TZID="UTC-05:00":20261231T210000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261215T142313Z
+DTSTAMP:20261216T084752Z
 UID:c4668b98cefd4c1dfcce2382@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
