@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-16T16:22:03.609775-05:00",
+  "updated": "2026-12-17T01:31:58.054182-05:00",
   "events": {
-    "b9df3974c2d84016d97395de@montreal-jazz-calendar": {
-      "source_id": "event_68966_0",
-      "title": "Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Rivard Zach Mozel Pierre-Armand Tremblay",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/tchin-tchin-claude-thibault-claude-chap-chapleau-sophie-rivard-eric-st-jean-orlando-cabrera/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "b1b6dd5cf976ed6d1df005c8@montreal-jazz-calendar": {
-      "source_id": "event_55012_26",
-      "title": "John Klepko Trio",
-      "start": "2026-12-16T18:30:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-26.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "1543b12e30ce6afe233a4a88@montreal-jazz-calendar": {
-      "source_id": "event_71913_0",
-      "title": "Tarek Aaron Bouhennache Rose-Aimée Cloutier Shahrzad Sabzehali Max Roberto Lavastida Sersa Tom Yáñez",
-      "start": "2026-12-16T19:30:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Subterra du SonoLux",
-      "address": "225 rue Saint-Jacques 514-657-7659",
-      "url": "https://sortiesjazznights.com/events/tarek-aaron-bouhennache-rose-aimee-cloutier-shahrzad-sabzehali-max-roberto-lavastida-sersa-tom-yanez/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "0883f343a25514eb1e9c97c5@montreal-jazz-calendar": {
-      "source_id": "event_71373_0",
-      "title": "Mercredi soir jazz -  JS Williams et invité.e.s : pré-lancement « Capitol Blue »",
-      "start": "2026-12-16T20:00:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-js-williams-et-invite-e-s-pre-lancement-capitol-blue/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "8d58177a7960346275836e5c@montreal-jazz-calendar": {
       "source_id": "event_60744_6",
       "title": "MaB Jazz Trio : Thomas Durant et invités",
@@ -606,49 +562,49 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "49299235a8548aca4d32652d@montreal-jazz-calendar": {
-      "source_id": "event_71329_0",
-      "title": "Taurey Butler Trio - Le Noël de Charlie Brown",
-      "start": "2026-12-15T18:00:00-05:00",
-      "end": "2026-12-15T23:59:00-05:00",
-      "venue": "Musée des beaux-arts de Montréal - Salle Bourgie",
-      "address": "1339 Sherbrooke O 514-285-2000",
-      "url": "https://sortiesjazznights.com/events/taurey-butler-trio-le-noel-de-charlie-brown/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "b9df3974c2d84016d97395de@montreal-jazz-calendar": {
+      "source_id": "event_68966_0",
+      "title": "Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Rivard Zach Mozel Pierre-Armand Tremblay",
+      "start": "2026-12-16T17:30:00-05:00",
+      "end": "2026-12-16T23:59:00-05:00",
+      "venue": "Bar Le West",
+      "address": "1562 Mont-Royal E/438-386-1110",
+      "url": "https://sortiesjazznights.com/events/tchin-tchin-claude-thibault-claude-chap-chapleau-sophie-rivard-eric-st-jean-orlando-cabrera/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "6af485f17537e28479cda2ea@montreal-jazz-calendar": {
-      "source_id": "event_71402_0",
-      "title": "Mardis Big Band - Altsys Orchestra",
-      "start": "2026-12-15T19:00:00-05:00",
-      "end": "2026-12-15T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/mardis-big-band-altsys-orchestra-4/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "b1b6dd5cf976ed6d1df005c8@montreal-jazz-calendar": {
+      "source_id": "event_55012_26",
+      "title": "John Klepko Trio",
+      "start": "2026-12-16T18:30:00-05:00",
+      "end": "2026-12-16T23:59:00-05:00",
+      "venue": "Café Passion",
+      "address": "476 Victoria / Saint-Lambert 450-671-1405",
+      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-26.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "7a978374b9887baa6f10b02f@montreal-jazz-calendar": {
-      "source_id": "event_68382_0",
-      "title": "Lorraine Desmarais Trio + Jean-Pierre Zanella : Jazz pour Noël",
-      "start": "2026-12-15T19:30:00-05:00",
-      "end": "2026-12-15T23:59:00-05:00",
-      "venue": "Théâtre Gilles-Vigneault",
-      "address": "118 Rue de la Gare / St-Jérôme / 450-432-0660",
-      "url": "https://sortiesjazznights.com/events/lorraine-desmarais-trio-jean-pierre-zanella-jazz-pour-noel/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "1543b12e30ce6afe233a4a88@montreal-jazz-calendar": {
+      "source_id": "event_71913_0",
+      "title": "Tarek Aaron Bouhennache Rose-Aimée Cloutier Shahrzad Sabzehali Max Roberto Lavastida Sersa Tom Yáñez",
+      "start": "2026-12-16T19:30:00-05:00",
+      "end": "2026-12-16T23:59:00-05:00",
+      "venue": "Subterra du SonoLux",
+      "address": "225 rue Saint-Jacques 514-657-7659",
+      "url": "https://sortiesjazznights.com/events/tarek-aaron-bouhennache-rose-aimee-cloutier-shahrzad-sabzehali-max-roberto-lavastida-sersa-tom-yanez/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "5a22ff2bb4748be433584361@montreal-jazz-calendar": {
-      "source_id": "event_61330_20",
-      "title": "Alex Bellegarde Trio avec invités + jam session",
-      "start": "2026-12-15T21:30:00-05:00",
-      "end": "2026-12-15T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-20.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "0883f343a25514eb1e9c97c5@montreal-jazz-calendar": {
+      "source_id": "event_71373_0",
+      "title": "Mercredi soir jazz -  JS Williams et invité.e.s : pré-lancement « Capitol Blue »",
+      "start": "2026-12-16T20:00:00-05:00",
+      "end": "2026-12-16T23:59:00-05:00",
+      "venue": "Brasserie Beaubien",
+      "address": "73 Beaubien E 514-495-8141",
+      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-js-williams-et-invite-e-s-pre-lancement-capitol-blue/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
