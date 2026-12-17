@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:42:44.905027-05:00",
+  "updated": "2026-12-17T17:26:24.952245-05:00",
   "events": {
     "8d58177a7960346275836e5c@montreal-jazz-calendar": {
       "source_id": "event_60744_6",
@@ -496,17 +496,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "3a4ad71240eb499e856a6c7b@montreal-jazz-calendar": {
-      "source_id": "event_68991_0",
-      "title": "Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s",
-      "start": "2026-12-28T19:00:00-05:00",
-      "end": "2026-12-28T23:59:00-05:00",
-      "venue": "Restaurant Au 14",
-      "address": "14 Prince-Arthur O",
-      "url": "https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-6/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "8c257f7023a6ff9aa8d32007@montreal-jazz-calendar": {
       "source_id": "event_61330_22",
       "title": "Alex Bellegarde Trio avec invités + jam session",
@@ -562,49 +551,16 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "b9df3974c2d84016d97395de@montreal-jazz-calendar": {
-      "source_id": "event_68966_0",
-      "title": "Tchin-Tchin - Claude Thibault Claude « Chap » Chapleau Sophie Rivard Zach Mozel Pierre-Armand Tremblay",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/tchin-tchin-claude-thibault-claude-chap-chapleau-sophie-rivard-eric-st-jean-orlando-cabrera/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "b1b6dd5cf976ed6d1df005c8@montreal-jazz-calendar": {
-      "source_id": "event_55012_26",
-      "title": "John Klepko Trio",
-      "start": "2026-12-16T18:30:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-26.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "1543b12e30ce6afe233a4a88@montreal-jazz-calendar": {
-      "source_id": "event_71913_0",
-      "title": "Tarek Aaron Bouhennache Rose-Aimée Cloutier Shahrzad Sabzehali Max Roberto Lavastida Sersa Tom Yáñez",
-      "start": "2026-12-16T19:30:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Subterra du SonoLux",
-      "address": "225 rue Saint-Jacques 514-657-7659",
-      "url": "https://sortiesjazznights.com/events/tarek-aaron-bouhennache-rose-aimee-cloutier-shahrzad-sabzehali-max-roberto-lavastida-sersa-tom-yanez/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "0883f343a25514eb1e9c97c5@montreal-jazz-calendar": {
-      "source_id": "event_71373_0",
-      "title": "Mercredi soir jazz -  JS Williams et invité.e.s : pré-lancement « Capitol Blue »",
-      "start": "2026-12-16T20:00:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Brasserie Beaubien",
-      "address": "73 Beaubien E 514-495-8141",
-      "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-js-williams-et-invite-e-s-pre-lancement-capitol-blue/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "3a4ad71240eb499e856a6c7b@montreal-jazz-calendar": {
+      "source_id": "event_68991_0",
+      "title": "Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s",
+      "start": "2026-12-28T19:00:00-05:00",
+      "end": "2026-12-28T23:59:00-05:00",
+      "venue": "Restaurant Au 14",
+      "address": "14 Prince-Arthur O",
+      "url": "https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-6/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
