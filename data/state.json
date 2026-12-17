@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:31:58.054182-05:00",
+  "updated": "2026-12-17T08:42:44.905027-05:00",
   "events": {
     "8d58177a7960346275836e5c@montreal-jazz-calendar": {
       "source_id": "event_60744_6",
@@ -570,8 +570,8 @@
       "venue": "Bar Le West",
       "address": "1562 Mont-Royal E/438-386-1110",
       "url": "https://sortiesjazznights.com/events/tchin-tchin-claude-thibault-claude-chap-chapleau-sophie-rivard-eric-st-jean-orlando-cabrera/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "b1b6dd5cf976ed6d1df005c8@montreal-jazz-calendar": {
       "source_id": "event_55012_26",
@@ -581,8 +581,8 @@
       "venue": "Café Passion",
       "address": "476 Victoria / Saint-Lambert 450-671-1405",
       "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-26.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "1543b12e30ce6afe233a4a88@montreal-jazz-calendar": {
       "source_id": "event_71913_0",
@@ -592,8 +592,8 @@
       "venue": "Subterra du SonoLux",
       "address": "225 rue Saint-Jacques 514-657-7659",
       "url": "https://sortiesjazznights.com/events/tarek-aaron-bouhennache-rose-aimee-cloutier-shahrzad-sabzehali-max-roberto-lavastida-sersa-tom-yanez/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "0883f343a25514eb1e9c97c5@montreal-jazz-calendar": {
       "source_id": "event_71373_0",
@@ -603,8 +603,8 @@
       "venue": "Brasserie Beaubien",
       "address": "73 Beaubien E 514-495-8141",
       "url": "https://sortiesjazznights.com/events/mercredi-soir-jazz-js-williams-et-invite-e-s-pre-lancement-capitol-blue/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
