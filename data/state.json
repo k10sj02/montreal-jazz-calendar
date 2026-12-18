@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:51:38.025902-05:00",
+  "updated": "2026-12-18T08:17:43.676086-05:00",
   "events": {
     "0f89fecfede8cf89a7e94aee@montreal-jazz-calendar": {
       "source_id": "event_71821_0",
@@ -482,8 +482,8 @@
       "venue": "MaBrasserie",
       "address": "2300 Rue Holt 514-508-3309",
       "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-6.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "f421c997ebf1c767b0f8c67e@montreal-jazz-calendar": {
       "source_id": "event_66572_18",
@@ -493,8 +493,8 @@
       "venue": "Nevski",
       "address": "75 rue Queen 514-397-0743",
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-18.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "9dbd18c278031e132121f63c@montreal-jazz-calendar": {
       "source_id": "event_71406_0",
@@ -504,8 +504,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "28aced4b4835cf8f1f6effa6@montreal-jazz-calendar": {
       "source_id": "event_71392_0",
@@ -515,8 +515,8 @@
       "venue": "Verre Bouteille",
       "address": "2112 Mont-Royal E / 514-521-9409",
       "url": "https://sortiesjazznights.com/events/jazz-jam-melody-the-mellow-tones-avec-melodie-vanier-et-ami-e-s/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "73600daae2ed98fd290ca798@montreal-jazz-calendar": {
       "source_id": "event_70793_0",
@@ -526,8 +526,8 @@
       "venue": "Théâtre de la Ville (Longueuil)",
       "address": "150 Gentilly E / 450-670-1616",
       "url": "https://sortiesjazznights.com/events/lorraine-desmarais-trio-jean-pierre-zanella-jazz-pour-noel-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "b4f6efa4b7b8118df914f4e1@montreal-jazz-calendar": {
       "source_id": "event_71601_0",
@@ -537,8 +537,8 @@
       "venue": "Brasserie Beaubien",
       "address": "73 Beaubien E 514-495-8141",
       "url": "https://sortiesjazznights.com/events/petit-plaisir-jazz-dani-fontana-et-invitees/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "6d319f1e89ec4843af35b6f2@montreal-jazz-calendar": {
       "source_id": "event_71950_0",
@@ -548,17 +548,6 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/le-petit-peuple-orchestre-de-chambre-jazz/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "3a4ad71240eb499e856a6c7b@montreal-jazz-calendar": {
-      "source_id": "event_68991_0",
-      "title": "Sapporo Jazz Jam avec Thuryn Mitchell et ami(e)s",
-      "start": "2026-12-28T19:00:00-05:00",
-      "end": "2026-12-28T23:59:00-05:00",
-      "venue": "Restaurant Au 14",
-      "address": "14 Prince-Arthur O",
-      "url": "https://sortiesjazznights.com/events/sapporo-jazz-jam-avec-thuryn-mitchell-et-amies-6/",
       "status": "CANCELLED",
       "missing_runs": 2
     }
