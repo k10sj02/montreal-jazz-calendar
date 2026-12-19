@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:41:44.993184-05:00",
+  "updated": "2026-12-19T07:43:24.981040-05:00",
   "events": {
     "43505b67fe84f6f077b43ab9@montreal-jazz-calendar": {
       "source_id": "event_71973_0",
@@ -416,8 +416,8 @@
       "venue": "Délires et Délices",
       "address": "1626 Bourgogne / Chambly / 450-593-3233",
       "url": "https://sortiesjazznights.com/events/broue-jazz-avec-eric-proulx-et-ami-e-s-6/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "0152fb8c3bf8c3626fd88cbb@montreal-jazz-calendar": {
       "source_id": "event_72102_0",
@@ -427,8 +427,8 @@
       "venue": "Upstairs Jazz Bar et Grill",
       "address": "1254 Mackay 514-931-6808",
       "url": "https://sortiesjazznights.com/events/andy-rubal-quartet-cubain-hommage-buena-vista-social-club/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "e72cc0e3cd864c444791d803@montreal-jazz-calendar": {
       "source_id": "event_71407_0",
@@ -438,8 +438,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "097943638e406e6fd5216441@montreal-jazz-calendar": {
       "source_id": "event_71394_0",
@@ -449,8 +449,8 @@
       "venue": "Bar Le West",
       "address": "1562 Mont-Royal E/438-386-1110",
       "url": "https://sortiesjazznights.com/events/electrique-jazz-4tet-francois-a-ouimet-guillaume-dostaler-charles-bellerose-charles-beauregard/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "62499996562e351d4e6cf4b7@montreal-jazz-calendar": {
       "source_id": "event_71418_0",
@@ -460,8 +460,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/isabella-hallia-concert-de-lancement-a-formal-introduction/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "fdebae171fb08e1e11b12f57@montreal-jazz-calendar": {
       "source_id": "event_71714_0",
@@ -471,8 +471,8 @@
       "venue": "Café Roxane",
       "address": "248 Rue Villeneuve O",
       "url": "https://sortiesjazznights.com/events/renee-charron-jazz-project-5/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "bb10aaf942d41382f12e6ce3@montreal-jazz-calendar": {
       "source_id": "event_71952_0",
@@ -482,8 +482,8 @@
       "venue": "Le Cabaret Jazz L'Entracte",
       "address": "1112 Ste-Catherine O",
       "url": "https://sortiesjazznights.com/events/el-encuentro/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
