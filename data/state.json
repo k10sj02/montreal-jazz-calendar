@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:43:24.981040-05:00",
+  "updated": "2026-12-19T16:38:53.880046-05:00",
   "events": {
     "43505b67fe84f6f077b43ab9@montreal-jazz-calendar": {
       "source_id": "event_71973_0",
@@ -407,83 +407,6 @@
       "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "0f89fecfede8cf89a7e94aee@montreal-jazz-calendar": {
-      "source_id": "event_71821_0",
-      "title": "Broue & Jazz avec Éric Proulx et ami.e.s",
-      "start": "2026-12-18T18:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Délires et Délices",
-      "address": "1626 Bourgogne / Chambly / 450-593-3233",
-      "url": "https://sortiesjazznights.com/events/broue-jazz-avec-eric-proulx-et-ami-e-s-6/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "0152fb8c3bf8c3626fd88cbb@montreal-jazz-calendar": {
-      "source_id": "event_72102_0",
-      "title": "Andy Rubal Quartet Cubain - Hommage Buena Vista Social Club",
-      "start": "2026-12-18T19:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/andy-rubal-quartet-cubain-hommage-buena-vista-social-club/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "e72cc0e3cd864c444791d803@montreal-jazz-calendar": {
-      "source_id": "event_71407_0",
-      "title": "Daniel Thouin Trio - Le Noël de Charlie Brown",
-      "start": "2026-12-18T19:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-3/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "097943638e406e6fd5216441@montreal-jazz-calendar": {
-      "source_id": "event_71394_0",
-      "title": "Électrique Jazz 4tet - François A. Ouimet Guillaume Dostaler Charles Bellerose Charles Beauregard",
-      "start": "2026-12-18T19:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/electrique-jazz-4tet-francois-a-ouimet-guillaume-dostaler-charles-bellerose-charles-beauregard/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "62499996562e351d4e6cf4b7@montreal-jazz-calendar": {
-      "source_id": "event_71418_0",
-      "title": "Isabella Hallia - concert de lancement « A Formal Introduction » +22h",
-      "start": "2026-12-18T20:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/isabella-hallia-concert-de-lancement-a-formal-introduction/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "fdebae171fb08e1e11b12f57@montreal-jazz-calendar": {
-      "source_id": "event_71714_0",
-      "title": "Renée Charron Jazz Project",
-      "start": "2026-12-18T20:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Café Roxane",
-      "address": "248 Rue Villeneuve O",
-      "url": "https://sortiesjazznights.com/events/renee-charron-jazz-project-5/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "bb10aaf942d41382f12e6ce3@montreal-jazz-calendar": {
-      "source_id": "event_71952_0",
-      "title": "El Encuentro",
-      "start": "2026-12-18T20:30:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/el-encuentro/",
-      "status": "CANCELLED",
-      "missing_runs": 2
     }
   }
 }
