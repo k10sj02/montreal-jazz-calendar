@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:49:27.510175-05:00",
+  "updated": "2026-12-20T16:54:08.746468-05:00",
   "events": {
     "7d044460d6c12a70927305c7@montreal-jazz-calendar": {
       "source_id": "event_70455_0",
@@ -89,14 +89,14 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "2c3976a0875a69f9967f6d17@montreal-jazz-calendar": {
-      "source_id": "event_68290_16",
-      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
+    "5d0c4abcbb218fd574aa586a@montreal-jazz-calendar": {
+      "source_id": "event_72145_0",
+      "title": "Alex Bellegarde Jazz Latin 4tet",
       "start": "2026-12-21T19:00:00-05:00",
       "end": "2026-12-21T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-16.l-L1",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -265,14 +265,14 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "3395cb6fb54286796293fa3b@montreal-jazz-calendar": {
-      "source_id": "event_68290_17",
-      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
+    "76556e0b842d86bda23cf437@montreal-jazz-calendar": {
+      "source_id": "event_72145_1",
+      "title": "Alex Bellegarde Jazz Latin 4tet",
       "start": "2026-12-28T19:00:00-05:00",
       "end": "2026-12-28T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-17.l-L1",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/var/ri-1.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -284,6 +284,17 @@
       "venue": "",
       "address": "",
       "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-4.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3fe4a71d312def2de3f6c221@montreal-jazz-calendar": {
+      "source_id": "event_60783_1",
+      "title": "Jam session du St-Graal avec Maxime Racicot, Jonathan Arseneau, invités, et +",
+      "start": "2026-12-28T21:00:00-05:00",
+      "end": "2026-12-28T23:59:00-05:00",
+      "venue": "Brasserie Artisanale Le Saint-Graal",
+      "address": "32 Turgeon / Ste-Thérèse / 450-818-6039",
+      "url": "https://sortiesjazznights.com/events/jam-session-du-st-graal-avec-maxime-racicot-jonathan-arseneau-invites-et/var/ri-1.l-L1",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -342,82 +353,27 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "43505b67fe84f6f077b43ab9@montreal-jazz-calendar": {
-      "source_id": "event_71973_0",
-      "title": "George Sarafini Trio",
-      "start": "2026-12-19T17:00:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
-      "venue": "Bar Le West",
-      "address": "1562 Mont-Royal E/438-386-1110",
-      "url": "https://sortiesjazznights.com/events/george-sarafini-trio/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "53552987435a4441ae590f95@montreal-jazz-calendar": {
-      "source_id": "event_69821_0",
-      "title": "Christian Cardinal 4tet et invités",
-      "start": "2026-12-19T19:00:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/christian-cardinal-4tet-et-invites-2/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "d9118d7bdaab65fdcdde499f@montreal-jazz-calendar": {
-      "source_id": "event_71408_0",
-      "title": "Normand Guilbeault Ensemble - Hommage à Mingus",
-      "start": "2026-12-19T19:00:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
+    "2c3976a0875a69f9967f6d17@montreal-jazz-calendar": {
+      "source_id": "event_68290_16",
+      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
+      "start": "2026-12-21T19:00:00-05:00",
+      "end": "2026-12-21T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/normand-guilbeault-ensemble-hommage-a-mingus/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-16.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "fdad2d7f295e04393c9a2f03@montreal-jazz-calendar": {
-      "source_id": "event_70454_0",
-      "title": "Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Louis-Jean Cormier Chœur Métropolitain Yannick Nézet-Séguin et l'Orchestre Métropolitain",
-      "start": "2026-12-19T19:30:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
-      "venue": "La Maison symphonique",
-      "address": "1600 St-Urbain (Place des Arts) 514-842-2112",
-      "url": "https://sortiesjazznights.com/events/des-airs-de-fetes-dominique-fils-aime-elisabeth-st-gelais-louis-jean-cormier-choeur-metropolitain-yannick-nezet-seguin-et-lorchestre-metropolitain/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "de16e8ab88ea112405f0f0a3@montreal-jazz-calendar": {
-      "source_id": "event_68422_0",
-      "title": "Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vincent Dessureault Olivier Tanguay",
-      "start": "2026-12-19T20:00:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
-      "venue": "Verre Bouteille",
-      "address": "2112 Mont-Royal E / 514-521-9409",
-      "url": "https://sortiesjazznights.com/events/anna-bel-trio-le-noel-de-charlie-brown-avec-annabelle-gagno-vincent-dessureault-olivier-tanguay/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "dd38c6f213c78b197fe4647e@montreal-jazz-calendar": {
-      "source_id": "event_71563_0",
-      "title": "Rafael Salazar Trio",
-      "start": "2026-12-19T20:00:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-3/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "91ad3e9ea938d3d7605ef777@montreal-jazz-calendar": {
-      "source_id": "event_70903_0",
-      "title": "Frank Lozano Gentiane MG Alex Leblanc Michel Lambert",
-      "start": "2026-12-19T20:30:00-05:00",
-      "end": "2026-12-19T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/frank-lozano-gentiane-mg-alex-leblanc-michel-lambert/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "3395cb6fb54286796293fa3b@montreal-jazz-calendar": {
+      "source_id": "event_68290_17",
+      "title": "Alex Bellegarde Jazz Latin 4tet +21h30",
+      "start": "2026-12-28T19:00:00-05:00",
+      "end": "2026-12-28T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet-21h30/var/ri-17.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
