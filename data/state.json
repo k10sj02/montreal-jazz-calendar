@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-21T19:58:37.500189-05:00",
+  "updated": "2026-12-22T09:33:21.110808-05:00",
   "events": {
-    "5d0c4abcbb218fd574aa586a@montreal-jazz-calendar": {
-      "source_id": "event_72145_0",
-      "title": "Alex Bellegarde Jazz Latin 4tet",
-      "start": "2026-12-21T19:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "399cee0fb10597007eb6777c@montreal-jazz-calendar": {
-      "source_id": "event_71019_3",
-      "title": "August McKinney Duncan Hunter-Neale Max Keller",
-      "start": "2026-12-21T19:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "",
-      "address": "",
-      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-3.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "bceac1f9557cda7aeeb0bb3e@montreal-jazz-calendar": {
-      "source_id": "event_71953_0",
-      "title": "Jam des Fêtes avec le Low Key Trio",
-      "start": "2026-12-21T20:30:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/jam-des-fetes-avec-le-low-key-trio/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "328fb5d3e45973ee01707b6c@montreal-jazz-calendar": {
-      "source_id": "event_60783_0",
-      "title": "Jam session du St-Graal avec Maxime Racicot, Jonathan Arseneau, invités, et +",
-      "start": "2026-12-21T21:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Brasserie Artisanale Le Saint-Graal",
-      "address": "32 Turgeon / Ste-Thérèse / 450-818-6039",
-      "url": "https://sortiesjazznights.com/events/jam-session-du-st-graal-avec-maxime-racicot-jonathan-arseneau-invites-et/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "2815c089f59692742e52e68c@montreal-jazz-calendar": {
       "source_id": "event_71829_0",
       "title": "Quatuor manouche Tzygale - Catherine Laurin Sébastien Deshaies Nicholas Gosselin Denis Doucet +15h15/16h45",
@@ -111,17 +67,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "74e7d49a8edb047a2435e5b4@montreal-jazz-calendar": {
-      "source_id": "event_60744_7",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-24T18:00:00-05:00",
-      "end": "2026-12-24T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-7.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "679c96c23255e9e2bf93859f@montreal-jazz-calendar": {
       "source_id": "event_66572_19",
       "title": "Samuel Lechasseur Trio",
@@ -130,6 +75,17 @@
       "venue": "Nevski",
       "address": "75 rue Queen 514-397-0743",
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-19.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "91cafba99e2cf70edfa1a521@montreal-jazz-calendar": {
+      "source_id": "event_72223_0",
+      "title": "Tevet Sela Trio",
+      "start": "2026-12-25T20:00:00-05:00",
+      "end": "2026-12-25T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/tevet-sela-trio-14/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -174,6 +130,17 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/hommage-a-joni-mitchell-avec-coral-egan/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cb1677bc2ede49b086a422cb@montreal-jazz-calendar": {
+      "source_id": "event_72224_0",
+      "title": "Tevet Sela Trio",
+      "start": "2026-12-27T20:00:00-05:00",
+      "end": "2026-12-27T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/tevet-sela-trio-15/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -243,17 +210,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "ed15ce60590a7f1f5c17aaa3@montreal-jazz-calendar": {
-      "source_id": "event_60744_8",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-31T18:00:00-05:00",
-      "end": "2026-12-31T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-8.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "75c38d0ad48cce7321738fd4@montreal-jazz-calendar": {
       "source_id": "event_66572_20",
       "title": "Samuel Lechasseur Trio",
@@ -262,6 +218,17 @@
       "venue": "Nevski",
       "address": "75 rue Queen 514-397-0743",
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f527e757d770b94532350598@montreal-jazz-calendar": {
+      "source_id": "event_72225_0",
+      "title": "Sienna Dahlen 4tet",
+      "start": "2026-12-31T20:00:00-05:00",
+      "end": "2026-12-31T23:59:00-05:00",
+      "venue": "Magpie Magique",
+      "address": "4670 rue Saint-Denis 514-759-6247",
+      "url": "https://sortiesjazznights.com/events/sienna-dahlen-4tet/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -275,6 +242,72 @@
       "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "5d0c4abcbb218fd574aa586a@montreal-jazz-calendar": {
+      "source_id": "event_72145_0",
+      "title": "Alex Bellegarde Jazz Latin 4tet",
+      "start": "2026-12-21T19:00:00-05:00",
+      "end": "2026-12-21T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "399cee0fb10597007eb6777c@montreal-jazz-calendar": {
+      "source_id": "event_71019_3",
+      "title": "August McKinney Duncan Hunter-Neale Max Keller",
+      "start": "2026-12-21T19:00:00-05:00",
+      "end": "2026-12-21T23:59:00-05:00",
+      "venue": "",
+      "address": "",
+      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-3.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "bceac1f9557cda7aeeb0bb3e@montreal-jazz-calendar": {
+      "source_id": "event_71953_0",
+      "title": "Jam des Fêtes avec le Low Key Trio",
+      "start": "2026-12-21T20:30:00-05:00",
+      "end": "2026-12-21T23:59:00-05:00",
+      "venue": "Le Cabaret Jazz L'Entracte",
+      "address": "1112 Ste-Catherine O",
+      "url": "https://sortiesjazznights.com/events/jam-des-fetes-avec-le-low-key-trio/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "328fb5d3e45973ee01707b6c@montreal-jazz-calendar": {
+      "source_id": "event_60783_0",
+      "title": "Jam session du St-Graal avec Maxime Racicot, Jonathan Arseneau, invités, et +",
+      "start": "2026-12-21T21:00:00-05:00",
+      "end": "2026-12-21T23:59:00-05:00",
+      "venue": "Brasserie Artisanale Le Saint-Graal",
+      "address": "32 Turgeon / Ste-Thérèse / 450-818-6039",
+      "url": "https://sortiesjazznights.com/events/jam-session-du-st-graal-avec-maxime-racicot-jonathan-arseneau-invites-et/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "74e7d49a8edb047a2435e5b4@montreal-jazz-calendar": {
+      "source_id": "event_60744_7",
+      "title": "MaB Jazz Trio : Thomas Durant et invités",
+      "start": "2026-12-24T18:00:00-05:00",
+      "end": "2026-12-24T23:59:00-05:00",
+      "venue": "MaBrasserie",
+      "address": "2300 Rue Holt 514-508-3309",
+      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-7.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "ed15ce60590a7f1f5c17aaa3@montreal-jazz-calendar": {
+      "source_id": "event_60744_8",
+      "title": "MaB Jazz Trio : Thomas Durant et invités",
+      "start": "2026-12-31T18:00:00-05:00",
+      "end": "2026-12-31T23:59:00-05:00",
+      "venue": "MaBrasserie",
+      "address": "2300 Rue Holt 514-508-3309",
+      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-8.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
