@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:06:40.901345-05:00",
+  "updated": "2026-12-21T19:58:37.500189-05:00",
   "events": {
     "5d0c4abcbb218fd574aa586a@montreal-jazz-calendar": {
       "source_id": "event_72145_0",
@@ -275,83 +275,6 @@
       "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "54eb6885238a6e714f8b05fc@montreal-jazz-calendar": {
-      "source_id": "event_70456_0",
-      "title": "Des airs de fêtes : Dominique Fils-Aimé Elisabeth St-Gelais Louis-Jean Cormier Chœur Métropolitain Yannick Nézet-Séguin et l'Orchestre Métropolitain",
-      "start": "2026-12-20T15:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "La Maison symphonique",
-      "address": "1600 St-Urbain (Place des Arts) 514-842-2112",
-      "url": "https://sortiesjazznights.com/events/des-airs-de-fetes-dominique-fils-aime-elisabeth-st-gelais-louis-jean-cormier-choeur-metropolitain-yannick-nezet-seguin-et-lorchestre-metropolitain-3/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "de06cb94b74d10003974a128@montreal-jazz-calendar": {
-      "source_id": "event_70481_0",
-      "title": "Mood Jazz Trio",
-      "start": "2026-12-20T17:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "Brasserie artisanale Les sans-taverne",
-      "address": "Bâtiment 7 - 1900 rue Le Ber Pointe-St-Charles 514-536-0134",
-      "url": "https://sortiesjazznights.com/events/mood-jazz-trio/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "9a05d5898da1e8a6006cf9a5@montreal-jazz-calendar": {
-      "source_id": "event_70691_0",
-      "title": "Robert Ménard Maxime St-Pierre François D'Amours Frédéric Darveau Alain Bastien",
-      "start": "2026-12-20T17:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "Chez Roger",
-      "address": "2300 Rue Beaubien E 514-593-4200",
-      "url": "https://sortiesjazznights.com/events/robert-menard-frederic-darveau-alain-bastien-richard-beaudet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "75cb37f74f68afd341c42c3f@montreal-jazz-calendar": {
-      "source_id": "event_71712_0",
-      "title": "Félix Stüssi invite Jean Derome",
-      "start": "2026-12-20T18:30:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "Les Soeurs Grises",
-      "address": "3188 Rue Masson 514-508-1615",
-      "url": "https://sortiesjazznights.com/events/felix-stussi-invite-jean-derome-4/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "4716933be8b03706b3cc3d0a@montreal-jazz-calendar": {
-      "source_id": "event_71803_0",
-      "title": "Daniel Thouin Trio - Le Noël de Charlie Brown",
-      "start": "2026-12-20T19:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-5/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "cc81bd4df729431fd6b08d7f@montreal-jazz-calendar": {
-      "source_id": "event_71393_0",
-      "title": "Anna Bel Trio - Le Noël de Charlie Brown avec Annabelle Gagnon Vincent Dessureault Olivier Tanguay",
-      "start": "2026-12-20T20:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "Verre Bouteille",
-      "address": "2112 Mont-Royal E / 514-521-9409",
-      "url": "https://sortiesjazznights.com/events/anna-bel-trio-le-noel-de-charlie-brown-avec-annabelle-gagnon-vincent-dessureault-olivier-tanguay/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "cd252cd54ae72760c1efb617@montreal-jazz-calendar": {
-      "source_id": "event_71417_0",
-      "title": "PKW Organ Trio - Ted Perry Geoffrey Kim Jacob Wutzke",
-      "start": "2026-12-20T20:00:00-05:00",
-      "end": "2026-12-20T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/pkw-organ-trio-ted-perry-geoffrey-kim-jacob-wutzke/",
-      "status": "CANCELLED",
-      "missing_runs": 2
     }
   }
 }
