@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:29:06.172942-05:00",
+  "updated": "2026-12-23T09:16:15.603715-05:00",
   "events": {
     "6081f58cc1b1a3324055309c@montreal-jazz-calendar": {
       "source_id": "event_55012_27",
@@ -185,8 +185,8 @@
       "venue": "Parc Lafontaine - Noël dans le Parc",
       "address": "3819 Ave. Calixa-Lavallée",
       "url": "https://sortiesjazznights.com/events/quatuor-manouche-tzygale-catherine-laurin-sebastien-deshaies-nicholas-gosselin-denis-doucet/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "550125a870cd59eb9d10b1ad@montreal-jazz-calendar": {
       "source_id": "event_70795_0",
@@ -196,8 +196,8 @@
       "venue": "La Maison symphonique",
       "address": "1600 St-Urbain (Place des Arts) 514-842-2112",
       "url": "https://sortiesjazznights.com/events/lorraine-desmarais-trio-avec-lorchestre-du-festival-classica-hommage-symphonique-a-lunivers-musical-du-noel-de-charlie-brown/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "b9b5801ad6c2a93ed5ad1fb6@montreal-jazz-calendar": {
       "source_id": "event_70147_0",
@@ -207,8 +207,8 @@
       "venue": "La Brassée",
       "address": "2522 Beaubien E",
       "url": "https://sortiesjazznights.com/events/la-touche-manouche-jam-manouche-mensuel-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "e0a31d0328d2bf12c71f85e5@montreal-jazz-calendar": {
       "source_id": "event_61330_21",
@@ -218,28 +218,6 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-21.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "679c96c23255e9e2bf93859f@montreal-jazz-calendar": {
-      "source_id": "event_66572_19",
-      "title": "Samuel Lechasseur Trio",
-      "start": "2026-12-24T18:00:00-05:00",
-      "end": "2026-12-24T23:59:00-05:00",
-      "venue": "Nevski",
-      "address": "75 rue Queen 514-397-0743",
-      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-19.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "75c38d0ad48cce7321738fd4@montreal-jazz-calendar": {
-      "source_id": "event_66572_20",
-      "title": "Samuel Lechasseur Trio",
-      "start": "2026-12-31T18:00:00-05:00",
-      "end": "2026-12-31T23:59:00-05:00",
-      "venue": "Nevski",
-      "address": "75 rue Queen 514-397-0743",
-      "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
       "status": "CANCELLED",
       "missing_runs": 2
     }
