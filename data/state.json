@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-22T18:30:51.349450-05:00",
+  "updated": "2026-12-23T01:29:06.172942-05:00",
   "events": {
-    "2815c089f59692742e52e68c@montreal-jazz-calendar": {
-      "source_id": "event_71829_0",
-      "title": "Quatuor manouche Tzygale - Catherine Laurin Sébastien Deshaies Nicholas Gosselin Denis Doucet +15h15/16h45",
-      "start": "2026-12-22T13:45:00-05:00",
-      "end": "2026-12-22T23:59:00-05:00",
-      "venue": "Parc Lafontaine - Noël dans le Parc",
-      "address": "3819 Ave. Calixa-Lavallée",
-      "url": "https://sortiesjazznights.com/events/quatuor-manouche-tzygale-catherine-laurin-sebastien-deshaies-nicholas-gosselin-denis-doucet/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "550125a870cd59eb9d10b1ad@montreal-jazz-calendar": {
-      "source_id": "event_70795_0",
-      "title": "Lorraine Desmarais Trio avec l’Orchestre du Festival Classica - Hommage symphonique à l’univers musical du Noël de Charlie Brown",
-      "start": "2026-12-22T19:00:00-05:00",
-      "end": "2026-12-22T23:59:00-05:00",
-      "venue": "La Maison symphonique",
-      "address": "1600 St-Urbain (Place des Arts) 514-842-2112",
-      "url": "https://sortiesjazznights.com/events/lorraine-desmarais-trio-avec-lorchestre-du-festival-classica-hommage-symphonique-a-lunivers-musical-du-noel-de-charlie-brown/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "b9b5801ad6c2a93ed5ad1fb6@montreal-jazz-calendar": {
-      "source_id": "event_70147_0",
-      "title": "La Touche Manouche - jam manouche mensuel",
-      "start": "2026-12-22T19:30:00-05:00",
-      "end": "2026-12-22T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/la-touche-manouche-jam-manouche-mensuel-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "e0a31d0328d2bf12c71f85e5@montreal-jazz-calendar": {
-      "source_id": "event_61330_21",
-      "title": "Alex Bellegarde Trio avec invités + jam session",
-      "start": "2026-12-22T21:30:00-05:00",
-      "end": "2026-12-22T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-21.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "6081f58cc1b1a3324055309c@montreal-jazz-calendar": {
       "source_id": "event_55012_27",
       "title": "John Klepko Trio",
@@ -221,6 +177,50 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "2815c089f59692742e52e68c@montreal-jazz-calendar": {
+      "source_id": "event_71829_0",
+      "title": "Quatuor manouche Tzygale - Catherine Laurin Sébastien Deshaies Nicholas Gosselin Denis Doucet +15h15/16h45",
+      "start": "2026-12-22T13:45:00-05:00",
+      "end": "2026-12-22T23:59:00-05:00",
+      "venue": "Parc Lafontaine - Noël dans le Parc",
+      "address": "3819 Ave. Calixa-Lavallée",
+      "url": "https://sortiesjazznights.com/events/quatuor-manouche-tzygale-catherine-laurin-sebastien-deshaies-nicholas-gosselin-denis-doucet/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "550125a870cd59eb9d10b1ad@montreal-jazz-calendar": {
+      "source_id": "event_70795_0",
+      "title": "Lorraine Desmarais Trio avec l’Orchestre du Festival Classica - Hommage symphonique à l’univers musical du Noël de Charlie Brown",
+      "start": "2026-12-22T19:00:00-05:00",
+      "end": "2026-12-22T23:59:00-05:00",
+      "venue": "La Maison symphonique",
+      "address": "1600 St-Urbain (Place des Arts) 514-842-2112",
+      "url": "https://sortiesjazznights.com/events/lorraine-desmarais-trio-avec-lorchestre-du-festival-classica-hommage-symphonique-a-lunivers-musical-du-noel-de-charlie-brown/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "b9b5801ad6c2a93ed5ad1fb6@montreal-jazz-calendar": {
+      "source_id": "event_70147_0",
+      "title": "La Touche Manouche - jam manouche mensuel",
+      "start": "2026-12-22T19:30:00-05:00",
+      "end": "2026-12-22T23:59:00-05:00",
+      "venue": "La Brassée",
+      "address": "2522 Beaubien E",
+      "url": "https://sortiesjazznights.com/events/la-touche-manouche-jam-manouche-mensuel-4/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "e0a31d0328d2bf12c71f85e5@montreal-jazz-calendar": {
+      "source_id": "event_61330_21",
+      "title": "Alex Bellegarde Trio avec invités + jam session",
+      "start": "2026-12-22T21:30:00-05:00",
+      "end": "2026-12-22T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-21.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "679c96c23255e9e2bf93859f@montreal-jazz-calendar": {
       "source_id": "event_66572_19",
       "title": "Samuel Lechasseur Trio",
@@ -229,8 +229,8 @@
       "venue": "Nevski",
       "address": "75 rue Queen 514-397-0743",
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-19.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "75c38d0ad48cce7321738fd4@montreal-jazz-calendar": {
       "source_id": "event_66572_20",
@@ -240,72 +240,6 @@
       "venue": "Nevski",
       "address": "75 rue Queen 514-397-0743",
       "url": "https://sortiesjazznights.com/events/samuel-lechasseur-trio-6/var/ri-20.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "5d0c4abcbb218fd574aa586a@montreal-jazz-calendar": {
-      "source_id": "event_72145_0",
-      "title": "Alex Bellegarde Jazz Latin 4tet",
-      "start": "2026-12-21T19:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "399cee0fb10597007eb6777c@montreal-jazz-calendar": {
-      "source_id": "event_71019_3",
-      "title": "August McKinney Duncan Hunter-Neale Max Keller",
-      "start": "2026-12-21T19:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "",
-      "address": "",
-      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-3.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "bceac1f9557cda7aeeb0bb3e@montreal-jazz-calendar": {
-      "source_id": "event_71953_0",
-      "title": "Jam des Fêtes avec le Low Key Trio",
-      "start": "2026-12-21T20:30:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Le Cabaret Jazz L'Entracte",
-      "address": "1112 Ste-Catherine O",
-      "url": "https://sortiesjazznights.com/events/jam-des-fetes-avec-le-low-key-trio/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "328fb5d3e45973ee01707b6c@montreal-jazz-calendar": {
-      "source_id": "event_60783_0",
-      "title": "Jam session du St-Graal avec Maxime Racicot, Jonathan Arseneau, invités, et +",
-      "start": "2026-12-21T21:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Brasserie Artisanale Le Saint-Graal",
-      "address": "32 Turgeon / Ste-Thérèse / 450-818-6039",
-      "url": "https://sortiesjazznights.com/events/jam-session-du-st-graal-avec-maxime-racicot-jonathan-arseneau-invites-et/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "74e7d49a8edb047a2435e5b4@montreal-jazz-calendar": {
-      "source_id": "event_60744_7",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-24T18:00:00-05:00",
-      "end": "2026-12-24T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-7.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "ed15ce60590a7f1f5c17aaa3@montreal-jazz-calendar": {
-      "source_id": "event_60744_8",
-      "title": "MaB Jazz Trio : Thomas Durant et invités",
-      "start": "2026-12-31T18:00:00-05:00",
-      "end": "2026-12-31T23:59:00-05:00",
-      "venue": "MaBrasserie",
-      "address": "2300 Rue Holt 514-508-3309",
-      "url": "https://sortiesjazznights.com/events/mab-jazz-trio-thomas-durant-et-invites-3/var/ri-8.l-L1",
       "status": "CANCELLED",
       "missing_runs": 2
     }
