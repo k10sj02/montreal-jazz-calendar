@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-23T18:28:28.434749-05:00",
+  "updated": "2026-12-24T01:39:42.078820-05:00",
   "events": {
-    "6081f58cc1b1a3324055309c@montreal-jazz-calendar": {
-      "source_id": "event_55012_27",
-      "title": "John Klepko Trio",
-      "start": "2026-12-23T18:30:00-05:00",
-      "end": "2026-12-23T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-27.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "6c99797e86d9fc0718e9179d@montreal-jazz-calendar": {
-      "source_id": "event_71409_0",
-      "title": "Daniel Thouin Trio - Le Noël de Charlie Brown",
-      "start": "2026-12-23T19:00:00-05:00",
-      "end": "2026-12-23T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "91cafba99e2cf70edfa1a521@montreal-jazz-calendar": {
       "source_id": "event_72223_0",
       "title": "Tevet Sela Trio",
@@ -176,6 +154,28 @@
       "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "6081f58cc1b1a3324055309c@montreal-jazz-calendar": {
+      "source_id": "event_55012_27",
+      "title": "John Klepko Trio",
+      "start": "2026-12-23T18:30:00-05:00",
+      "end": "2026-12-23T23:59:00-05:00",
+      "venue": "Café Passion",
+      "address": "476 Victoria / Saint-Lambert 450-671-1405",
+      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-27.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "6c99797e86d9fc0718e9179d@montreal-jazz-calendar": {
+      "source_id": "event_71409_0",
+      "title": "Daniel Thouin Trio - Le Noël de Charlie Brown",
+      "start": "2026-12-23T19:00:00-05:00",
+      "end": "2026-12-23T23:59:00-05:00",
+      "venue": "Dièse Onze Jazz Resto",
+      "address": "4115A St-Denis 514-223-3543",
+      "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-4/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
