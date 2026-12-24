@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:39:42.078820-05:00",
+  "updated": "2026-12-24T14:12:53.634322-05:00",
   "events": {
     "91cafba99e2cf70edfa1a521@montreal-jazz-calendar": {
       "source_id": "event_72223_0",
@@ -163,8 +163,8 @@
       "venue": "Café Passion",
       "address": "476 Victoria / Saint-Lambert 450-671-1405",
       "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-27.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "6c99797e86d9fc0718e9179d@montreal-jazz-calendar": {
       "source_id": "event_71409_0",
@@ -174,8 +174,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/daniel-thouin-trio-le-noel-de-charlie-brown-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
