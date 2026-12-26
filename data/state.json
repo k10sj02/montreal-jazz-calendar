@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:34:38.787592-05:00",
+  "updated": "2026-12-26T08:41:32.882092-05:00",
   "events": {
     "30885acb3b4b838ee3b20ab4@montreal-jazz-calendar": {
       "source_id": "event_71410_0",
@@ -152,8 +152,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/tevet-sela-trio-14/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
