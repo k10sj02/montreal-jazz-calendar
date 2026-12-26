@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:41:32.882092-05:00",
+  "updated": "2026-12-26T17:22:44.020678-05:00",
   "events": {
     "30885acb3b4b838ee3b20ab4@montreal-jazz-calendar": {
       "source_id": "event_71410_0",
@@ -143,17 +143,6 @@
       "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "91cafba99e2cf70edfa1a521@montreal-jazz-calendar": {
-      "source_id": "event_72223_0",
-      "title": "Tevet Sela Trio",
-      "start": "2026-12-25T20:00:00-05:00",
-      "end": "2026-12-25T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/tevet-sela-trio-14/",
-      "status": "CANCELLED",
-      "missing_runs": 2
     }
   }
 }
