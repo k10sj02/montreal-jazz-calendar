@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:27:34.803406-05:00",
+  "updated": "2026-12-27T08:55:08.367939-05:00",
   "events": {
     "6f5d19bae21234b6dc058d7a@montreal-jazz-calendar": {
       "source_id": "event_70692_0",
@@ -20,6 +20,17 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/hommage-a-joni-mitchell-avec-coral-egan/",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ac3b422aacd657e7b8a0cfa8@montreal-jazz-calendar": {
+      "source_id": "event_72273_0",
+      "title": "Sarak MK Paul Shrofel Ronny Desinor RJ LeBlanc jouent des chansons de Stevie Wonder",
+      "start": "2026-12-27T19:00:00-05:00",
+      "end": "2026-12-27T23:59:00-05:00",
+      "venue": "Upstairs Jazz Bar et Grill",
+      "address": "1254 Mackay 514-931-6808",
+      "url": "https://sortiesjazznights.com/events/sarak-mk-paul-shrofel-ronny-desinor-rj-leblanc-jouent-des-chansons-de-stevie-wonder/",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -130,8 +141,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/jean-michel-pilc-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "3b38f5466322b4726e105fac@montreal-jazz-calendar": {
       "source_id": "event_71565_0",
@@ -141,8 +152,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/rafael-salazar-trio-4/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
