@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:20:09.596613-05:00",
+  "updated": "2026-12-28T17:57:01.693877-05:00",
   "events": {
     "76556e0b842d86bda23cf437@montreal-jazz-calendar": {
       "source_id": "event_72145_1",
@@ -89,17 +89,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "6f5d19bae21234b6dc058d7a@montreal-jazz-calendar": {
-      "source_id": "event_70692_0",
-      "title": "Robert Ménard Frédéric Darveau Alain Bastien",
-      "start": "2026-12-27T17:00:00-05:00",
-      "end": "2026-12-27T23:59:00-05:00",
-      "venue": "Chez Roger",
-      "address": "2300 Rue Beaubien E 514-593-4200",
-      "url": "https://sortiesjazznights.com/events/robert-menard-frederic-darveau-alain-bastien-49/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
     "203ed6f54273427ff55fef97@montreal-jazz-calendar": {
       "source_id": "event_71804_0",
       "title": "Hommage a Joni Mitchell avec Coral Egan",
@@ -108,8 +97,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/hommage-a-joni-mitchell-avec-coral-egan/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "ac3b422aacd657e7b8a0cfa8@montreal-jazz-calendar": {
       "source_id": "event_72273_0",
@@ -119,8 +108,8 @@
       "venue": "Upstairs Jazz Bar et Grill",
       "address": "1254 Mackay 514-931-6808",
       "url": "https://sortiesjazznights.com/events/sarak-mk-paul-shrofel-ronny-desinor-rj-leblanc-jouent-des-chansons-de-stevie-wonder/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "cb1677bc2ede49b086a422cb@montreal-jazz-calendar": {
       "source_id": "event_72224_0",
@@ -130,8 +119,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/tevet-sela-trio-15/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
