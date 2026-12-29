@@ -7,53 +7,10 @@ X-WR-CALNAME:Greater Montréal Jazz
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Hommage a Joni Mitchell avec Coral Egan
-DTSTART;TZID="UTC-05:00":20261227T190000
-DTEND;TZID="UTC-05:00":20261227T235900
-DTSTAMP:20261228T225701Z
-UID:203ed6f54273427ff55fef97@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/hommage-a-joni-mitchell-avec-coral-egan/
-LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
-STATUS:CANCELLED
-URL:https://sortiesjazznights.com/events/hommage-a-joni-mitchell-avec-cora
- l-egan/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sarak MK Paul Shrofel Ronny Desinor RJ LeBlanc jouent des chansons
-  de Stevie Wonder
-DTSTART;TZID="UTC-05:00":20261227T190000
-DTEND;TZID="UTC-05:00":20261227T235900
-DTSTAMP:20261228T225701Z
-UID:ac3b422aacd657e7b8a0cfa8@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/sarak-mk-paul-shrofel-ronny-desinor-rj-leblanc-jouent-des-chansons-de-st
- evie-wonder/
-LOCATION:Upstairs Jazz Bar et Grill\, 1254 Mackay 514-931-6808
-STATUS:CANCELLED
-URL:https://sortiesjazznights.com/events/sarak-mk-paul-shrofel-ronny-desin
- or-rj-leblanc-jouent-des-chansons-de-stevie-wonder/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tevet Sela Trio
-DTSTART;TZID="UTC-05:00":20261227T200000
-DTEND;TZID="UTC-05:00":20261227T235900
-DTSTAMP:20261228T225701Z
-UID:cb1677bc2ede49b086a422cb@montreal-jazz-calendar
-CATEGORIES:Jazz
-DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
- s/tevet-sela-trio-15/
-LOCATION:Magpie Magique\, 4670 rue Saint-Denis 514-759-6247
-STATUS:CANCELLED
-URL:https://sortiesjazznights.com/events/tevet-sela-trio-15/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Jazz Latin 4tet
 DTSTART;TZID="UTC-05:00":20261228T190000
 DTEND;TZID="UTC-05:00":20261228T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:76556e0b842d86bda23cf437@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -67,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:August McKinney Duncan Hunter-Neale Max Keller
 DTSTART;TZID="UTC-05:00":20261228T190000
 DTEND;TZID="UTC-05:00":20261228T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:0d59e3a31dcd3bae7b1e77ac@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -81,7 +38,7 @@ SUMMARY:Jam session du St-Graal avec Maxime Racicot\, Jonathan Arseneau\,
  invités\, et +
 DTSTART;TZID="UTC-05:00":20261228T210000
 DTEND;TZID="UTC-05:00":20261228T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:3fe4a71d312def2de3f6c221@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -98,7 +55,7 @@ SUMMARY:Denis Chang Jazz 4tet avec Jeff Moseley Brenn Dalle et Olivier Geo
  rget + jam
 DTSTART;TZID="UTC-05:00":20261229T193000
 DTEND;TZID="UTC-05:00":20261229T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:5883efe953af49683f732b20@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -111,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Trio avec invités + jam session
 DTSTART;TZID="UTC-05:00":20261229T213000
 DTEND;TZID="UTC-05:00":20261229T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:8c257f7023a6ff9aa8d32007@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -125,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:John Klepko Trio
 DTSTART;TZID="UTC-05:00":20261230T183000
 DTEND;TZID="UTC-05:00":20261230T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:a2a96b332b3a17db48e8aabe@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -139,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Sienna Dahlen 4tet
 DTSTART;TZID="UTC-05:00":20261231T200000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:f527e757d770b94532350598@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -152,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:Les Royal Pickles fêtent le Nouvel An
 DTSTART;TZID="UTC-05:00":20261231T210000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261228T225701Z
+DTSTAMP:20261229T073800Z
 UID:c4668b98cefd4c1dfcce2382@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
