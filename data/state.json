@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:38:00.520951-05:00",
+  "updated": "2026-12-29T15:24:57.840585-05:00",
   "events": {
     "5883efe953af49683f732b20@montreal-jazz-calendar": {
       "source_id": "event_72165_0",
@@ -64,8 +64,8 @@
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
       "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/var/ri-1.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "0d59e3a31dcd3bae7b1e77ac@montreal-jazz-calendar": {
       "source_id": "event_71019_4",
@@ -75,8 +75,8 @@
       "venue": "",
       "address": "",
       "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-4.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "3fe4a71d312def2de3f6c221@montreal-jazz-calendar": {
       "source_id": "event_60783_1",
@@ -86,8 +86,8 @@
       "venue": "Brasserie Artisanale Le Saint-Graal",
       "address": "32 Turgeon / Ste-Thérèse / 450-818-6039",
       "url": "https://sortiesjazznights.com/events/jam-session-du-st-graal-avec-maxime-racicot-jonathan-arseneau-invites-et/var/ri-1.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
