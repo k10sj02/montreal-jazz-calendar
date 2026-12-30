@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-29T15:24:57.840585-05:00",
+  "updated": "2026-12-30T02:10:42.161941-05:00",
   "events": {
-    "5883efe953af49683f732b20@montreal-jazz-calendar": {
-      "source_id": "event_72165_0",
-      "title": "Denis Chang Jazz 4tet avec Jeff Moseley Brenn Dalle et Olivier Georget + jam",
-      "start": "2026-12-29T19:30:00-05:00",
-      "end": "2026-12-29T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/denis-chang-gypsy-jazz/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "8c257f7023a6ff9aa8d32007@montreal-jazz-calendar": {
-      "source_id": "event_61330_22",
-      "title": "Alex Bellegarde Trio avec invités + jam session",
-      "start": "2026-12-29T21:30:00-05:00",
-      "end": "2026-12-29T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-22.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "a2a96b332b3a17db48e8aabe@montreal-jazz-calendar": {
       "source_id": "event_55012_28",
       "title": "John Klepko Trio",
@@ -56,38 +34,27 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "76556e0b842d86bda23cf437@montreal-jazz-calendar": {
-      "source_id": "event_72145_1",
-      "title": "Alex Bellegarde Jazz Latin 4tet",
-      "start": "2026-12-28T19:00:00-05:00",
-      "end": "2026-12-28T23:59:00-05:00",
+    "5883efe953af49683f732b20@montreal-jazz-calendar": {
+      "source_id": "event_72165_0",
+      "title": "Denis Chang Jazz 4tet avec Jeff Moseley Brenn Dalle et Olivier Georget + jam",
+      "start": "2026-12-29T19:30:00-05:00",
+      "end": "2026-12-29T23:59:00-05:00",
+      "venue": "La Brassée",
+      "address": "2522 Beaubien E",
+      "url": "https://sortiesjazznights.com/events/denis-chang-gypsy-jazz/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "8c257f7023a6ff9aa8d32007@montreal-jazz-calendar": {
+      "source_id": "event_61330_22",
+      "title": "Alex Bellegarde Trio avec invités + jam session",
+      "start": "2026-12-29T21:30:00-05:00",
+      "end": "2026-12-29T23:59:00-05:00",
       "venue": "Dièse Onze Jazz Resto",
       "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-jazz-latin-4tet/var/ri-1.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "0d59e3a31dcd3bae7b1e77ac@montreal-jazz-calendar": {
-      "source_id": "event_71019_4",
-      "title": "August McKinney Duncan Hunter-Neale Max Keller",
-      "start": "2026-12-28T19:00:00-05:00",
-      "end": "2026-12-28T23:59:00-05:00",
-      "venue": "",
-      "address": "",
-      "url": "https://sortiesjazznights.com/events/august-mckinney-duncan-hunter-neale-max-keller/var/ri-4.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "3fe4a71d312def2de3f6c221@montreal-jazz-calendar": {
-      "source_id": "event_60783_1",
-      "title": "Jam session du St-Graal avec Maxime Racicot, Jonathan Arseneau, invités, et +",
-      "start": "2026-12-28T21:00:00-05:00",
-      "end": "2026-12-28T23:59:00-05:00",
-      "venue": "Brasserie Artisanale Le Saint-Graal",
-      "address": "32 Turgeon / Ste-Thérèse / 450-818-6039",
-      "url": "https://sortiesjazznights.com/events/jam-session-du-st-graal-avec-maxime-racicot-jonathan-arseneau-invites-et/var/ri-1.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-22.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
