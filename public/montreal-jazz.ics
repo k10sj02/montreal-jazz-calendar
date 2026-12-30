@@ -11,26 +11,26 @@ SUMMARY:Denis Chang Jazz 4tet avec Jeff Moseley Brenn Dalle et Olivier Geo
  rget + jam
 DTSTART;TZID="UTC-05:00":20261229T193000
 DTEND;TZID="UTC-05:00":20261229T235900
-DTSTAMP:20261230T071042Z
+DTSTAMP:20261230T195226Z
 UID:5883efe953af49683f732b20@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/denis-chang-gypsy-jazz/
 LOCATION:La Brassée\, 2522 Beaubien E
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/denis-chang-gypsy-jazz/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alex Bellegarde Trio avec invités + jam session
 DTSTART;TZID="UTC-05:00":20261229T213000
 DTEND;TZID="UTC-05:00":20261229T235900
-DTSTAMP:20261230T071042Z
+DTSTAMP:20261230T195226Z
 UID:8c257f7023a6ff9aa8d32007@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/alex-bellegarde-trio-avec-invites-jam-session/var/ri-22.l-L1
 LOCATION:Dièse Onze Jazz Resto\, 4115A St-Denis 514-223-3543
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites
  -jam-session/var/ri-22.l-L1
 END:VEVENT
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:John Klepko Trio
 DTSTART;TZID="UTC-05:00":20261230T183000
 DTEND;TZID="UTC-05:00":20261230T235900
-DTSTAMP:20261230T071042Z
+DTSTAMP:20261230T195226Z
 UID:a2a96b332b3a17db48e8aabe@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Sienna Dahlen 4tet
 DTSTART;TZID="UTC-05:00":20261231T200000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261230T071042Z
+DTSTAMP:20261230T195226Z
 UID:f527e757d770b94532350598@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -65,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:Les Royal Pickles fêtent le Nouvel An
 DTSTART;TZID="UTC-05:00":20261231T210000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261230T071042Z
+DTSTAMP:20261230T195226Z
 UID:c4668b98cefd4c1dfcce2382@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
