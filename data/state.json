@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-30T14:52:26.394134-05:00",
+  "updated": "2026-12-31T02:14:25.512903-05:00",
   "events": {
-    "a2a96b332b3a17db48e8aabe@montreal-jazz-calendar": {
-      "source_id": "event_55012_28",
-      "title": "John Klepko Trio",
-      "start": "2026-12-30T18:30:00-05:00",
-      "end": "2026-12-30T23:59:00-05:00",
-      "venue": "Café Passion",
-      "address": "476 Victoria / Saint-Lambert 450-671-1405",
-      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-28.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "f527e757d770b94532350598@montreal-jazz-calendar": {
       "source_id": "event_72225_0",
       "title": "Sienna Dahlen 4tet",
@@ -34,27 +23,16 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "5883efe953af49683f732b20@montreal-jazz-calendar": {
-      "source_id": "event_72165_0",
-      "title": "Denis Chang Jazz 4tet avec Jeff Moseley Brenn Dalle et Olivier Georget + jam",
-      "start": "2026-12-29T19:30:00-05:00",
-      "end": "2026-12-29T23:59:00-05:00",
-      "venue": "La Brassée",
-      "address": "2522 Beaubien E",
-      "url": "https://sortiesjazznights.com/events/denis-chang-gypsy-jazz/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "8c257f7023a6ff9aa8d32007@montreal-jazz-calendar": {
-      "source_id": "event_61330_22",
-      "title": "Alex Bellegarde Trio avec invités + jam session",
-      "start": "2026-12-29T21:30:00-05:00",
-      "end": "2026-12-29T23:59:00-05:00",
-      "venue": "Dièse Onze Jazz Resto",
-      "address": "4115A St-Denis 514-223-3543",
-      "url": "https://sortiesjazznights.com/events/alex-bellegarde-trio-avec-invites-jam-session/var/ri-22.l-L1",
-      "status": "CANCELLED",
-      "missing_runs": 2
+    "a2a96b332b3a17db48e8aabe@montreal-jazz-calendar": {
+      "source_id": "event_55012_28",
+      "title": "John Klepko Trio",
+      "start": "2026-12-30T18:30:00-05:00",
+      "end": "2026-12-30T23:59:00-05:00",
+      "venue": "Café Passion",
+      "address": "476 Victoria / Saint-Lambert 450-671-1405",
+      "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-28.l-L1",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
