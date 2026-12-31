@@ -10,13 +10,13 @@ BEGIN:VEVENT
 SUMMARY:John Klepko Trio
 DTSTART;TZID="UTC-05:00":20261230T183000
 DTEND;TZID="UTC-05:00":20261230T235900
-DTSTAMP:20261231T071425Z
+DTSTAMP:20261231T201010Z
 UID:a2a96b332b3a17db48e8aabe@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
  s/john-klepko-et-amis/var/ri-28.l-L1
 LOCATION:Café Passion\, 476 Victoria / Saint-Lambert 450-671-1405
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-28.l-L
  1
 END:VEVENT
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Sienna Dahlen 4tet
 DTSTART;TZID="UTC-05:00":20261231T200000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261231T071425Z
+DTSTAMP:20261231T201010Z
 UID:f527e757d770b94532350598@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Les Royal Pickles fêtent le Nouvel An
 DTSTART;TZID="UTC-05:00":20261231T210000
 DTEND;TZID="UTC-05:00":20261231T235900
-DTSTAMP:20261231T071425Z
+DTSTAMP:20261231T201010Z
 UID:c4668b98cefd4c1dfcce2382@montreal-jazz-calendar
 CATEGORIES:Jazz
 DESCRIPTION:Source: sortiesJAZZnights\nhttps://sortiesjazznights.com/event

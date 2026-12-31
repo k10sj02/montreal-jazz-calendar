@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:14:25.512903-05:00",
+  "updated": "2026-12-31T15:10:10.661997-05:00",
   "events": {
     "f527e757d770b94532350598@montreal-jazz-calendar": {
       "source_id": "event_72225_0",
@@ -31,8 +31,8 @@
       "venue": "Café Passion",
       "address": "476 Victoria / Saint-Lambert 450-671-1405",
       "url": "https://sortiesjazznights.com/events/john-klepko-et-amis/var/ri-28.l-L1",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
