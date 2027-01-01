@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:34:14.250356-05:00",
+  "updated": "2027-01-01T15:26:11.162808-05:00",
   "events": {
     "b10eeea0ea9a4ab1c6ebe8fd@montreal-jazz-calendar": {
       "source_id": "event_72304_0",
@@ -735,8 +735,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/sienna-dahlen-4tet/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "c4668b98cefd4c1dfcce2382@montreal-jazz-calendar": {
       "source_id": "event_71828_0",
@@ -746,8 +746,8 @@
       "venue": "Lion d'Or",
       "address": "1676 Ontario E 514-598-0709",
       "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
