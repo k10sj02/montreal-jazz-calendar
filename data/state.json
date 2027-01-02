@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:01:05.129024-05:00",
+  "updated": "2027-01-02T13:40:58.871825-05:00",
   "events": {
     "ea692cd3e8d265be285b5263@montreal-jazz-calendar": {
       "source_id": "event_72144_0",
@@ -713,8 +713,8 @@
       "venue": "Upstairs Jazz Bar et Grill",
       "address": "1254 Mackay 514-931-6808",
       "url": "https://sortiesjazznights.com/events/guillaume-martineau-joue-the-beatles/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "14597f9512b2e61542636f90@montreal-jazz-calendar": {
       "source_id": "event_72226_0",
@@ -724,8 +724,8 @@
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
       "url": "https://sortiesjazznights.com/events/isabella-hallia-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     }
   }
 }
