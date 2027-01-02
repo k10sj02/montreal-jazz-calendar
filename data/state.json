@@ -1,28 +1,6 @@
 {
-  "updated": "2027-01-01T15:26:11.162808-05:00",
+  "updated": "2027-01-02T02:01:05.129024-05:00",
   "events": {
-    "b10eeea0ea9a4ab1c6ebe8fd@montreal-jazz-calendar": {
-      "source_id": "event_72304_0",
-      "title": "Guillaume Martineau joue The Beatles",
-      "start": "2027-01-01T19:00:00-05:00",
-      "end": "2027-01-01T23:59:00-05:00",
-      "venue": "Upstairs Jazz Bar et Grill",
-      "address": "1254 Mackay 514-931-6808",
-      "url": "https://sortiesjazznights.com/events/guillaume-martineau-joue-the-beatles/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "14597f9512b2e61542636f90@montreal-jazz-calendar": {
-      "source_id": "event_72226_0",
-      "title": "Isabella Hallia Trio",
-      "start": "2027-01-01T20:00:00-05:00",
-      "end": "2027-01-01T23:59:00-05:00",
-      "venue": "Magpie Magique",
-      "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/isabella-hallia-trio-2/",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "ea692cd3e8d265be285b5263@montreal-jazz-calendar": {
       "source_id": "event_72144_0",
       "title": "Soul Review/Save The Children (inspiré par Marvin Gaye) - Clerel Djamen David Vandervort William Mpondo Hendry Massamba Fred Doston Ronny Desinor",
@@ -727,27 +705,27 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "f527e757d770b94532350598@montreal-jazz-calendar": {
-      "source_id": "event_72225_0",
-      "title": "Sienna Dahlen 4tet",
-      "start": "2026-12-31T20:00:00-05:00",
-      "end": "2026-12-31T23:59:00-05:00",
+    "b10eeea0ea9a4ab1c6ebe8fd@montreal-jazz-calendar": {
+      "source_id": "event_72304_0",
+      "title": "Guillaume Martineau joue The Beatles",
+      "start": "2027-01-01T19:00:00-05:00",
+      "end": "2027-01-01T23:59:00-05:00",
+      "venue": "Upstairs Jazz Bar et Grill",
+      "address": "1254 Mackay 514-931-6808",
+      "url": "https://sortiesjazznights.com/events/guillaume-martineau-joue-the-beatles/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "14597f9512b2e61542636f90@montreal-jazz-calendar": {
+      "source_id": "event_72226_0",
+      "title": "Isabella Hallia Trio",
+      "start": "2027-01-01T20:00:00-05:00",
+      "end": "2027-01-01T23:59:00-05:00",
       "venue": "Magpie Magique",
       "address": "4670 rue Saint-Denis 514-759-6247",
-      "url": "https://sortiesjazznights.com/events/sienna-dahlen-4tet/",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "c4668b98cefd4c1dfcce2382@montreal-jazz-calendar": {
-      "source_id": "event_71828_0",
-      "title": "Les Royal Pickles fêtent le Nouvel An",
-      "start": "2026-12-31T21:00:00-05:00",
-      "end": "2026-12-31T23:59:00-05:00",
-      "venue": "Lion d'Or",
-      "address": "1676 Ontario E 514-598-0709",
-      "url": "https://sortiesjazznights.com/events/les-royal-pickles-fetent-le-nouvel-an-3/",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "url": "https://sortiesjazznights.com/events/isabella-hallia-trio-2/",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
